@@ -1,3 +1,7 @@
+# Outdated
+
+This is the list of ideas that we prepared for Outreachy during 2015. For the current ideas's list visit [this page](https://github.com/osrf/osrf_wiki/wiki/Outreachy).
+
 # Overview
 The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [CloudSim](https://bitbucket.org/osrf/cloudsim) and User Experience/Visual Design.
 

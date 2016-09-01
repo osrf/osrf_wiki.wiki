@@ -2,7 +2,7 @@
 
 This is the list of ideas that we prepared for GSoC during 2014. For the current ideas's list visit [this page](https://github.com/osrf/osrf_wiki/wiki/GSoC).
 
-== Overview ==
+# Overview
 This document describes a list of potential ideas created for the [2014 Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2014). However, the ideas are opened to everyone with interest on collaborate, and OSRF is open to new ideas. Feel free to use our application template to request your interest in some of the projects. If you would like to suggest a new projects please email the suggestion to gsoc@osrfoundation.org .
 
 The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: [Gazebo]([http://gazebosim.org/), [ROS](http://ros.org) and [CloudSim](https://bitbucket.org/osrf/cloudsim).

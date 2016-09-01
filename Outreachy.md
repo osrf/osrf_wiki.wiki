@@ -1,5 +1,5 @@
 # Overview
-The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org) and [CloudSim](http://gazebosim.org/wiki/CloudSim), User Experience/Visual Design.
+The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [CloudSim](https://bitbucket.org/osrf/cloudsim) and User Experience/Visual Design.
 
 Gazebo is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
 

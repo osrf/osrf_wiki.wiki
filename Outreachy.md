@@ -13,7 +13,7 @@ The link between all projects is their open source nature and its relationship w
 
 # Project list
 
-All the [Google Summer of Code projects](http://wiki.osrfoundation.org/gsoc15#Gazebo_projects_list) are potentially available for OPW. Check out the list.
+All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/GSoC) are potentially available for Outreachy. Check out the list.
 
 ## Additional UX/Visual Design projects?
  * We always have various smaller projects available that can be used to fill your internship time.
@@ -66,8 +66,8 @@ All the [Google Summer of Code projects](http://wiki.osrfoundation.org/gsoc15#Ga
 # Application template for participants
 If you meet the general requirements and are interested in working on one of the OSRF projects during the Outreach Program for Women 2014/2015, you can apply by:
 
- * Sending an email to: [opw@osrfoundation.org](mailto:osw@osrfoundation.org) , with the subject line: OPW Application, and
- * Fill out the [OPW application](https://wiki.gnome.org/OutreachProgramForWomen#Send_in_an_Application) and follow its instructions. All applications must be received by 7pm UTC on October 22, 2014. Besides the common information for all OPW applicants, your application should include the following information:
+ * Sending an email to: [outreachy@osrfoundation.org](mailto:outreachy@osrfoundation.org) , with the subject line: Outreachy application, and
+ * Fill out the [Outreachy application](https://wiki.gnome.org/OutreachProgramForWomen#Send_in_an_Application) and follow its instructions. All applications must be received by 7pm UTC on October 22, 2014. Besides the common information for all Outreachy applicants, your application should include the following information:
 
 ### Coursework
 Please list relevant technical courses you have taken.  In particular, we are interested in your background in:

@@ -20,13 +20,13 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
  * Feel free to propose something!
 
 ## Add support for new robots in Gazebo
- * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorkds, ...).
+ * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorks, ...).
  * Description of programming skills: --
  * List of potential mentors: Carlos Agüero
  * Detailed Description: There are multiple efforts in the Robotics community for supporting robots in Gazebo. However, some of these projects are incomplete or/and have not been integrated into the the main Gazebo codebase. The goal of this project is to integrate some of these robots in Gazebo or to create models for new robots. Examples: Nao, Turtlebot2, Darwin-OP, Iris drone.
 
 ## Add support for new models and environments in Gazebo
- * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorkds, ...).
+ * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorks, ...).
  * Description of programming skills: --
  * List of potential mentors: Carlos Agüero
  * Detailed Description: The goal of this project is to create new 3D models for indoor and outdoor environments. The models will be combined in new worlds to create specific environments:

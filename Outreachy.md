@@ -94,7 +94,7 @@ a service but you want to be blocked until the service provider is ready.
 [Bitbucket (code and issue tracker)](https://bitbucket.org/ignitionrobotics/ign-transport)
 
 # Application template for participants
-If you meet the general requirements and are interested in working on one of the OSRF projects during the Outreach Program for Women 2014/2015, you can apply by:
+If you meet the general requirements and are interested in working on one of the OSRF projects during the Outreach Program, you can apply by:
 
  * Sending an email to: [outreachy@osrfoundation.org](mailto:outreachy@osrfoundation.org) , with the subject line: Outreachy application, and
  * Fill out the [Outreachy application](https://wiki.gnome.org/OutreachProgramForWomen#Send_in_an_Application) and follow its instructions. All applications must be received by October 17, 2016. Besides the common information for all Outreachy applicants, your application should include the following information:

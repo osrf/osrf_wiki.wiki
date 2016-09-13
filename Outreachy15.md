@@ -3,7 +3,7 @@
 This is the list of ideas that we prepared for Outreachy during 2015. For the current ideas's list visit [this page](https://github.com/osrf/osrf_wiki/wiki/Outreachy).
 
 # Overview
-The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [CloudSim](https://bitbucket.org/osrf/cloudsim) and Ignition Transport.
+The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [CloudSim](https://bitbucket.org/osrf/cloudsim) and User Experience/Visual Design.
 
 Gazebo is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
 
@@ -11,7 +11,7 @@ ROS (Robot Operating System) provides libraries and tools to help software devel
 
 CloudSim is a web application that launches in the cloud pre-configured machines designed to run many of the most common open source robotic tools, such as Gazebo and ROS.
 
-The Ignition Transport C++ library combines ZeroMQ with Protobufs to create a fast and efficient message passing system. Asynchronous message publication and subscription is provided along with service calls and discovery.
+All of the aforementioned projects require some degree of User Experience, Interaction, or Visual Design. Project complexity can range from creating a logo or image, to redesigning an entire interface or designing/styling a new feature from scratch.
 
 The link between all projects is their open source nature and its relationship with robotics. Browse through the list and do not hesitate to contact us if you wish to participate in any of the projects. Share with us your thoughts and ideas on any future improvement or project you may have.
 
@@ -19,45 +19,23 @@ The link between all projects is their open source nature and its relationship w
 
 All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/GSoC) are potentially available for Outreachy. Check out the list.
 
-# Gazebo projects
+## Additional UX/Visual Design projects?
+ * We always have various smaller projects available that can be used to fill your internship time.
+ * Feel free to propose something!
 
-Not available this time.
-
-# ROS projects
-
-Not available this time.
-
-# CloudSim projects
-
-Not available this time.
-
-# Ignition Transport projects
-
-## Create a C wrapper
- * List of prerequisites: Linux, mercurial.
- * Description of programming skills: C++, C, templates.
+## Add support for new robots in Gazebo
+ * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorks, ...).
+ * Description of programming skills: --
  * List of potential mentors: Carlos Agüero
- * Detailed Description: Create a C wrapper for the C++ _Node_ class. This will help with integration on embedded systems and will potentially allow the creation of future wrappers on other programming languages.
+ * Detailed Description: There are multiple efforts in the Robotics community for supporting robots in Gazebo. However, some of these projects are incomplete or/and have not been integrated into the the main Gazebo codebase. The goal of this project is to integrate some of these robots in Gazebo or to create models for new robots. Examples: Nao, Turtlebot2, Darwin-OP, Iris drone.
 
-## Add support for message throttling
- * List of prerequisites: Linux, mercurial.
- * Description of programming skills: C++ (bonus points if you're familiar with templates).
+## Add support for new models and environments in Gazebo
+ * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorks, ...).
+ * Description of programming skills: --
  * List of potential mentors: Carlos Agüero
- * Detailed Description: Implement message throttling to be able to control the number of messages delivered to the user. This could be an option that both publishers and subscribers can use. 
-
-## Add support for _WaitForXXX_ family of functions
- * List of prerequisites: Linux, mercurial.
- * Description of programming skills: C++ (bonus points if you're familiar with condition variables).
- * List of potential mentors: Carlos Agüero
- * Detailed Description: Nadya Ampilogova (GSoC 2016) worked on _[WaitForSubscriber(<topic>)](https://bitbucket.org/ignitionrobotics/ign-transport/pull-requests/158/issue_47-wait-for-subscribers/diff)_ and this project will tackle the implementation of the following related functions:
-
-  * WaitForPublisher(<topic>)
-  * WaitForService(<service>)
-  * WaitForSrvProviders(<service>)
-
-These functions will help synchronizing the nodes involved during the communication and will
-help a lot of tests too. For example, imagine a situation where you want to request
-a service but you want to be blocked until the service provider is ready.
+ * Detailed Description: The goal of this project is to create new 3D models for indoor and outdoor environments. The models will be combined in new worlds to create specific environments:
+    * Outdoor environments: Including trees, rocks, water.
+    * Indoor environments: Office, parking lot, urban canyon.
 
 # Relevant resources
 ## Gazebo
@@ -88,13 +66,6 @@ a service but you want to be blocked until the service provider is ready.
 [CloudSim tutorials](http://gazebosim.org/wiki/CloudSim/Tutorials)
 
 [Bitbucket (code and issue tracker)](https://bitbucket.org/osrf/cloudsim)
-
-## Ignition Transport
-[Main web page](http://ignitionrobotics.org/)
-
-[Tutorials](http://ignition-transport.readthedocs.io/en/default/)
-
-[Bitbucket (code and issue tracker)](https://bitbucket.org/ignitionrobotics/ign-transport)
 
 # Application template for participants
 If you meet the general requirements and are interested in working on one of the OSRF projects during the Outreach Program for Women 2014/2015, you can apply by:

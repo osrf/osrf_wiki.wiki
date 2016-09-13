@@ -44,6 +44,18 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
    There is a [minimal web stub](http://packages.osrfoundation.org/gz_big_index/) implementing part of the idea.
 
+
+## Dynamic support for optional features/libraries
+
+ * List of prerequisites: c++, cmake, compilers
+ * Description of programming skills: --
+ * List of potential mentors: José Luis Rivero
+ * Detailed Description: gazebo currently has support for many optional features like: different physics engines, several audio libraries or the Oculus Rift among many others. The optional support is enabled at configuration time (when running cmake when compiling from source) if the corresponding libraries are found in the system.
+
+   When generating packages the OSRF tries to support as many optional features as possible. This brings the side effect of having gazebo packages that depends on many others directly (and a huge list if we include the second level of dependencies). Probably many users are not interested into having all the possible extra features, but they need to install all packages to have gazebo using packages.
+
+   The idea of this project is try to convert these optional features into code that can be [dynamically loaded](https://en.wikipedia.org/wiki/Dynamic_loading). This way when gazebo starts it can try to detect which libraries are present in the system and load the corresponding code from there so users won't need to mandatory install software in the system that they are not interested on.
+
 # ROS projects
 
 ## Add support for new robots in ROS

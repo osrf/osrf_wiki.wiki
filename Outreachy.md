@@ -16,7 +16,7 @@ The link between all projects is their open source nature and its relationship w
 All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/GSoC) are potentially available for Outreachy. Check out the list.
 
 
-## Gazebo projects
+# Gazebo projects
 
 Not available this time.
 

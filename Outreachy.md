@@ -33,6 +33,17 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
     Other improvements such as inserting [custom lights](https://bitbucket.org/osrf/gazebo/issues/1942/insert-lights-from-the-left-panel) from the GUI, making them [selectable](https://bitbucket.org/osrf/gazebo/issues/1438/make-it-possible-to-select-lights-in-the) in the scene or adding new light types would be in scope as well.
 
+## The big gazebo documentation index
+
+ * List of prerequisites: mercurial, web stuff, basic robotics concepts 
+ * Description of programming skills: --
+ * List of potential mentors: José Luis Rivero
+ * Detailed Description: the gazebo project has a [good documentation section](http://gazebosim.org/tutorials) which includes dedicated tutorials to cover specific user actions and Guided tutorials for beginner or intermediate users. Gazebo also has a [QA site](http://answers.gazebosim.org) which is used by the community to document specific issues or ask for help. When users look for specific topics in search engines links can lead to gazebo tutorials, gazebo tutorials specific section, gazebo answers, ros answers, github sites, doxygen documentations, external blogs, etc. 
+
+   The idea of the project is to create a big documentation index that can be use as main reference to look for all gazebo specific topics and find quick links to different places where the relevant information is hosted. This does not try to replace our categorize or guided tutorials indexes but give another way to quickly access to documentation, specially generating pages that can be search using browser quicksearch mechanism. The community should have an easy way to edit or propose changes or new links to the site leading to a collaborative maintenance.
+
+   There is a [minimal web stub](http://packages.osrfoundation.org/gz_big_index/) implementing part of the idea.
+
 # ROS projects
 
 ## Add support for new robots in ROS

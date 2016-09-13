@@ -21,6 +21,12 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
 # Ignition Transport projects
 
+## Create a C wrapper
+ * List of prerequisites: Linux, mercurial.
+ * Description of programming skills: C++, C, templates.
+ * List of potential mentors: Carlos Agüero
+ * Detailed Description: Create a C wrapper for the C++ _Node_ class. This will help with integration on embedded systems and will potentially allow the creation of future wrappers on other programming languages.
+
 ## Add support for message throttling
  * List of prerequisites: Linux, mercurial.
  * Description of programming skills: C++ (bonus points if you're familiar with templates).
@@ -70,6 +76,13 @@ a service but you want to be blocked until the service provider is ready.
 [CloudSim tutorials](http://gazebosim.org/wiki/CloudSim/Tutorials)
 
 [Bitbucket (code and issue tracker)](https://bitbucket.org/osrf/cloudsim)
+
+## Ignition Transport
+[Main web page](http://ignitionrobotics.org/)
+
+[Tutorials](http://ignition-transport.readthedocs.io/en/default/)
+
+[Bitbucket (code and issue tracker)](https://bitbucket.org/ignitionrobotics/ign-transport)
 
 # Application template for participants
 If you meet the general requirements and are interested in working on one of the OSRF projects during the Outreach Program for Women 2014/2015, you can apply by:

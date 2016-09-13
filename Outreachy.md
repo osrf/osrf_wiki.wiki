@@ -35,8 +35,8 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
 ## The big gazebo documentation index
 
- * List of prerequisites: mercurial, web stuff, basic robotics concepts 
- * Description of programming skills: --
+ * List of prerequisites: mercurial, basic robotics concepts 
+ * Description of programming skills: HTML/CSS, web frameworks
  * List of potential mentors: José Luis Rivero
  * Detailed Description: the gazebo project has a [good documentation section](http://gazebosim.org/tutorials) which includes dedicated tutorials to cover specific user actions and Guided tutorials for beginner or intermediate users. Gazebo also has a [QA site](http://answers.gazebosim.org) which is used by the community to document specific issues or ask for help. When users look for specific topics in search engines links can lead to gazebo tutorials, gazebo tutorials specific section, gazebo answers, ros answers, github sites, doxygen documentations, external blogs, etc. 
 

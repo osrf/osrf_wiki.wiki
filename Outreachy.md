@@ -1,11 +1,13 @@
 # Overview
-The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org) and [CloudSim](https://bitbucket.org/osrf/cloudsim).
+The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [CloudSim](https://bitbucket.org/osrf/cloudsim) and [Ignition Transport](https://bitbucket.org/ignitionrobotics/ign-transport).
 
 Gazebo is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
 
 ROS (Robot Operating System) provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
 
 CloudSim is a web application that launches in the cloud pre-configured machines designed to run many of the most common open source robotic tools, such as Gazebo and ROS.
+
+The Ignition Transport C++ library combines ZeroMQ with Protobufs to create a fast and efficient message passing system. Asynchronous message publication and subscription is provided along with service calls and discovery.
 
 All of the aforementioned projects require some degree of User Experience, Interaction, or Visual Design. Project complexity can range from creating a logo or image, to redesigning an entire interface or designing/styling a new feature from scratch.
 
@@ -14,11 +16,45 @@ The link between all projects is their open source nature and its relationship w
 All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/GSoC) are potentially available for Outreachy. Check out the list.
 
 
-# Gazebo projects list
+## Gazebo projects
 
-# ROS projects list
+Not available this time.
 
-# CloudSim projects list
+# ROS projects
+
+Not available this time.
+
+# CloudSim projects
+
+Not available this time.
+
+# Ignition Transport projects
+
+## Create a C wrapper
+ * List of prerequisites: Linux, mercurial.
+ * Description of programming skills: C++, C, templates.
+ * List of potential mentors: Carlos Agüero
+ * Detailed Description: Create a C wrapper for the C++ _Node_ class. This will help with integration on embedded systems and will potentially allow the creation of future wrappers on other programming languages.
+
+## Add support for message throttling
+ * List of prerequisites: Linux, mercurial.
+ * Description of programming skills: C++ (bonus points if you're familiar with templates).
+ * List of potential mentors: Carlos Agüero
+ * Detailed Description: Implement message throttling to be able to control the number of messages delivered to the user. This could be an option that both publishers and subscribers can use. 
+
+## Add support for _WaitForXXX_ family of functions
+ * List of prerequisites: Linux, mercurial.
+ * Description of programming skills: C++ (bonus points if you're familiar with condition variables).
+ * List of potential mentors: Carlos Agüero
+ * Detailed Description: Nadya Ampilogova (GSoC 2016) worked on _[WaitForSubscriber(<topic>)](https://bitbucket.org/ignitionrobotics/ign-transport/pull-requests/158/issue_47-wait-for-subscribers/diff)_ and this project will tackle the implementation of the following related functions:
+
+  * WaitForPublisher(<topic>)
+  * WaitForService(<service>)
+  * WaitForSrvProviders(<service>)
+
+These functions will help synchronizing the nodes involved during the communication and will
+help a lot of tests too. For example, imagine a situation where you want to request
+a service but you want to be blocked until the service provider is ready.
 
 # Relevant resources
 ## Gazebo
@@ -49,6 +85,13 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 [CloudSim tutorials](http://gazebosim.org/wiki/CloudSim/Tutorials)
 
 [Bitbucket (code and issue tracker)](https://bitbucket.org/osrf/cloudsim)
+
+## Ignition Transport
+[Main web page](http://ignitionrobotics.org/)
+
+[Tutorials](http://ignition-transport.readthedocs.io/en/default/)
+
+[Bitbucket (code and issue tracker)](https://bitbucket.org/ignitionrobotics/ign-transport)
 
 # Application template for participants
 If you meet the general requirements and are interested in working on one of the OSRF projects during the Outreach Program for Women 2014/2015, you can apply by:

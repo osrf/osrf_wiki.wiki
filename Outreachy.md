@@ -18,15 +18,15 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
 # Gazebo projects
 
-Not available this time.
+Please, check back later.
 
 # ROS projects
 
-Not available this time.
+Please, check back later.
 
 # CloudSim projects
 
-Not available this time.
+Please, check back later.
 
 # Ignition Transport projects
 

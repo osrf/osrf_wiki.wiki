@@ -23,6 +23,16 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
  * List of potential mentors: José Luis Rivero, Sergi Hernández (IRI Robotics)
  * Detailed Description: There are multiple efforts in the Robotics community for supporting robots in Gazebo. However, some of these projects are incomplete or/and have not been integrated into the the main Gazebo codebase. The goal of this project is to integrate some of these robots in Gazebo or to create models for new robots. Examples: Nao, Bioloid Turtlebot2, Darwin-OP, Iris drone.
 
+## Improve support for lights in Gazebo
+ * List of prerequisites: Linux, mercurial
+ * Description of programming skills: C++
+ * List of potential mentors: Louise Poubel
+ * Detailed Description: Gazebo currently supports three light types: point, spot and directional. It's possible to insert new lights and change several of their parameters during simulation, such as colour. There's a lot of room for improving the support for lights though. 
+
+    One of the [most](https://bitbucket.org/osrf/gazebo/issues/900/allow-attachment-of-lights-to-links) requested features in Gazebo is the ability to attach lights to robot models. That would make it possible to simulate things like self-driving cars with headlights and humanoid robots holding flashlights at night. A bonus would be to support attaching lights to robots through the [model editor](http://gazebosim.org/tutorials?tut=model_editor&cat=build_robot). 
+
+    Other improvements such as inserting [custom lights](https://bitbucket.org/osrf/gazebo/issues/1942/insert-lights-from-the-left-panel) from the GUI, making them [selectable](https://bitbucket.org/osrf/gazebo/issues/1438/make-it-possible-to-select-lights-in-the) in the scene or adding new light types would be in scope as well.
+
 # ROS projects
 
 ## Add support for new robots in ROS

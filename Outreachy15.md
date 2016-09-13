@@ -3,7 +3,7 @@
 This is the list of ideas that we prepared for Outreachy during 2015. For the current ideas's list visit [this page](https://github.com/osrf/osrf_wiki/wiki/Outreachy).
 
 # Overview
-The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [CloudSim](https://bitbucket.org/osrf/cloudsim) and User Experience/Visual Design.
+The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [CloudSim](https://bitbucket.org/osrf/cloudsim) and Ignition Transport.
 
 Gazebo is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
 
@@ -11,7 +11,7 @@ ROS (Robot Operating System) provides libraries and tools to help software devel
 
 CloudSim is a web application that launches in the cloud pre-configured machines designed to run many of the most common open source robotic tools, such as Gazebo and ROS.
 
-All of the aforementioned projects require some degree of User Experience, Interaction, or Visual Design. Project complexity can range from creating a logo or image, to redesigning an entire interface or designing/styling a new feature from scratch.
+The Ignition Transport C++ library combines ZeroMQ with Protobufs to create a fast and efficient message passing system. Asynchronous message publication and subscription is provided along with service calls and discovery.
 
 The link between all projects is their open source nature and its relationship with robotics. Browse through the list and do not hesitate to contact us if you wish to participate in any of the projects. Share with us your thoughts and ideas on any future improvement or project you may have.
 

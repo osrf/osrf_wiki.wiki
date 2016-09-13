@@ -21,10 +21,6 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
 # Ignition Transport projects
 
-## Additional UX/Visual Design projects?
- * We always have various smaller projects available that can be used to fill your internship time.
- * Feel free to propose something!
-
 ## Add support for message throttling
  * List of prerequisites: Linux, mercurial.
  * Description of programming skills: C++ (bonus points if you're familiar with templates).

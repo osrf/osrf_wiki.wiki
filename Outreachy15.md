@@ -23,19 +23,25 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
  * We always have various smaller projects available that can be used to fill your internship time.
  * Feel free to propose something!
 
-## Add support for new robots in Gazebo
- * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorks, ...).
- * Description of programming skills: --
+## Add support for message throttling
+ * List of prerequisites: Linux, mercurial.
+ * Description of programming skills: C++ (bonus points if you're familiar with templates).
  * List of potential mentors: Carlos Agüero
- * Detailed Description: There are multiple efforts in the Robotics community for supporting robots in Gazebo. However, some of these projects are incomplete or/and have not been integrated into the the main Gazebo codebase. The goal of this project is to integrate some of these robots in Gazebo or to create models for new robots. Examples: Nao, Turtlebot2, Darwin-OP, Iris drone.
+ * Detailed Description: Implement message throttling to be able to control the number of messages delivered to the user. This could be an option that both publishers and subscribers can use. 
 
-## Add support for new models and environments in Gazebo
- * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorks, ...).
- * Description of programming skills: --
+## Add support for _WaitForXXX_ family of functions
+ * List of prerequisites: Linux, mercurial.
+ * Description of programming skills: C++ (bonus points if you're familiar with condition variables).
  * List of potential mentors: Carlos Agüero
- * Detailed Description: The goal of this project is to create new 3D models for indoor and outdoor environments. The models will be combined in new worlds to create specific environments:
-    * Outdoor environments: Including trees, rocks, water.
-    * Indoor environments: Office, parking lot, urban canyon.
+ * Detailed Description: Nadya Ampilogova (GSoC 2016) worked on _[WaitForSubscriber(<topic>)](https://bitbucket.org/ignitionrobotics/ign-transport/pull-requests/158/issue_47-wait-for-subscribers/diff)_ and this project will tackle the implementation of the following related functions:
+
+  * WaitForPublisher(<topic>)
+  * WaitForService(<service>)
+  * WaitForSrvProviders(<service>)
+
+These functions will help synchronizing the nodes involved during the communication and will
+help a lot of tests too. For example, imagine a situation where you want to request
+a service but you want to be blocked until the service provider is ready.
 
 # Relevant resources
 ## Gazebo

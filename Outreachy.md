@@ -42,6 +42,8 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
     Other improvements such as inserting [custom lights](https://bitbucket.org/osrf/gazebo/issues/1942/insert-lights-from-the-left-panel) from the GUI, making them [selectable](https://bitbucket.org/osrf/gazebo/issues/1438/make-it-possible-to-select-lights-in-the) in the scene or adding new light types would be in scope as well.
 
+    <img src="https://github.com/chapulina/gzgif/blob/master/robot_party.gif" width="200">
+
 ## The big gazebo documentation index
 
  * List of prerequisites: mercurial, basic robotics concepts 
@@ -87,7 +89,7 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
 ## Cloudsim playground
 
- * Build a simulation service that is triggered buy code check-in and runs automatically
+ * Build a simulation service that is triggered by code check-in and runs automatically
  * Make a leaderboard to rank simulation runs
  * Integrate gzweb with Cloudsim 
  * List of potential mentors: Louise "Chapulina" Poubel and Hugo "Hugomatic" Boyer

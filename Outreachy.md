@@ -64,9 +64,24 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
  * List of potential mentors: José Luis Rivero
  * Detailed Description: There are multiple efforts in the Robotics community for supporting robots out of the box in ROS. However, some of these projects are incomplete or/and have not been released as ROS official packages. The goal of this project is bring new support for real robots to ROS that can work out-of-the-box from ROS official repositories.
 
-# CloudSim projects
+# CloudSim and GZWebprojects
 
-Please, check back later.
+ * List of prerequisites: Linux, git, mercurial.
+ * Description of programming skills: javascript, webgl, HTML, CSS, Polymer, bower, npm, node, Redis
+
+## Improve Gzweb
+ 
+ * Upgrade to the latest version of socket.io, three.js, jquery mobile
+ * Find and minimize the memory leaks.
+ * Rewrite gzweb in a single server that handles both the webgl connection and http, uses the installed models and allows Cloudsim users to log in.  
+ * List of potential mentors: Louise "Chapulina" Poubel and Hugo "Hugomatic" Boyer
+
+## Cloudsim playground
+
+ * Build a simulation service that is triggered buy code check-in and runs automatically
+ * Make a leaderboard to rank simulation runs
+ * Integrate gzweb with Cloudsim 
+ * List of potential mentors: Louise "Chapulina" Poubel and Hugo "Hugomatic" Boyer
 
 # Ignition Transport projects
 

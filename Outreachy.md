@@ -23,6 +23,15 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
  * List of potential mentors: José Luis Rivero, Sergi Hernández (IRI Robotics)
  * Detailed Description: There are multiple efforts in the Robotics community for supporting robots in Gazebo. However, some of these projects are incomplete or/and have not been integrated into the the main Gazebo codebase. The goal of this project is to integrate some of these robots in Gazebo or to create models for new robots. Examples: Nao, Bioloid Turtlebot2, Darwin-OP, Iris drone.
 
+## Improve Tehtered Camera Support in Gazebo
+ * List of prerequisites: Linux, mercurial
+ * Description of programming skills: C++
+ * List of potential mentors: Ian Chen
+ * Detailed Description: Gazebo supports a simple third person (tethered) camera that that is able to follow the movement of a model. This is useful for tracking fasting moving models and maintaining a clear view of the model as it navigates in the simulation environment. There is however plenty of room for improvement. To improve the usability of this feature, some of the tasks are:
+     * support changing the camera follow distance 
+     * provide better orbiting functionality around the target model 
+     * provide smoother camera motion for tracking fast moving models
+
 ## Improve support for lights in Gazebo
  * List of prerequisites: Linux, mercurial
  * Description of programming skills: C++

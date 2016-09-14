@@ -20,8 +20,8 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 ## Add support for new robots in Gazebo
  * List of prerequisites: Linux, mercurial, experience with any CAD tool (Blender, SolidWorks, ...).
  * Description of programming skills: --
- * List of potential mentors: José Luis Rivero, Sergi Hernández (IRI Robotics)
- * Detailed Description: There are multiple efforts in the Robotics community for supporting robots in Gazebo. However, some of these projects are incomplete or/and have not been integrated into the the main Gazebo codebase. The goal of this project is to integrate some of these robots in Gazebo or to create models for new robots. Examples: Nao, Bioloid Turtlebot2, Darwin-OP, Iris drone.
+ * List of potential mentors: José Luis Rivero, Sergi Hernandez (IRI Robotics)
+ * Detailed Description: There are multiple efforts in the Robotics community for supporting robots in Gazebo. However, some of these projects are incomplete or/and have not been integrated into the the main Gazebo codebase. The goal of this project is to integrate some of these robots in Gazebo or to create models for new robots. Examples: Nao, Bioloid Turtlebot2, Darwin-OP, Iris drone. This project could be combined with "Add support for new robots in ROS" to work on getting full Gazebo + ROS support for a commercial robot.
 
 ## Improve Tehtered Camera Support in Gazebo
  * List of prerequisites: Linux, mercurial
@@ -70,9 +70,9 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 # ROS projects
 
 ## Add support for new robots in ROS
- * List of prerequisites: Linux, git, C++, cmake
- * Description of programming skills: --
- * List of potential mentors: José Luis Rivero
+ * List of prerequisites: Linux, git, mercurial
+ * Description of programming skills: C++, cmake, python
+ * List of potential mentors: José Luis Rivero, Sergi Hernandez (IRI Robotics)
  * Detailed Description: There are multiple efforts in the Robotics community for supporting robots out of the box in ROS. However, some of these projects are incomplete or/and have not been released as ROS official packages. The goal of this project is bring new support for real robots to ROS that can work out-of-the-box from ROS official repositories.
 
 # CloudSim and GZWebprojects

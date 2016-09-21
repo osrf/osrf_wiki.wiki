@@ -69,6 +69,16 @@ All the [Google Summer of Code projects](https://github.com/osrf/osrf_wiki/wiki/
 
 # ROS projects
 
+## TurtleBot User Experience improvements
+ * List of prerequisites: Linux, git
+ * Description of programming skills: python, c++
+ * Difficulty level: Medium
+ * List of potential mentors: Tully Foote
+ * Detailed description: The TurtleBot is a important platform for users to learn about robotics.
+The primary goal of this internship will be to improve the user experience TurtleBot users, through improved demos, sample applications, and tutorials.
+ * Communication: [TurtleBot Discourse Category](http://discourse.ros.org/c/turtlebot), [Q&A webpage](http://answers.ros.org).
+
+
 ## Add support for new robots in ROS
  * List of prerequisites: Linux, git, mercurial
  * Description of programming skills: C++, cmake, python

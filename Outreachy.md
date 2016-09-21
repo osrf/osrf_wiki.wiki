@@ -94,7 +94,8 @@ The primary goal of this internship will be to improve the user experience Turtl
  
  * Upgrade to the latest version of socket.io, three.js, jquery mobile
  * Find and minimize the memory leaks.
- * Rewrite gzweb in a single server that handles both the webgl connection and http, uses the installed models and allows Cloudsim users to log in.  
+ * Rewrite gzweb in a single server that handles both the webgl connection and http, uses the installed models and allows Cloudsim users to log in.
+ * Add support for STL and OBJ models in Gzweb  
  * List of potential mentors: Louise "Chapulina" Poubel and Hugo "Hugomatic" Boyer
 
 ## Cloudsim playground

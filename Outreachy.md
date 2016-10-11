@@ -85,7 +85,7 @@ The primary goal of this internship will be to improve the user experience Turtl
  * List of potential mentors: José Luis Rivero, Sergi Hernandez (IRI Robotics)
  * Detailed Description: There are multiple efforts in the Robotics community for supporting robots out of the box in ROS. However, some of these projects are incomplete or/and have not been released as ROS official packages. The goal of this project is bring new support for real robots to ROS that can work out-of-the-box from ROS official repositories.
 
-# CloudSim and GZWebprojects
+# CloudSim and GZWeb projects
 
  * List of prerequisites: Linux, git, mercurial.
  * Description of programming skills: javascript, webgl, HTML, CSS, Polymer, bower, npm, node, Redis

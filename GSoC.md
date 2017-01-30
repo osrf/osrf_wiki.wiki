@@ -78,10 +78,10 @@ The [ROS-Industrial](http://rosindustrial.org/) program:
 [Github (code and issues)](https://github.com/ros-planning/moveit)
 
 # Application template for students
-If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code 2014, you can apply by:
+If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code 2017, you can apply by:
 
  * Sending an email to: gsoc@osrfoundation.org , with the subject line: GSoC Application, and
- * Submit your application through the [Google Melange web site]([http://www.google-melange.com/gsoc/homepage/google/gsoc2014) Your application should include the following information:
+ * Submit your application through the [Google GSoC web site]([https://summerofcode.withgoogle.com) Your application should include the following information:
 
 ### Contact information
  * Your name

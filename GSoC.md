@@ -1,7 +1,7 @@
 # Overview
-This document describes a list of potential ideas created for the [2014 Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2014). However, the ideas are opened to everyone with interest on collaborate, and OSRF is open to new ideas. Feel free to use our application template to request your interest in some of the projects. If you would like to suggest a new projects please email the suggestion to gsoc@osrfoundation.org .
+This document describes a list of potential ideas created for the [2017 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are opened to everyone with interest on collaborate, and OSRF is open to new ideas. Feel free to use our application template to request your interest in some of the projects. If you would like to suggest a new projects please email the suggestion to gsoc@osrfoundation.org .
 
-The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org) and [CloudSim](https://bitbucket.org/osrf/cloudsim).
+The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into four main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org), [ROS Industrial](http://rosindustrial.org/) and [MoveIt!](http://moveit.ros.org/).
 
 Gazebo is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
 
@@ -13,11 +13,7 @@ The link between all projects is their open source nature and its relationship w
 
 # Umbrella Organizations 
 
-OSRF is an umbrella organization for a couple of other organizations. 
-
-## Simbios
-
-[Simbios](http://simbios.stanford.edu/), the National Center for Physics-Based Simulations of Biological Structures. Simbios develops two open-source projects related to OSRF’s interests: [OpenSim](http://opensim.stanford.edu) for simulations of human movement and humanoid robotics and [Simbody](http://simtk.org/home/simbody), a rigid body dynamics software package that is incorporated into Gazebo. Check out the [Simbios ideas list](http://wiki.simtk.org/dissemination/SWIdeas?)!
+OSRF is an umbrella organization for the following organizations: 
 
 ## ROS-Industrial
 

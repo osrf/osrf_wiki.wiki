@@ -41,6 +41,15 @@ The [ROS-Industrial](http://rosindustrial.org/) program:
  * Detailed description: This project involves implementing a Radar sensor model to complement Gazebo's selection of sensor models that currently includes inertial measurement units (IMU), cameras, laser distance sensors, GPS, Wireless transmitter-receivers, and contact sensors. The sensor should provide output comparable to physical sensors (such as position, velocity, and reflectivity) with realistic noise values. The Radar sensor can then be used to simulate perception for autonomous cars or mobile robots.
  * Communication: [mailing list](http://gazebosim.org/cgi-bin/mailman/listinfo/gazebo-list) and [Q&A webpage](http://answers.gazebosim.org/questions/)
 
+## Gazebo Developers Tool
+
+ * List of prerequisites: Linux, mercurial, software design
+ * Description of programming skills: python
+ * Difficulty level: Medium
+ * List of potential mentors: Jose Luis Rivero
+ * Detailed description: The project consists on the creation of a command line utility that allows Gazebo/Developers and users and easy access to a working environment for developing Gazebo (a complex application with many dependencies, different supported versions in different platforms, interactions with other frameworks, use of GPU, ...). The idea would be to use virtualization (docker) to provide to the user a ready to go environment for developing or testing.
+Communication: mailing list and Q&A webpage
+
 # ROS projects list
 
 TODO

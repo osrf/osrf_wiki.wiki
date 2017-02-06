@@ -61,10 +61,10 @@ TODO
 
 ### Improved Integration with ROS-Controls and Controller Switching
 
-* List of prerequisites:* ROS, some control theory background
-* Description of programming skills:* C++
-* Difficulty level:* Medium
-* List of potential mentors:* Dave Coleman, Michael Görner
+* List of prerequisites: ROS, some control theory background
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
 * Detailed description: Utilize low-level controller switching (position/velocity/force-torque) during execution of MoveIt! plans. Create new window on MoveIt! Setup Assistant for automatically generating interfaces to low level controllers from MoveIt!. Improve the [ROSControlInterface plugin](https://github.com/ros-planning/moveit/tree/kinetic-devel/moveit_plugins/moveit_ros_control_interface). Documentation on how to combine the components.
 
 ### MoveIt! Setup Assistant 2.0
@@ -126,7 +126,7 @@ TODO
 * Detailed description: MoveIt supports storing Constraints, PlanningScenes and RobotStates in a database, termed "warehouse" within MoveIt. This interface was recently changed to support plugins, but currently there are no plugins available that compile/work with a standard linux distribution out of the box.
 
   * Implementation of a warehouse-plugin that works with a standard database system that is supported in major Linux distributions
-  * Create tutorials and example code that demonstrates how to use the warehouse interface.
+  * Create tutorials and example code that demonstrates how to use the warehouse interface
 
 ### MoveIt-OMPL Planning Interface
 
@@ -138,7 +138,7 @@ TODO
 
   * More information can be found [here](https://github.com/ros-planning/moveit/issues/117)
   * The new system needs to be documented in tutorials
-  * It would be nice if, as a proof of concept, some additional basic planning algorithms could be implemented as a plugin. Ideally, this would include at least one algorithm that is not sampling-based, just to demonstrate that this can be done.
+  * It would be nice if, as a proof of concept, some additional basic planning algorithms could be implemented as a plugin. Ideally, this would include at least one algorithm that is not sampling-based, just to demonstrate that this can be done
 
 # Relevant resources
 ### Gazebo

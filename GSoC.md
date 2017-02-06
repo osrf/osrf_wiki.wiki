@@ -77,10 +77,10 @@ The Setup Assistant is a quick-start wizard for taking an arbitrary robot and co
 * New perception screen for using laser scanner point clouds: ability to easily configure a XBox Kinetic, etc for use with a robot planning scene, possibly including calibration
 * More GUIs for saving and loading various settings that are currently hidden in text files
 * Parse existing text files (launch/config/package.xml) files and handle user-edits of these files as diffs
-* **List of prerequisites:** ROS
-* **Description of programming skills:** C++
-* **Difficulty level:** Medium
-* **List of potential mentors:** Dave Coleman, Michael Görner
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
 
 ### Perception Pipeline Improvements
 
@@ -90,10 +90,10 @@ MoveIt! is not a perception library, but does come with support for using octoma
 * Create tutorials and documentation for using this functionality
 * Add support for object segmentation, table detection, etc
 * Possible integration of Neural Networks for image recognition
-* **List of prerequisites:** ROS, some robotic perception background such as OpenCV or PCL
-* **Description of programming skills:** C++
-* **Difficulty level:** Medium
-* **List of potential mentors:** Dave Coleman, Michael Görner
+* List of prerequisites: ROS, some robotic perception background such as OpenCV or PCL
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
 
 ### Create Default Grasping Library
 
@@ -102,10 +102,10 @@ MoveIt! severely lacks a good grasping library for generating candidate object g
 * Investigating available grasp planners and choosing the best one to support out of the box for MoveIt!
 * Possibly use the machine-learning-based grasp generator [Agile Grasps](http://wiki.ros.org/agile_grasp)
 * Improve tutorials and documentation for grasping in MoveIt!
-* **List of prerequisites:** ROS
-* **Description of programming skills:** C++
-* **Difficulty level:** Medium
-* **List of potential mentors:** Dave Coleman, Michael Görner
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
 
 ### Add More Motion Planning Libraries
 
@@ -115,10 +115,10 @@ MoveIt! was designed to be highly plugin-based and originally supported 3 planni
 * STOMP
 * ITOMP
 * [DRAKE](https://github.com/RobotLocomotion/drake/issues/459)
-* **List of prerequisites:** ROS, some motion planning background
-* **Description of programming skills:** C++
-* **Difficulty level:** Medium
-* **List of potential mentors:** Dave Coleman, Mark Moll
+* List of prerequisites: ROS, some motion planning background
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Mark Moll
 
 ### Improve Warehouse Support
 
@@ -126,10 +126,10 @@ MoveIt supports storing Constraints, PlanningScenes and RobotStates in a databas
 
 * Implementation of a warehouse-plugin that works with a standard database system that is supported in major Linux distributions
 * Create tutorials and example code that demonstrates how to use the warehouse interface.
-* **List of prerequisites:** ROS
-* **Description of programming skills:** C++
-* **Difficulty level:** Medium
-* **List of potential mentors:** Michael Görner, Dave Coleman
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Michael Görner, Dave Coleman
 
 ### MoveIt-OMPL Planning Interface
 
@@ -138,10 +138,10 @@ Currently, MoveIt supports the OMPL planning library via a C++ based binding sys
 * More information can be found [here](https://github.com/ros-planning/moveit/issues/117)
 * The new system needs to be documented in tutorials
 * It would be nice if, as a proof of concept, some additional basic planning algorithms could be implemented as a plugin. Ideally, this would include at least one algorithm that is not sampling-based, just to demonstrate that this can be done.
-**List of prerequisites:** ROS, some motion planning background
-**Description of programming skills:** C++
-**Difficulty level:** Medium
-**List of potential mentors:** Dave Coleman, Mark Moll, Michael Görner
+* List of prerequisites: ROS, some motion planning background
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Mark Moll, Michael Görner
 
 # Relevant resources
 ### Gazebo

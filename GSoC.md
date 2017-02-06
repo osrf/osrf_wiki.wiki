@@ -55,7 +55,21 @@ TODO
 
 # ROS-Industrial Projects
 
-TODO
+### MoveIt! Continous Collision Checking
+
+* List of prerequisites: ROS, experience with MoveIt!
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Levi Armstrong
+* Detailed description: MoveIt! currently only checks for collisions at discrete steps in a planned trajectory. This has the downside that if the discretization is too large, then potential collisions may be missed when planning in tight or constrained environments. This project involves using the flexible-collision-library (FCL) to add continuous collision checking to mitigate collisions in constrained spaces.
+
+### Robot Work Cell Discovery
+
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Alex Goins
+* Detailed description: Setting up a robot work cell often involves creating a URDF model of the environment in order to perform collision avoidance detection. This project will create a method for a robot to “discover” its work environment by using a 3D sensor attached to the end-effector.  The robot should be able to intelligently explore and map its work environment to create a model of the world in order to operate in a collision free manner.  This tool can be developed either using a simulation (like Gazebo) to provide simulated sensor data, or with a real robot if available, to test and prove the method's abilities and robustness.
 
 # MoveIt! Projects
 

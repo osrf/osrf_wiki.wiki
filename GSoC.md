@@ -49,10 +49,6 @@ The [ROS-Industrial](http://rosindustrial.org/) program:
  * Detailed description: The project consists on the creation of a command line utility that allows Gazebo/Developers and users and easy access to a working environment for developing Gazebo (a complex application with many dependencies, different supported versions in different platforms, interactions with other frameworks, use of GPU, ...). The idea would be to use virtualization (docker) to provide to the user a ready to go environment for developing or testing.
 Communication: mailing list and Q&A webpage
 
-# ROS projects list
-
-TODO
-
 # ROS-Industrial Projects
 
 ### MoveIt! Continous Collision Checking

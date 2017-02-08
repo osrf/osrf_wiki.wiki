@@ -15,7 +15,7 @@ The link between all projects is their open source nature and its relationship w
 
 OSRF is an umbrella organization for the following organizations: 
 
-## ROS-Industrial
+### ROS-Industrial
 
 ROS, an open-source project, provides a common framework for robotics applications. ROS is heavily utilized by the research community for service robotics applications, but its technology can be applied to other application areas, including industrial robotics. ROS capabilities, such as advanced perception and path/grasp planning, can enable industrial robotic applications that were previously technically infeasible or cost prohibitive.
  

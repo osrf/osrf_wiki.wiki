@@ -1,5 +1,5 @@
 # Overview
-This document describes a list of potential ideas created for the [2017 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are opened to everyone with interest on collaborate, and OSRF is open to new ideas. Feel free to use our application template to request your interest in some of the projects. If you would like to suggest a new projects please email the suggestion to gsoc@osrfoundation.org .
+This document describes a list of potential ideas created for the [2018 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are opened to everyone with interest on collaborate, and OSRF is open to new ideas. Feel free to use our application template to request your interest in some of the projects. If you would like to suggest a new projects please email the suggestion to gsoc@osrfoundation.org .
 
 The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org) and [MoveIt!](http://moveit.ros.org/).
 
@@ -183,7 +183,7 @@ Communication: mailing list and Q&A webpage
 [Github (code and issues)](https://github.com/ros-planning/moveit)
 
 # Application template for students
-If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code 2017, you can apply by:
+If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code 2018, you can apply by:
 
  * Sending an email to: gsoc@osrfoundation.org , with the subject line: GSoC Application, and
  * Submit your application through the [Google GSoC web site]([https://summerofcode.withgoogle.com) Your application should include the following information:

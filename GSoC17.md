@@ -1,0 +1,216 @@
+# Overview
+This document describes a list of potential ideas created for the [2017 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are opened to everyone with interest on collaborate, and OSRF is open to new ideas. Feel free to use our application template to request your interest in some of the projects. If you would like to suggest a new projects please email the suggestion to gsoc@osrfoundation.org .
+
+The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org) and [MoveIt!](http://moveit.ros.org/).
+
+Gazebo is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
+
+ROS (Robot Operating System) provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
+
+MoveIt! is state of the art software for mobile manipulation, incorporating the latest advances in motion planning, manipulation, 3D perception, kinematics, control and navigation. It provides an easy-to-use platform for developing advanced robotics applications, evaluating new robot designs and building integrated robotics products for industrial, commercial, R&D and other domains.
+
+The link between all projects is their open source nature and its relationship with robotics. Browse through the list and do not hesitate to contact us if you wish to participate in any of the projects. Share with us your thoughts and ideas on any future improvement or project you may have.
+
+# Umbrella Organizations 
+
+OSRF is an umbrella organization for the following organizations: 
+
+### ROS-Industrial
+
+ROS, an open-source project, provides a common framework for robotics applications. ROS is heavily utilized by the research community for service robotics applications, but its technology can be applied to other application areas, including industrial robotics. ROS capabilities, such as advanced perception and path/grasp planning, can enable industrial robotic applications that were previously technically infeasible or cost prohibitive.
+ 
+The [ROS-Industrial](http://rosindustrial.org/) program:
+ 
+ * Is supported by a community of industrial robotics researchers and professionals.
+ * Provides a one-stop location for industry-related ROS software.
+ * Possesses software robustness and reliability that meets the needs of industrial applications.
+ * Does not replace any one technology entirely, rather it combines the relative strengths of ROS and existing technology, combining ROS high-level functionality with the low-level reliability and safety of an industrial robot controller.
+ * Stimulates the development of hardware-agnostic software by standardizing interfaces.
+ * Provides an "easy" path to apply cutting-edge research to industrial applications by using a common ROS architecture.
+ * Provides simple, easy-to-use, well-documented application programming interfaces.
+
+
+# Gazebo projects list
+
+### Simulate Radar sensor
+ * List of prerequisites: Linux, mercurial, basic knowledge of Radar
+ * Description of programming skills: C++
+ * Difficulty level: Medium
+ * List of potential mentors: Carlos Agüero
+ * Detailed description: This project involves implementing a Radar sensor model to complement Gazebo's selection of sensor models that currently includes inertial measurement units (IMU), cameras, laser distance sensors, GPS, Wireless transmitter-receivers, and contact sensors. The sensor should provide output comparable to physical sensors (such as position, velocity, and reflectivity) with realistic noise values. The Radar sensor can then be used to simulate perception for autonomous cars or mobile robots.
+ * Communication: [mailing list](http://gazebosim.org/cgi-bin/mailman/listinfo/gazebo-list) and [Q&A webpage](http://answers.gazebosim.org/questions/)
+
+### Gazebo Developers Tool
+
+ * List of prerequisites: Linux, mercurial, software design
+ * Description of programming skills: python
+ * Difficulty level: Medium
+ * List of potential mentors: Jose Luis Rivero
+ * Detailed description: The project consists on the creation of a command line utility that allows Gazebo/Developers and users and easy access to a working environment for developing Gazebo (a complex application with many dependencies, different supported versions in different platforms, interactions with other frameworks, use of GPU, ...). The idea would be to use virtualization (docker) to provide to the user a ready to go environment for developing or testing.
+Communication: mailing list and Q&A webpage
+
+# ROS-Industrial Projects
+
+### MoveIt! Continous Collision Checking
+
+* List of prerequisites: ROS, experience with MoveIt!
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Levi Armstrong
+* Detailed description: MoveIt! currently only checks for collisions at discrete steps in a planned trajectory. This has the downside that if the discretization is too large, then potential collisions may be missed when planning in tight or constrained environments. This project involves using the flexible-collision-library (FCL) to add continuous collision checking to mitigate collisions in constrained spaces.
+
+### Robot Work Cell Discovery
+
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Alex Goins
+* Detailed description: Setting up a robot work cell often involves creating a URDF model of the environment in order to perform collision avoidance detection. This project will create a method for a robot to “discover” its work environment by using a 3D sensor attached to the end-effector.  The robot should be able to intelligently explore and map its work environment to create a model of the world in order to operate in a collision free manner.  This tool can be developed either using a simulation (like Gazebo) to provide simulated sensor data, or with a real robot if available, to test and prove the method's abilities and robustness.
+
+# MoveIt! Projects
+
+### Improved Integration with ROS-Controls and Controller Switching
+
+* List of prerequisites: ROS, some control theory background
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
+* Detailed description: Utilize low-level controller switching (position/velocity/force-torque) during execution of MoveIt! plans. Create new window on MoveIt! Setup Assistant for automatically generating interfaces to low level controllers from MoveIt!. Improve the [ROSControlInterface plugin](https://github.com/ros-planning/moveit/tree/kinetic-devel/moveit_plugins/moveit_ros_control_interface). Documentation on how to combine the components.
+
+### MoveIt! Setup Assistant 2.0
+
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
+* Detailed description: The Setup Assistant is a quick-start wizard for taking an arbitrary robot and configuring it to work with MoveIt! for motion planning. A new version of this assistant would include:
+  * New grasping screen for setting up end effectors: align axis with z-direction, open/close parameters, etc
+  * New perception screen for using laser scanner point clouds: ability to easily configure a XBox Kinetic, etc for use with a robot planning scene, possibly including calibration
+  * More GUIs for saving and loading various settings that are currently hidden in text files
+  * Parse existing text files (launch/config/package.xml) files and handle user-edits of these files as diffs
+
+### Perception Pipeline Improvements
+
+* List of prerequisites: ROS, some robotic perception background such as OpenCV or PCL
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
+* Detailed description: MoveIt! is not a perception library, but does come with support for using octomaps with point clouds. This functionality has not been well maintained and needs extensive improvements:
+
+  * Improve speed of plugins, fix locking issues
+  * Create tutorials and documentation for using this functionality
+  * Add support for object segmentation, table detection, etc
+  * Possible integration of Neural Networks for image recognition
+
+### Create Default Grasping Library
+
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Michael Görner
+* Detailed description: MoveIt! severely lacks a good grasping library for generating candidate object grasps during manipulation. The old GraspIt solution is deprecated and nearly impossible to use. Currently MoveIt! users create their own, or hard code simple heuristics. This task could include:
+
+  * Investigating available grasp planners and choosing the best one to support out of the box for MoveIt!
+  * Possibly use the machine-learning-based grasp generator [Agile Grasps](http://wiki.ros.org/agile_grasp)
+  * Improve tutorials and documentation for grasping in MoveIt!
+
+### Add More Motion Planning Libraries
+
+* List of prerequisites: ROS, some motion planning background
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Mark Moll
+* Detailed description: MoveIt! was designed to be highly plugin-based and originally supported 3 planning libraries. Today that number has shrunk to basically 1. There are many good alternative motion planning libraries that could be (re)added to MoveIt!, including:
+
+  * SBPL
+  * STOMP
+  * ITOMP
+  * [DRAKE](https://github.com/RobotLocomotion/drake/issues/459)
+
+### Improve Warehouse Support
+
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Michael Görner, Dave Coleman
+* Detailed description: MoveIt supports storing Constraints, PlanningScenes and RobotStates in a database, termed "warehouse" within MoveIt. This interface was recently changed to support plugins, but currently there are no plugins available that compile/work with a standard linux distribution out of the box.
+
+  * Implementation of a warehouse-plugin that works with a standard database system that is supported in major Linux distributions
+  * Create tutorials and example code that demonstrates how to use the warehouse interface
+
+### MoveIt-OMPL Planning Interface
+
+* List of prerequisites: ROS, some motion planning background
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Dave Coleman, Mark Moll, Michael Görner
+* Detailed description: Currently, MoveIt supports the OMPL planning library via a C++ based binding system in the package `ompl_interface`. This should be deprecated in favor of a plugin-based system, that eases configuration of different planners within OMPL. In effect, the plugin allows new planning algorithms derived from the abstract Planner API in OMPL to be loaded via a yaml file. It also allows users to easily create new planning configurations for existing planning algorithms in OMPL via such a yaml. Most of the work for this is already done and has been used extensively in ROS Indigo. This is a great project for someone who wants to better understand the connection between MoveIt! And OMPL.
+
+  * More information can be found [here](https://github.com/ros-planning/moveit/issues/117)
+  * The new system needs to be documented in tutorials
+  * It would be nice if, as a proof of concept, some additional basic planning algorithms could be implemented as a plugin. Ideally, this would include at least one algorithm that is not sampling-based, just to demonstrate that this can be done
+
+# Relevant resources
+### Gazebo
+[Gazebo web page](http://gazebosim.org/)
+
+[Gazebo tutorials](http://gazebosim.org/wiki/Tutorials)
+
+[Gazebo Q&A](http://answers.gazebosim.org/questions/)
+
+[Gazebo mailing list](https://groups.google.com/a/osrfoundation.org/forum/#!forum/gazebo)
+
+[Bitbucket (code and issue tracker)](https://bitbucket.org/osrf/gazebo)
+
+### ROS
+[ROS web page](http://www.ros.org/)
+
+[ROS tutorials](http://www.ros.org/wiki/ROS/Tutorials)
+
+[ROS Q&A](http://answers.ros.org/questions/)
+
+[ROS mailing list](https://code.ros.org/mailman/listinfo/ros-users)
+
+[List of code repositories](http://www.ros.org/wiki/Repositories)
+
+### MoveIt!
+[MoveIt! web page](http://moveit.ros.org/)
+
+[MoveIt! tutorial] (http://docs.ros.org/kinetic/api/moveit_tutorials/html/)
+
+[MoveIt! support] (http://moveit.ros.org/support/)
+
+[Github (code and issues)](https://github.com/ros-planning/moveit)
+
+# Application template for students
+If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code 2017, you can apply by:
+
+ * Sending an email to: gsoc@osrfoundation.org , with the subject line: GSoC Application, and
+ * Submit your application through the [Google GSoC web site]([https://summerofcode.withgoogle.com) Your application should include the following information:
+
+### Contact information
+ * Your name
+ * A phone number
+ * An email address where we can reach you for daily communication
+
+### Coursework
+Please list relevant technical courses you have taken.  In particular, we are interested in your background in:
+
+ * Robotics
+ * Software engineering
+ * Computer graphics
+ * Physics simulation
+
+### Experience
+Please list any experience you’ve had in software development, including relevant class projects, internships, undergraduate or graduate research, and/or contributions to open source projects.  For each example, please include a brief description of the overall project along with the specific contributions you made and when you made them.
+
+In addition to the above information, we are interested in concrete examples of your work, which may include:
+
+ * Sample code: please send an example of code you have written that you are proud of; be prepared to answer questions about it.
+ * Publications: if you have participated in undergraduate or graduate research, please include a copy of any relevant publications.
+ * Specialized skills: if you have experience/skills in particular areas that you believe would be useful to one of our projects, please let us know.
+ * Personal website: if you have a website that discusses your research or other projects, please include a link.
+ * References: names and contact information for people you have worked with who can recommend you.
+
+### Statement of intent
+In a paragraph or two, describe your interests and background.  Please tell us which of the project ideas you are interested in and why you’d like to work on it.  If you have a proposal for a project not included on our list, please describe the idea clearly and provide a motivation for the work and a timeline for how you plan to accomplish it.

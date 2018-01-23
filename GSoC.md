@@ -50,7 +50,7 @@ The [ROS-Industrial](http://rosindustrial.org/) program:
 Communication: mailing list and Q&A webpage
 
 
-## The big gazebo documentation index
+### The big gazebo documentation index
 
  * List of prerequisites: mercurial, basic robotics concepts 
  * Description of programming skills: HTML/CSS, web frameworks
@@ -60,6 +60,14 @@ Communication: mailing list and Q&A webpage
    The idea of the project is to create a big documentation index that can be use as main reference to look for all gazebo specific topics and find quick links to different places where the relevant information is hosted. This does not try to replace our categorize or guided tutorials indexes but give another way to quickly access to documentation, specially generating pages that can be search using browser quicksearch mechanism. The community should have an easy way to edit or propose changes or new links to the site leading to a collaborative maintenance.
 
    There is a [minimal web stub](http://packages.osrfoundation.org/gz_big_index/) implementing part of the idea.
+
+### Add UDP support to Ignition Transport
+
+* List of prerequisites: Experience with ZeroMQ is a bonus
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Carlos Agüero
+* Detailed description: The Ignition Transport C++ library combines ZeroMQ with Protobufs to create a fast and efficient message passing system. Asynchronous message publication and subscription is provided along with service calls and discovery. Currently Ignition Transport uses TCP. The goal of the project is to add UDP support to the library, as ZMQ provides some preliminary UDP support.
 
 # ROS-Industrial Projects
 

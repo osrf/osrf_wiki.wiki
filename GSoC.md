@@ -212,9 +212,9 @@ Communication: mailing list and Q&A webpage
 ### MoveIt!
 [MoveIt! web page](http://moveit.ros.org/)
 
-[MoveIt! tutorial] (http://docs.ros.org/kinetic/api/moveit_tutorials/html/)
+[MoveIt! tutorial](http://docs.ros.org/kinetic/api/moveit_tutorials/html/)
 
-[MoveIt! support] (http://moveit.ros.org/support/)
+[MoveIt! support](http://moveit.ros.org/support/)
 
 [Github (code and issues)](https://github.com/ros-planning/moveit)
 

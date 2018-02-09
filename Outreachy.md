@@ -2,6 +2,10 @@
 
 If you have any questions related with the OSRF projects, send an email to [outreachy@osrfoundation.org](mailto:outreachy@osrfoundation.org).
 
+# Projects
+
+All projects are now hosted in the [Outreachy](https://www.outreachy.org/) website.
+
 # Relevant resources
 ## Gazebo
 [Gazebo web page](http://gazebosim.org/)

@@ -1,13 +1,13 @@
 # Overview
-This document describes a list of potential ideas created for the [2018 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are opened to everyone with interest on collaborate, and OSRF is open to new ideas. Feel free to use our application template to request your interest in some of the projects. If you would like to suggest a new projects please email the suggestion to gsoc@osrfoundation.org .
+This document describes a list of potential ideas created for the [2018 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are open to everyone with interest on collaborating, and OSRF is open to new ideas. Feel free to use our application template below to request your interest in some of the projects. If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
 The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org) and [MoveIt!](http://moveit.ros.org/).
 
-Gazebo is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
+**Gazebo** is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
 
-ROS (Robot Operating System) provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
+**ROS** (Robot Operating System) provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
 
-MoveIt! is state of the art software for mobile manipulation, incorporating the latest advances in motion planning, manipulation, 3D perception, kinematics, control and navigation. It provides an easy-to-use platform for developing advanced robotics applications, evaluating new robot designs and building integrated robotics products for industrial, commercial, R&D and other domains.
+**MoveIt!** is state of the art software for mobile manipulation, incorporating the latest advances in motion planning, manipulation, 3D perception, kinematics, control and navigation. It provides an easy-to-use platform for developing advanced robotics applications, evaluating new robot designs and building integrated robotics products for industrial, commercial, R&D and other domains.
 
 The link between all projects is their open source nature and its relationship with robotics. Browse through the list and do not hesitate to contact us if you wish to participate in any of the projects. Share with us your thoughts and ideas on any future improvement or project you may have.
 
@@ -32,13 +32,14 @@ The [ROS-Industrial](http://rosindustrial.org/) program:
 
 # Gazebo projects list
 
+For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
+
 ### Simulate Radar sensor
  * List of prerequisites: Linux, mercurial, basic knowledge of Radar
  * Description of programming skills: C++
  * Difficulty level: Medium
  * List of potential mentors: Carlos Agüero
  * Detailed description: This project involves implementing a Radar sensor model to complement Gazebo's selection of sensor models that currently includes inertial measurement units (IMU), cameras, laser distance sensors, GPS, Wireless transmitter-receivers, and contact sensors. The sensor should provide output comparable to physical sensors (such as position, velocity, and reflectivity) with realistic noise values. The Radar sensor can then be used to simulate perception for autonomous cars or mobile robots.
- * Communication: [mailing list](http://gazebosim.org/cgi-bin/mailman/listinfo/gazebo-list) and [Q&A webpage](http://answers.gazebosim.org/questions/)
 
 ### Gazebo Developers Tool
 
@@ -47,7 +48,6 @@ The [ROS-Industrial](http://rosindustrial.org/) program:
  * Difficulty level: Medium
  * List of potential mentors: Jose Luis Rivero
  * Detailed description: The project consists on the creation of a command line utility that allows Gazebo/Developers and users and easy access to a working environment for developing Gazebo (a complex application with many dependencies, different supported versions in different platforms, interactions with other frameworks, use of GPU, ...). The idea would be to use virtualization (docker) to provide to the user a ready to go environment for developing or testing.
-Communication: mailing list and Q&A webpage
 
 
 ### The big gazebo documentation index

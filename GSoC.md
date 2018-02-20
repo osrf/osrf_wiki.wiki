@@ -29,6 +29,9 @@ The [ROS-Industrial](http://rosindustrial.org/) program:
  * Provides an "easy" path to apply cutting-edge research to industrial applications by using a common ROS architecture.
  * Provides simple, easy-to-use, well-documented application programming interfaces.
 
+### ROS2
+
+ROS2 is the next generation of ROS, intended to improve on ROS1 while adding better support for autonomous vehicles, multi-robot configurations, inconsistent network connections, and many more things.  ROS2 put out the first stable release in December 2017, and is now looking to expand the community and software ported to it.
 
 # Gazebo projects list
 
@@ -110,6 +113,16 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * Difficulty level: Medium
 * List of potential mentors: Alex Goins
 * Detailed description: Setting up a robot work cell often involves creating a URDF model of the environment in order to perform collision avoidance detection. This project will create a method for a robot to “discover” its work environment by using a 3D sensor attached to the end-effector.  The robot should be able to intelligently explore and map its work environment to create a model of the world in order to operate in a collision free manner.  This tool can be developed either using a simulation (like Gazebo) to provide simulated sensor data, or with a real robot if available, to test and prove the method's abilities and robustness.
+
+# ROS2 Projects
+
+### Make the Turtlebot3 work with ROS2
+
+* List of prerequisites: ROS (ROS2 preferred, but not required)
+* Description of programming skills: C++, python
+* Difficulty level: Medium
+* List of potential mentors: Chris Lalancette
+* Detailed description: Getting the Turtlebot3 working with ROS2 would be a great example of how to properly port and support packages between ROS1 and ROS2.  This project would involve porting and improving the low-level code that allows the Turtlebot3 to plug into the ROS2 world, and then integrating all of that with cartographer and other navigation ROS2 nodes to allow the robot to autonomously navigate a room.
 
 # MoveIt! Projects
 

@@ -114,6 +114,22 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of potential mentors: Alex Goins
 * Detailed description: Setting up a robot work cell often involves creating a URDF model of the environment in order to perform collision avoidance detection. This project will create a method for a robot to “discover” its work environment by using a 3D sensor attached to the end-effector.  The robot should be able to intelligently explore and map its work environment to create a model of the world in order to operate in a collision free manner.  This tool can be developed either using a simulation (like Gazebo) to provide simulated sensor data, or with a real robot if available, to test and prove the method's abilities and robustness.
 
+### Noether Path Planning Library Improvements
+
+* List of prerequisites: ROS, VTK
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Alex Goins
+* Detailed description: The [Noether](https://github.com/ros-industrial/noether) tool path planning library currently has only one path planner and one sequence planner implemented.  This project involves either modifying or adding additional planners which will improve the performance in terms of surface coverage and cycle time.
+
+### Reuleaux Library Improvements
+
+* List of prerequisites: ROS
+* Description of programming skills: C++
+* Difficulty level: High
+* List of potential mentors: Alex Goins
+* Detailed description: The [Reuleaux](https://github.com/ros-industrial-consortium/reuleaux) library is designed to find the optimal base placement of a robot given several task pose constraints.  The tool uses the number of IK solutions found in order to choose the best possible location.  This project involves modifying the tool to add inclusion/exclusion zones, as well as adding a new optimization algorithm which will consider distance to joint limits, distance to singularities, and manipulability for selecting the optimal base pose.
+
 # ROS2 Projects
 
 ### Make the Turtlebot3 work with ROS2

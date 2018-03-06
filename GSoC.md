@@ -93,7 +93,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
     Here are some beginner issues which could help getting your feet wet:
     * [Display light direction on world tree](https://bitbucket.org/osrf/gazebo/issues/1405/display-light-direction-on-world-tree)
     * [Increase decimals displayed on model property list](https://bitbucket.org/osrf/gazebo/issues/1647/increase-decimals-displayed-on-model)
-    * [Hitting Enter after changing a value in the Link Inspector resets all values](https://bitbucket.org/osrf/gazebo/issues/2154/hitting-enter-after-changing-a-value-in)
+    * [Building Editor: Add hotkeys to change levels](https://bitbucket.org/osrf/gazebo/issues/1345/building-editor-add-hotkeys-to-change)
     * [Add functions from Vector3 to Vector2 and Vector4](https://bitbucket.org/ignitionrobotics/ign-math/issues/71/add-functions-from-vector3-to-vector2-and)
 
 # ROS-Industrial Projects

@@ -44,6 +44,13 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * List of potential mentors: Carlos Agüero
  * Detailed description: This project involves implementing a Radar sensor model to complement Gazebo's selection of sensor models that currently includes inertial measurement units (IMU), cameras, laser distance sensors, GPS, Wireless transmitter-receivers, and contact sensors. The sensor should provide output comparable to physical sensors (such as position, velocity, and reflectivity) with realistic noise values. The Radar sensor can then be used to simulate perception for autonomous cars or mobile robots.
 
+### Gazebo plugin for RobotX competition
+ * List of prerequisites: Linux, mercurial
+ * Description of programming skills: C++
+ * Difficulty level: Medium
+ * List of potential mentors: Carlos Agüero
+ * Detailed description: This project involves implementing a GUI plugin for the [VMRC](https://bitbucket.org/osrf/vmrc) (Virtual Maritime RobotX Challenge) project. The GUI plugin will overlay over the Gazebo rendering window and will show interesting details of the current mission. Example of these details could be the current task, number of points, penalties, as well as other visual details useful for debugging.
+
 ### Gazebo Developers Tool
 
  * List of prerequisites: Linux, mercurial, software design

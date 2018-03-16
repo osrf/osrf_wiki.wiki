@@ -93,7 +93,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * Description of programming skills: C++
  * Difficulty level: Easy
  * List of potential mentors: Ian Chen
- * Detailed description: This projects involves creating a library of materials that users can easily apply to their models. For visual appearance, examples range from rough surfaces like wood and brick to glossy materials like polished metal and chrome. This requires you to study different material properties of objects and rendering techniques (e.g. Physically Based Rendering) whilst working within the constraints of Gazebo's underlying graphics rendering engine OGRE (v1.9). Combining with earlier work on physics (inertial) properties, the student will come up with a simulated environment that showcases the work. 
+ * Detailed description: This projects involves creating a library of materials that users can easily apply to their models. For visual appearance, examples range from rough surfaces like wood and brick to glossy materials like polished metal and chrome. This requires you to study different material properties of objects and rendering techniques (e.g. Physically Based Rendering) whilst working within the constraints of Gazebo's underlying graphics rendering engine OGRE (v1.9/1.10). Combining with earlier work on physics (inertial) properties, the student will come up with a simulated environment that showcases the work. 
 
 ### Graphical interface for primitive collision shape generation
 

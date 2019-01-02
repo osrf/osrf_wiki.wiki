@@ -1,5 +1,5 @@
 # Overview
-This document describes a list of potential ideas created for the [2018 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are open to everyone with interest on collaborating, and OSRF is open to new ideas. Feel free to use our application template below to request your interest in some of the projects. If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
+This document describes a list of potential ideas created for the [2019 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are open to everyone with interest on collaborating, and OSRF is open to new ideas. Feel free to use our application template below to request your interest in some of the projects. If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
 The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: [Gazebo](http://gazebosim.org/), [ROS](http://ros.org) and [MoveIt!](http://moveit.ros.org/).
 
@@ -13,7 +13,7 @@ The link between all projects is their open source nature and its relationship w
 
 # Umbrella Organizations 
 
-OSRF is an umbrella organization for the following organizations: 
+OSRF is an umbrella for the following organizations: 
 
 ### ROS-Industrial
 
@@ -36,13 +36,6 @@ ROS2 is the next generation of ROS, intended to improve on ROS1 while adding bet
 # Gazebo projects list
 
 For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
-
-### Simulate Radar sensor
- * List of prerequisites: Linux, mercurial, basic knowledge of Radar
- * Description of programming skills: C++
- * Difficulty level: Medium
- * List of potential mentors: Carlos Agüero
- * Detailed description: This project involves implementing a Radar sensor model to complement Gazebo's selection of sensor models that currently includes inertial measurement units (IMU), cameras, laser distance sensors, GPS, Wireless transmitter-receivers, and contact sensors. The sensor should provide output comparable to physical sensors (such as position, velocity, and reflectivity) with realistic noise values. The Radar sensor can then be used to simulate perception for autonomous cars or mobile robots.
 
 ### Gazebo plugin for RobotX competition
  * List of prerequisites: Linux, mercurial
@@ -70,14 +63,6 @@ For a general introduction on how to start contributing to Gazebo, check out the
    The idea of the project is to create a big documentation index that can be use as main reference to look for all gazebo specific topics and find quick links to different places where the relevant information is hosted. This does not try to replace our categorize or guided tutorials indexes but give another way to quickly access to documentation, specially generating pages that can be search using browser quicksearch mechanism. The community should have an easy way to edit or propose changes or new links to the site leading to a collaborative maintenance.
 
    There is a [minimal web stub](http://packages.osrfoundation.org/gz_big_index/) implementing part of the idea.
-
-### Add UDP support to Ignition Transport
-
-* List of prerequisites: Experience with ZeroMQ is a bonus
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Carlos Agüero
-* Detailed description: The Ignition Transport C++ library combines ZeroMQ with Protobufs to create a fast and efficient message passing system. Asynchronous message publication and subscription is provided along with service calls and discovery. Currently Ignition Transport uses TCP. The goal of the project is to add UDP support to the library, as ZMQ provides some preliminary UDP support.
 
 ### Sensor data visualization in WebGL
 

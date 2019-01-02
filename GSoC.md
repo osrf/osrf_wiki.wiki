@@ -137,16 +137,6 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of potential mentors: Alex Goins
 * Detailed description: The [Reuleaux](https://github.com/ros-industrial-consortium/reuleaux) library is designed to find the optimal base placement of a robot given several task pose constraints.  The tool uses the number of IK solutions found in order to choose the best possible location.  This project involves modifying the tool to add inclusion/exclusion zones, as well as adding a new optimization algorithm which will consider distance to joint limits, distance to singularities, and manipulability for selecting the optimal base pose.
 
-# ROS2 Projects
-
-### Make the Turtlebot3 work with ROS2
-
-* List of prerequisites: ROS (ROS2 preferred, but not required)
-* Description of programming skills: C++, python
-* Difficulty level: Medium
-* List of potential mentors: Chris Lalancette
-* Detailed description: Getting the Turtlebot3 working with ROS2 would be a great example of how to properly port and support packages between ROS1 and ROS2.  This project would involve porting and improving the low-level code that allows the Turtlebot3 to plug into the ROS2 world, and then integrating all of that with cartographer and other navigation ROS2 nodes to allow the robot to autonomously navigate a room.
-
 # MoveIt! Projects
 
 ### Improved Integration with ROS-Controls and Controller Switching

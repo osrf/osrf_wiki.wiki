@@ -11,28 +11,6 @@ The following list shows a set of ideas that can extend the functionality of som
 
 The link between all projects is their open source nature and its relationship with robotics. Browse through the list and do not hesitate to contact us if you wish to participate in any of the projects. Share with us your thoughts and ideas on any future improvement or project you may have.
 
-# Umbrella Organizations 
-
-OSRF is an umbrella organization for the following organizations: 
-
-### ROS-Industrial
-
-ROS, an open-source project, provides a common framework for robotics applications. ROS is heavily utilized by the research community for service robotics applications, but its technology can be applied to other application areas, including industrial robotics. ROS capabilities, such as advanced perception and path/grasp planning, can enable industrial robotic applications that were previously technically infeasible or cost prohibitive.
- 
-The [ROS-Industrial](http://rosindustrial.org/) program:
- 
- * Is supported by a community of industrial robotics researchers and professionals.
- * Provides a one-stop location for industry-related ROS software.
- * Possesses software robustness and reliability that meets the needs of industrial applications.
- * Does not replace any one technology entirely, rather it combines the relative strengths of ROS and existing technology, combining ROS high-level functionality with the low-level reliability and safety of an industrial robot controller.
- * Stimulates the development of hardware-agnostic software by standardizing interfaces.
- * Provides an "easy" path to apply cutting-edge research to industrial applications by using a common ROS architecture.
- * Provides simple, easy-to-use, well-documented application programming interfaces.
-
-### ROS2
-
-ROS2 is the next generation of ROS, intended to improve on ROS1 while adding better support for autonomous vehicles, multi-robot configurations, inconsistent network connections, and many more things.  ROS2 put out the first stable release in December 2017, and is now looking to expand the community and software ported to it.
-
 # Gazebo projects list
 
 For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
@@ -44,7 +22,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * List of potential mentors: Carlos Agüero
  * Detailed description: This project involves implementing a Radar sensor model to complement Gazebo's selection of sensor models that currently includes inertial measurement units (IMU), cameras, laser distance sensors, GPS, Wireless transmitter-receivers, and contact sensors. The sensor should provide output comparable to physical sensors (such as position, velocity, and reflectivity) with realistic noise values. The Radar sensor can then be used to simulate perception for autonomous cars or mobile robots.
 
-### Gazebo plugin for RobotX competition
+### Gazebo cisual plugin for RobotX competition
  * List of prerequisites: Linux, mercurial
  * Description of programming skills: C++
  * Difficulty level: Medium
@@ -102,40 +80,6 @@ For a general introduction on how to start contributing to Gazebo, check out the
     * [Increase decimals displayed on model property list](https://bitbucket.org/osrf/gazebo/issues/1647/increase-decimals-displayed-on-model)
     * [Building Editor: Add hotkeys to change levels](https://bitbucket.org/osrf/gazebo/issues/1345/building-editor-add-hotkeys-to-change)
     * [Add functions from Vector3 to Vector2 and Vector4](https://bitbucket.org/ignitionrobotics/ign-math/issues/71/add-functions-from-vector3-to-vector2-and)
-
-# ROS-Industrial Projects
-
-### MoveIt! Continous Collision Checking
-
-* List of prerequisites: ROS, experience with MoveIt!
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Levi Armstrong
-* Detailed description: MoveIt! currently only checks for collisions at discrete steps in a planned trajectory. This has the downside that if the discretization is too large, then potential collisions may be missed when planning in tight or constrained environments. This project involves using the flexible-collision-library (FCL) to add continuous collision checking to mitigate collisions in constrained spaces.
-
-### Robot Work Cell Discovery
-
-* List of prerequisites: ROS
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Alex Goins
-* Detailed description: Setting up a robot work cell often involves creating a URDF model of the environment in order to perform collision avoidance detection. This project will create a method for a robot to “discover” its work environment by using a 3D sensor attached to the end-effector.  The robot should be able to intelligently explore and map its work environment to create a model of the world in order to operate in a collision free manner.  This tool can be developed either using a simulation (like Gazebo) to provide simulated sensor data, or with a real robot if available, to test and prove the method's abilities and robustness.
-
-### Noether Path Planning Library Improvements
-
-* List of prerequisites: ROS, VTK
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Alex Goins
-* Detailed description: The [Noether](https://github.com/ros-industrial/noether) tool path planning library currently has only one path planner and one sequence planner implemented.  This project involves either modifying or adding additional planners which will improve the performance in terms of surface coverage and cycle time.
-
-### Reuleaux Library Improvements
-
-* List of prerequisites: ROS
-* Description of programming skills: C++
-* Difficulty level: High
-* List of potential mentors: Alex Goins
-* Detailed description: The [Reuleaux](https://github.com/ros-industrial-consortium/reuleaux) library is designed to find the optimal base placement of a robot given several task pose constraints.  The tool uses the number of IK solutions found in order to choose the best possible location.  This project involves modifying the tool to add inclusion/exclusion zones, as well as adding a new optimization algorithm which will consider distance to joint limits, distance to singularities, and manipulability for selecting the optimal base pose.
 
 # MoveIt! Projects
 
@@ -267,7 +211,7 @@ Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently 
 [Github (code and issues)](https://github.com/ros-planning/moveit)
 
 # Application template for students
-If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code 2018, you can apply by:
+If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code, you can apply by:
 
  * Sending an email to: gsoc@osrfoundation.org , with the subject line: GSoC Application, and
  * Submit your application through the [Google GSoC web site]([https://summerofcode.withgoogle.com) Your application should include the following information:

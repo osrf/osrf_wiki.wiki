@@ -205,19 +205,6 @@ Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently 
 
 # ROS 2 Projects
 
-### Improvements to "Actions" in ROS 2
-
-* List of prerequisites: Linux, Git. Experience with ROS is nice to have.
-* Description of programming skills: C++, Python
-* Difficulty level: Medium
-* List of potential mentors: Jacob Perron
-* Detailed description: An *Action* is a concept in ROS useful for interprocess or intraprocess communication. An Action involves a call/response (a goal), feedback (progress towards the goal), a result call/response (when the goal is finished), and the option to cancel the goal. Actions are extensively used in ROS 1 (see [actionlib](http://wiki.ros.org/actionlib)) and have recently been added to ROS 2 ([design doc](https://github.com/ros2/design/blob/a4397401f83ebbb9dab22c7b04f35902909c950a/articles/actions.md#background)). There are a number of improvements and missing features in the current implementation. The project will consist of working on a subset of the following tasks (as time allows):
-  * CLI tools for working with actions.
-  * Adding support for bridging Actions between ROS 1 and ROS 2 ([ros1_bridge](https://github.com/ros2/ros1_bridge)).
-  * Implement "simple" actions ([ROS 1 Simple Actions](http://wiki.ros.org/actionlib/DetailedDescription#Policies)).
-  * Writing examples and tutorials.
-  * Refactoring client libraries (C, C++, and Python) for consistency.
-
 ### Support creating Windows packages for ROS 2 / ament in Bloom
 
 * List of prerequisites: CMake, Windows

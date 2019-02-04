@@ -203,6 +203,36 @@ The intern responsible for this project will learn a great deal about robotic si
 MoveIt! is state of the art software for mobile manipulation, incorporating the latest advances in motion planning, manipulation, 3D perception, kinematics, and control. It provides an easy-to-use platform for developing advanced robotics applications, evaluating new robot designs, and building integrated robotics products for industrial, commercial, R&D and other domains. MoveIt! is the third most popular package in the Robotic Operating System (ROS) and is the most widely used open-source software for manipulation. MoveIt! has been successfully integrated with over 65 robots including the PR2, Robonaut, and DARPA's Atlas robot. 
 Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently simulate populations of robots in complex indoor and outdoor environments. While similar to game engines, Gazebo offers physics simulation at a much higher degree of fidelity, a suite of sensors, and interfaces for both users and programs. Typical uses of Gazebo include: testing robotics algorithms, designing robots, performing regression testing with realistic scenarios.
 
+# ROS 2 Projects
+
+### Support creating Windows packages for ROS 2 / ament in Bloom
+
+* List of prerequisites: CMake, Windows
+* Description of programming skills: Python
+* Difficulty level: Medium
+* List of potential mentors: Scott Logan, Steven! Ragnarök
+* Detailed description: [Bloom](https://github.com/ros-infrastructure/bloom) is the release creation tool for the ROS ecosystem. From a standard package manifest format bloom can generate debian or rpm metadata for building binary packages on different Linux distributions. In order to bring support for modular binary packages Windows and possible future target platforms (Formulae for Homebrew, PKGBUILDs for Arch Linux, etc) we've come up with a refactoring plan for Bloom which the participant will be implementing and iterating on. The project will be carried out in three phases:
+  * Create a proof of concept generating Vcpkg ports or Chocolatey packages for ROS 2, borrowing code from the existing support for Debian.
+  * Refactor Bloom internals to re-use distribution agnostic functionality between all distribution generators.
+  * Integrate the proof of concept work into the refactored mainline.
+  * If time allows, implement generators for additional platforms.
+
+### Integrating Bloom and Superflore
+
+* List of prerequisites: Familiarity with ROS rosdep and rosdistro databases. Some experience with OpenEmbedded, Gentoo, or Debian packaging for validating results.
+* Description of programming skills: Python
+* Difficulty level: Novice
+* List of potential mentors: Scott Logan, Steven! Ragnarök, Tully Foote
+* Detailed description: Bloom](https://github.com/ros-infrastructure/bloom) is the release creation tool for the ROS ecosystem and [Superflore](https://github.com/ros-infrastructure/superflore) is a tool which creates release data for platforms without official bloom support. Although they share responsibilities there is currently no code shared between the two projects. A participant in this project would migrate the individual template generation code for superflore's supported platforms to Bloom, and then extend bloom so that it's template generation is accessible via an ergonomic Python API which can be used from Superflore. At the end of the project both Bloom and Superflore will support creating releases for the union of platforms previously supported by each tool individually while sharing much of the functionality.
+
+### Configuration management / scripted provisioning of MacOS and Windows hosts for ROS 2 infrastructure
+
+* List of prerequisites: Experience administering Mac or Windows computers
+* Description of programming skills: Chef or Ruby
+* Difficulty level: Novice
+* List of potential mentors: Steven! Ragnarök
+* Detailed description: The ROS 2 team utilizes continuous integration to ensure we maintain compatibility on our supported platforms Ubuntu Linux, macOS, and Windows. Our Linux hosts make heavy use of containers to test different releases in isolation but for other platforms new machines are provisioned by hand. Which makes both re-imaging and updating machines a laborious process. A participant in this project will work on creating [Chef](https://chef.io) recipes to automate the configuration of fresh macOS and Windows machines to comply with our [ROS 2 Developer](https://index.ros.org/doc/ros2/Installation/#building-from-source) source installation instructions and Jenkins agent configuration. This is an excellent project for any candidate who has an interest in system operations, DevOps, or infrastructure development.
+
 # Relevant resources
 ### Gazebo
 [Gazebo web page](http://gazebosim.org/)

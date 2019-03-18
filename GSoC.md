@@ -20,7 +20,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * Description of programming skills: C++
  * Difficulty level: Medium
  * List of potential mentors: Carlos Agüero
- * Detailed description: This project involves implementing a GUI plugin for the [VRX](https://bitbucket.org/osrf/vrx) (Virtual Maritime RobotX Challenge) project. The GUI plugin will overlay over the Gazebo rendering window and will show interesting details of the current mission. Example of these details could be the current task, number of points, penalties, as well as other visual details useful for debugging.
+ * Detailed description: This project involves implementing a GUI plugin for the [VRX](https://bitbucket.org/osrf/vrx) (Virtual RobotX) project. The GUI plugin will overlay over the Gazebo rendering window and will show interesting details of the current mission. Example of these details could be the current task, number of points, penalties, as well as other visual details useful for debugging.
 
 ### Gazebo Developers Tool
 

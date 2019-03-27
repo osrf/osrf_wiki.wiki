@@ -24,17 +24,16 @@ For a general introduction on how to start contributing to Gazebo, check out the
 
 ### Gazebo Developers Tool
 
- * List of prerequisites: Linux, mercurial, software design
- * Description of programming skills: python
+ * List of prerequisites: Linux, mercurial, software design, docker
+ * Description of programming skills: python (medium-high level)
  * Difficulty level: Medium
  * List of potential mentors: Jose Luis Rivero
  * Detailed description: The project consists on the creation of a command line utility that allows Gazebo/Developers and users and easy access to a working environment for developing Gazebo (a complex application with many dependencies, different supported versions in different platforms, interactions with other frameworks, use of GPU, ...). The idea would be to use virtualization (docker) to provide to the user a ready to go environment for developing or testing.
 
-
 ### The big gazebo documentation index
 
- * List of prerequisites: mercurial, basic robotics concepts 
- * Description of programming skills: HTML/CSS, web frameworks
+ * List of prerequisites: mercurial, knowledge of robotics concepts
+ * Description of programming skills: HTML/CSS/Javascript, web frameworks
  * List of potential mentors: José Luis Rivero
  * Detailed Description: the gazebo project has a [good documentation section](http://gazebosim.org/tutorials) which includes dedicated tutorials to cover specific user actions and Guided tutorials for beginner or intermediate users. Gazebo also has a [QA site](http://answers.gazebosim.org) which is used by the community to document specific issues or ask for help. When users look for specific topics in search engines links can lead to gazebo tutorials, gazebo tutorials specific section, gazebo answers, ros answers, github sites, doxygen documentations, external blogs, etc. 
 

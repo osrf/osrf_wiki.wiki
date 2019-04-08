@@ -76,100 +76,28 @@ For a general introduction on how to start contributing to Gazebo, check out the
 
 # MoveIt! Projects
 
-### Improved Integration with ROS-Controls and Controller Switching
-
-* List of prerequisites: ROS, some control theory background
+## Collision Detection Improvements and Optimization
+* List of prerequisities: ROS
 * Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Dave Coleman, Michael Görner
-* Detailed description: Utilize low-level controller switching (position/velocity/force-torque) during execution of MoveIt! plans. Create new window on MoveIt! Setup Assistant for automatically generating interfaces to low level controllers from MoveIt!. Improve the [ROSControlInterface plugin](https://github.com/ros-planning/moveit/tree/kinetic-devel/moveit_plugins/moveit_ros_control_interface). Documentation on how to combine the components.
+* Difficulty level: Medium-high
+* List of potential mentors: Felix von Drigalski, Bryce Willey
+* Detailed Description: Collision detection in MoveIt is lacking many useful and necessary features for many robotic applications including:
+  * the ability to dynamically change the large parts of the kinematics of the world (i.e. picking up a tray with many items would attach all of those items to the robot, not just the tray).
+  * optimizations to the collision checking process itself to improve performance (cache/scene reconstruction improvements, convex-convex collisions, continuous collision detection)
+  * Integration with different collision checking libraries, such as Bullet
+  
+  Many of these improvements exist in the [tesseract library](https://github.com/ros-industrial-consortium/tesseract), and can be ported to MoveIt.
 
-### MoveIt! Setup Assistant 2.0
-
-* List of prerequisites: ROS
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Dave Coleman, Michael Görner
-* Detailed description: The Setup Assistant is a quick-start wizard for taking an arbitrary robot and configuring it to work with MoveIt! for motion planning. A new version of this assistant would include:
-  * New grasping screen for setting up end effectors: align axis with z-direction, open/close parameters, etc
-  * New perception screen for using laser scanner point clouds: ability to easily configure a XBox Kinetic, etc for use with a robot planning scene, possibly including calibration
-  * More GUIs for saving and loading various settings that are currently hidden in text files
-  * Parse existing text files (launch/config/package.xml) files and handle user-edits of these files as diffs
-
-### Perception Pipeline Improvements
-
-* List of prerequisites: ROS, some robotic perception background such as OpenCV or PCL
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Dave Coleman, Michael Görner
-* Detailed description: MoveIt! is not a perception library, but does come with support for using octomaps with point clouds. This functionality has not been well maintained and needs extensive improvements:
-
-  * Improve speed of plugins, fix locking issues
-  * Create tutorials and documentation for using this functionality
-  * Add support for object segmentation, table detection, etc
-  * Possible integration of Neural Networks for image recognition
-
-### Create Default Grasping Library
-
-* List of prerequisites: ROS
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Dave Coleman, Michael Görner
-* Detailed description: MoveIt! severely lacks a good grasping library for generating candidate object grasps during manipulation. The old GraspIt solution is deprecated and nearly impossible to use. Currently MoveIt! users create their own, or hard code simple heuristics. This task could include:
-
-  * Investigating available grasp planners and choosing the best one to support out of the box for MoveIt!
-  * Possibly use the machine-learning-based grasp generator [Agile Grasps](http://wiki.ros.org/agile_grasp)
-  * Improve tutorials and documentation for grasping in MoveIt!
-
-### Add More Motion Planning Libraries
-
+## Adding More Motion Planning Libraries
 * List of prerequisites: ROS, some motion planning background
 * Description of programming skills: C++
 * Difficulty level: Medium
-* List of potential mentors: Dave Coleman, Mark Moll
-* Detailed description: MoveIt! was designed to be highly plugin-based and originally supported 3 planning libraries. Today that number has shrunk to basically 1. There are many good alternative motion planning libraries that could be (re)added to MoveIt!, including:
-
-  * SBPL
-  * STOMP
-  * ITOMP
-  * [DRAKE](https://github.com/RobotLocomotion/drake/issues/459)
-
-### Improve Warehouse Support
-
-* List of prerequisites: ROS
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Michael Görner, Dave Coleman
-* Detailed description: MoveIt supports storing Constraints, PlanningScenes and RobotStates in a database, termed "warehouse" within MoveIt. This interface was recently changed to support plugins, but currently there are no plugins available that compile/work with a standard linux distribution out of the box.
-
-  * Implementation of a warehouse-plugin that works with a standard database system that is supported in major Linux distributions
-  * Create tutorials and example code that demonstrates how to use the warehouse interface
-
-### MoveIt-OMPL Planning Interface
-
-* List of prerequisites: ROS, some motion planning background
-* Description of programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Dave Coleman, Mark Moll, Michael Görner
-* Detailed description: Currently, MoveIt supports the OMPL planning library via a C++ based binding system in the package `ompl_interface`. This should be deprecated in favor of a plugin-based system, that eases configuration of different planners within OMPL. In effect, the plugin allows new planning algorithms derived from the abstract Planner API in OMPL to be loaded via a yaml file. It also allows users to easily create new planning configurations for existing planning algorithms in OMPL via such a yaml. Most of the work for this is already done and has been used extensively in ROS Indigo. This is a great project for someone who wants to better understand the connection between MoveIt! And OMPL.
-
-  * More information can be found [here](https://github.com/ros-planning/moveit/issues/117)
-  * The new system needs to be documented in tutorials
-  * It would be nice if, as a proof of concept, some additional basic planning algorithms could be implemented as a plugin. Ideally, this would include at least one algorithm that is not sampling-based, just to demonstrate that this can be done
-
-### Improved MoveIt! Gazebo Integration
-
-* List of prerequisites: ROS, Qt
-* Programming skills: C++
-* Difficulty level: Medium
-* List of potential mentors: Dave Coleman, Nate Koenig, 
-* Detailed description: 
-A common desire of MoveIt! users is to easily connect their arm motion planning robot to Gazebo, and vice versa. Currently this setup is time consuming and overly complicated. The primary integration path is through a previous intern effort using the ROS Control layer, but automating this setup could greatly increase user adoption. A user interface has already been developed for MoveIt! that allows beginners to quickly get started. Adding new functionality to that UI to auto-generate the necessary configuration would greatly improve the usability of MoveIt!, ROS Control, and Gazebo together. 
-The intern responsible for this project will learn a great deal about robotic simulation, motion planning, and control. They will become familiar with state of the art open source robotics software while making a huge contribution back into the Robotic Operating Ecosystem. 
-
-* More Information:
-MoveIt! is state of the art software for mobile manipulation, incorporating the latest advances in motion planning, manipulation, 3D perception, kinematics, and control. It provides an easy-to-use platform for developing advanced robotics applications, evaluating new robot designs, and building integrated robotics products for industrial, commercial, R&D and other domains. MoveIt! is the third most popular package in the Robotic Operating System (ROS) and is the most widely used open-source software for manipulation. MoveIt! has been successfully integrated with over 65 robots including the PR2, Robonaut, and DARPA's Atlas robot. 
-Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently simulate populations of robots in complex indoor and outdoor environments. While similar to game engines, Gazebo offers physics simulation at a much higher degree of fidelity, a suite of sensors, and interfaces for both users and programs. Typical uses of Gazebo include: testing robotics algorithms, designing robots, performing regression testing with realistic scenarios.
+* List of potential mentors: Bryce Willey
+* Detailed Description: MoveIt was designed to be highly plugin-based and is able to support many different planing libraries, as seen with last year's GSOC addition of [STOMP and CHOMP](https://moveit.ros.org/moveit!/ros/2018/10/25/gsoc-motion-planning-support.html). A next good candidate to be added to MoveIt is the TrajOpt planner. The changes made in the collision checking project (see above) would allow the TrajOpt planner to be added to MoveIt.
+  * Assist with TrajOpt critical features in collision checking, including convex-convex collisions and continuous collision detection.
+  * Add TrajOpt as a library to be used in MoveIt.
+  * Add adapters that allow TrajOpt to post-process paths produced by other planners.
+  * Add TrajOpt to the Moveit tutorials
 
 # ROS 2 Projects
 

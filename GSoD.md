@@ -22,17 +22,13 @@ For a general introduction on how to start contributing to Gazebo, check out the
 
 # ROS 2 Projects
 
-### Support creating Windows packages for ROS 2 / ament in Bloom
+### ROS2 documentation
 
-* List of prerequisites: CMake, Windows
-* Description of programming skills: Python
-* Difficulty level: Medium
-* List of potential mentors: Scott Logan, Steven! Ragnarök
-* Detailed description: [Bloom](https://github.com/ros-infrastructure/bloom) is the release creation tool for the ROS ecosystem. From a standard package manifest format bloom can generate debian or rpm metadata for building binary packages on different Linux distributions. In order to bring support for modular binary packages Windows and possible future target platforms (Formulae for Homebrew, PKGBUILDs for Arch Linux, etc) we've come up with a refactoring plan for Bloom which the participant will be implementing and iterating on. The project will be carried out in three phases:
-  * Create a proof of concept generating Vcpkg ports or Chocolatey packages for ROS 2, borrowing code from the existing support for Debian.
-  * Refactor Bloom internals to re-use distribution agnostic functionality between all distribution generators.
-  * Integrate the proof of concept work into the refactored mainline.
-  * If time allows, implement generators for additional platforms.
+* List of prerequisites: Linux, git, markdown
+* Nice-to-haves: C++, robotics, doxygen
+ * Difficulty level: Medium
+ * List of potential mentors: Kei Okada
+ * Detailed description: [ROS2](http://www.ros.org/) is the new version of the open source Robot Operating System. The [ROS2 documentation]((https://index.ros.org/doc/ros2/) is at its initial stage. This project involves adding new tutorials and improving the existing documentation so that downstream users can make the most of the project.
 
 # Relevant resources
 ### Gazebo

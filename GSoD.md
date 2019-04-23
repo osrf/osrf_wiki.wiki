@@ -28,7 +28,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * Nice-to-haves: C++, robotics, doxygen
  * Difficulty level: Medium
  * List of potential mentors: Kei Okada
- * Detailed description: [ROS2](http://www.ros.org/) is the new version of the open source Robot Operating System. The [ROS2 documentation]((https://index.ros.org/doc/ros2/) is at its initial stage. This project involves adding new tutorials and improving the existing documentation so that downstream users can make the most of the project.
+ * Detailed description: [ROS2](http://www.ros.org/) is the new version of the open source Robot Operating System. The [ROS2 documentation](https://index.ros.org/doc/ros2/) is at its initial stage. This project involves adding new tutorials and improving the existing documentation so that downstream users can make the most of the project.
 
 # Relevant resources
 ### Gazebo

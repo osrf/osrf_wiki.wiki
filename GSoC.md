@@ -74,6 +74,12 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of potential mentors: Louise Poubel
 * Detailed description: Gazebo is being [migrated](https://blog.openrobotics.org/acropolis/) to Ignition Robotics, which is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. This project is about migrating skeleton animation, i.e. [actors](http://gazebosim.org/tutorials?tut=actor&cat=build_robot), so they can be loaded into [Ignition Gazebo](https://ignitionrobotics.org/libs/gazebo). The work will involve making sure that Collada skins and animations, as well as BVH animations, are loaded and animated correctly using [SDFormat](http://sdformat.org/), [Ignition Rendering](https://ignitionrobotics.org/libs/rendering) and [Ignition Common](https://ignitionrobotics.org/libs/common).
 
+### Meshes to Gazebo
+* List of prerequisites: Computer Graphics and simulation, 3D Softwares (such as Blender)
+* Description of programming skills: Python
+* List of potential mentors: Roselle Carmen
+* Detailed Description: To introduce and set up an interface for artists to contribute more artistic assets for Gazebo, Ignition and general open source robotics. There is a [simple script](https://github.com/iamironcat/models_to_sdf) which exports assets done by artists into a Gazebo supported format. It currently uses a console input and long command lines. The idea is to improve on this script and make it more user-friendly for artists. There exists a [blender to gazebo](https://github.com/iamironcat/blender-gazebo) version of that script which does more of what an artist needs to get their assets working for Gazebo. The student may use them as a reference and work with artists to understand how can they further bridge the gap.
+
 # MoveIt! Projects
 
 ## Collision Detection Improvements and Optimization

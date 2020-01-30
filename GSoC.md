@@ -80,6 +80,13 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of potential mentors: Roselle Carmen
 * Detailed Description: To introduce and set up an interface for artists to contribute more artistic assets for Gazebo, Ignition and general open source robotics. There is a [simple script](https://github.com/iamironcat/models_to_sdf) which exports assets done by artists into a Gazebo supported format. It currently uses a console input and long command lines. The idea is to improve on this script and make it more user-friendly for artists. There exists a [blender to gazebo](https://github.com/iamironcat/blender-gazebo) version of that script which does more of what an artist needs to get their assets working for Gazebo. The student may use them as a reference and work with artists to understand how can they further bridge the gap.
 
+### Gazebo tactile sensor plugin
+* List of prerequisites: Linux
+* Description of programming skills: C++
+* Difficulty level: Medium-high
+* List of potential mentors: Mabel Zhang
+* Detailed description: This project consists of simulating a more realistic tactile sensor plugin for Gazebo, beyond Boolean and point contact sensing prevalent in existing simulations. This type of sensing is helpful for contact-based perception and control in manipulation and locomotion. While all existing simulations consider only a single point, ideally, this simulated sensor would be able to natively consider a local area of contact and depress the area near the center of contact according to some fall-off. Consulting data sheets and profiles of real tactile sensors will be required. The simulated sensor should be able to be analyzed and compared to a real sensor. This will serve as a foundation and proof of concept for implementing more realistic tactile sensors for data collection in simulation. There is flexibility to be exploratory in the implementation method, since few such simulated sensors exist. The sensor could be in Gazebo or Ignition.
+
 # MoveIt! Projects
 
 ## Collision Detection Improvements and Optimization

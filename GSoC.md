@@ -57,6 +57,13 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * List of potential mentors: Ian Chen
  * Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to scope of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
 
+### RVIZ based on Ignition Rendering Library
+ * List of prerequisites: Experience with Linux, rendering, version control and interest in robotics
+ * Description of programming skills: C++, Git
+ * Difficulty level: High
+ * List of potential mentors: Alejandro Hernández
+ * Detailed description: [Ignition](https://ignitionrobotics.org/) is the new generation of the Gazebo simulator. It is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. [RVIZ](http://wiki.ros.org/rviz) is a 3D visualization environment for robots using ROS. An ideal candidate would be willing to create a prototype of rviz using [Ignition rendenring library](https://ignitionrobotics.org/api/rendering/3.0/index.html).
+
 ### Plotting UI for Ignition
 
 * List of prerequisites: Experience with Linux and version control

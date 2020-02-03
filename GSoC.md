@@ -85,6 +85,14 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of potential mentors: Mabel Zhang
 * Detailed description: This project consists of simulating a more realistic tactile sensor plugin for Gazebo, beyond Boolean and point contact sensing prevalent in existing simulations. This type of sensing is helpful for contact-based perception and control in manipulation and locomotion. While all existing simulations consider only a single point, this simulated sensor would be able to natively consider a local area of contact and depress the area near the center of contact according to some fall-off. Consulting data sheets and profiles of real tactile sensors will be required. The simulated sensor should be able to be analyzed and compared to a real sensor. This will serve as a foundation and proof of concept for implementing more realistic tactile sensors for data collection in simulation. There is flexibility to be exploratory in the implementation method, since few such simulated sensors exist. The sensor could be in Gazebo or Ignition.
 
+### Demos for Ignition knowledge base
+* List of prerequisites: Linux and version control
+* Description of programming skills: C++
+* Difficulty level: Medium-novice
+* List of potential mentors: Louise Poubel, Marya Belanger
+* Detailed description: The plan moving forward for [Ignition documentation](https://ignitionrobotics.org/docs) is to produce a wide breadth of demos covering the key features of Ignition. Each demo will be accompanied by tutorials that elaborate on those features in depth by allowing users to recreate the demo. The student will create several demos, starting with easy beginner concepts like Turtlebot and moving on with increasingly complex topics that showcase Ignition’s capabilities. The student can take liberties with the content covered and the design of the demos, while keeping in mind that they have to be clear and concise teaching devices. The work will involve writing C++ plugins, SDF files, potentially ROS (1 and 2) code, and maybe even fixing bugs in Ignition.
+
+
 # MoveIt! Projects
 
 ## Collision Detection Improvements and Optimization

@@ -57,21 +57,6 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * List of potential mentors: Ian Chen
  * Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to scope of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
 
-### Migrating Gazebo ros control plugin to ROS2
- * List of prerequisites: Experience with Linux and Git, interest in robotics
- * Description of programming skills: C++
- * Difficulty level: Medium
- * List of potential mentors:  Alejandro Hernández
- * Detailed description: Gazebo ROS 2.0 packages [gazebo_ros_pkgs](https://github.com/ros-simulation/gazebo_ros_pkgs) provides a ROS 2.0 interface to Gazebo simulations, so developers can test their ROS 2.0 code in a virtual simulation instead of a physical robot. An ideal candidate would be willing to get up to speed with `gazebo_ros_control` providing  an interface between Gazebo and ROS 2.0 control. This may include some modifications on [ros2_control](https://github.com/ros-controls/ros2_control).
-
-### Migrating Gazebo plugins to ROS2
-
-* List of prerequisites: Experience with Linux and Git, interest in robotics
-* Description of programming skills: C++, ROS 2, Gazebo's API
-* Difficulty level: Medium
-* List of potential mentors: Louise Poubel
-* Detailed description: Gazebo ROS packages ([gazebo_ros_pkgs](https://github.com/ros-simulation/gazebo_ros_pkgs)) provides a ROS interface to Gazebo simulations, so developers can test their ROS code in a virtual simulation instead of a physical robot. The main packages have been migrated to ROS 2, but there are several plugins which still need to be ported. An ideal candidate would be willing to get up to speed with the basics of [ROS 2 and Gazebo](http://gazebosim.org/tutorials?tut=ros2_overview&cat=connect_ros) and the functionality offered by [gazebo_ros_pkgs for ROS 1](http://gazebosim.org/tutorials?tut=ros_gzplugins&cat=connect_ros). The [ROS 2 migration contribution guide](https://github.com/ros-simulation/gazebo_ros_pkgs/wiki/ROS-2-migration-contribution-guide) provides guidelines specific for contributing with this project.
-
 ### Plotting UI for Ignition
 
 * List of prerequisites: Experience with Linux and version control

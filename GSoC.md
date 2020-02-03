@@ -62,7 +62,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of prerequisites: Experience with Linux and version control
 * Description of programming skills: C++, QML
 * Difficulty level: Medium
-* List of potential mentors: Louise Poubel
+* List of potential mentors: Louise Poubel, Claire Wang
 * Detailed description: [Ignition](https://ignitionrobotics.org/libs/gazebo) is the new generation of the [Gazebo](http://gazebosim.org/) simulator. It is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. This project is about adding a plot tool to Ignition, similar to [Gazebo's](https://www.youtube.com/watch?v=G5qBaEXpkvE), so users can visualize various types of data coming from simulation. During the migration from Ignition, the GUI source code has been completely refactored to use [QML](https://doc.qt.io/qt-5/qtqml-index.html) instead of `QWidgets`, so the work will involve writing a new [Ignition GUI](https://ignitionrobotics.org/libs/gui) plugin from scratch, using a library such as [QML's QtCharts](https://doc.qt.io/qt-5/qtcharts-qmlmodule.html).
 
 ### Meshes to Gazebo

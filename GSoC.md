@@ -66,13 +66,13 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of potential mentors: Louise Poubel
 * Detailed description: Gazebo ROS packages ([gazebo_ros_pkgs](https://github.com/ros-simulation/gazebo_ros_pkgs)) provides a ROS interface to Gazebo simulations, so developers can test their ROS code in a virtual simulation instead of a physical robot. The main packages have been migrated to ROS 2, but there are several plugins which still need to be ported. An ideal candidate would be willing to get up to speed with the basics of [ROS 2 and Gazebo](http://gazebosim.org/tutorials?tut=ros2_overview&cat=connect_ros) and the functionality offered by [gazebo_ros_pkgs for ROS 1](http://gazebosim.org/tutorials?tut=ros_gzplugins&cat=connect_ros). The [ROS 2 migration contribution guide](https://github.com/ros-simulation/gazebo_ros_pkgs/wiki/ROS-2-migration-contribution-guide) provides guidelines specific for contributing with this project.
 
-### Actor support on Ignition
+### Plotting UI for Ignition
 
 * List of prerequisites: Experience with Linux and version control
-* Description of programming skills: C++, computer graphics
+* Description of programming skills: C++, QML
 * Difficulty level: Medium
 * List of potential mentors: Louise Poubel
-* Detailed description: Gazebo is being [migrated](https://blog.openrobotics.org/acropolis/) to Ignition Robotics, which is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. This project is about migrating skeleton animation, i.e. [actors](http://gazebosim.org/tutorials?tut=actor&cat=build_robot), so they can be loaded into [Ignition Gazebo](https://ignitionrobotics.org/libs/gazebo). The work will involve making sure that Collada skins and animations, as well as BVH animations, are loaded and animated correctly using [SDFormat](http://sdformat.org/), [Ignition Rendering](https://ignitionrobotics.org/libs/rendering) and [Ignition Common](https://ignitionrobotics.org/libs/common).
+* Detailed description: [Ignition](https://ignitionrobotics.org/libs/gazebo) is the new generation of the [Gazebo](http://gazebosim.org/) simulator. It is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. This project is about adding a plot tool to Ignition, similar to [Gazebo's](https://www.youtube.com/watch?v=G5qBaEXpkvE), so users can visualize various types of data coming from simulation. During the migration from Ignition, the GUI source code has been completely refactored to use [QML](https://doc.qt.io/qt-5/qtqml-index.html) instead of `QWidgets`, so the work will involve writing a new [Ignition GUI](https://ignitionrobotics.org/libs/gui) plugin from scratch, using a library such as [QML's QtCharts](https://doc.qt.io/qt-5/qtcharts-qmlmodule.html).
 
 ### Meshes to Gazebo
 * List of prerequisites: Computer Graphics and simulation, 3D Softwares (such as Blender)

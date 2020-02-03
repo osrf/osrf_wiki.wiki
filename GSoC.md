@@ -142,6 +142,26 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of potential mentors: Steven! Ragnarök
 * Detailed description: The ROS 2 team utilizes continuous integration to ensure we maintain compatibility on our supported platforms Ubuntu Linux, macOS, and Windows. Our Linux hosts make heavy use of containers to test different releases in isolation but for other platforms new machines are provisioned by hand. Which makes both re-imaging and updating machines a laborious process. A participant in this project will work on creating [Chef](https://chef.io) recipes to automate the configuration of fresh macOS and Windows machines to comply with our [ROS 2 Developer](https://index.ros.org/doc/ros2/Installation/#building-from-source) source installation instructions and Jenkins agent configuration. This is an excellent project for any candidate who has an interest in system operations, DevOps, or infrastructure development.
 
+# RMF Projects
+
+### Robotics Middleware Framework running scenarios
+
+* List of prerequisites: Experience with ROS2, Ignition-gazebo, and Linux
+* Description of programming skills: C++, Python, Blender
+* Difficulty level: Medium
+* List of potential mentors: Marco A. Gutierrez
+* Detailed description: The Robotics Middleware Framework (RMF) is an open source software that provides a means to manage different sets or fleets of robots from different vendors withing a certain infrastructure. Specifically the [rmf_core](https://github.com/osrf/rmf_core) packages provide the centralized functions of the Robotics Middleware Framework (RMF). These include task queuing, conflict-free resource scheduling, utilities to help create robot fleet adapters, and so on. 
+Initial runs of RMF have been done in [hospital infrastructures](https://vimeo.com/378682748) however there is a lack of scenarios that can be currently run by users. The aim of this task is to provide those different scenarios so they can be used and tested with RMF. Several scenarios will have to be created in ignition-gazebo that represent real use cases of RMF (i.e. hotels, warehouses...). A set up of test executions showcasing the usages of the different scenarios will need to be created along with some the step by step tutorials that will enable people to discover of what this system is capable of. 
+
+
+### Extension of System Of Systems Synthesizer support
+
+* List of prerequisites: Linux, Distributed systems
+* Description of programming skills: C++
+* Difficulty level: Medium-high
+* List of potential mentors: Marco A. Gutierrez
+* Detailed description: The System Of Systems Synthesizer (SOSS) allows the interconnection of different communication middlewares by specifying a configuration yaml file the nature of these connections. It currently supports options such as ros1, ros2, websockets, fiware and DDS. This task focuses on expanding the frameworks supported by SOSS. Support for other communication frameworks [ZeroMQ](https://zeromq.org) or [gRPC](https://grpc.io) will allow SOSS and all these frameworks to have access to a wider range of utilities and applications. The student will be expected to conduct research into the most important frameworks that can be added to SOSS along with the implementation that will come with it.
+
 # Relevant resources
 ### Gazebo
 [Gazebo web page](http://gazebosim.org/)
@@ -173,6 +193,13 @@ For a general introduction on how to start contributing to Gazebo, check out the
 [MoveIt! support](http://moveit.ros.org/support/)
 
 [Github (code and issues)](https://github.com/ros-planning/moveit)
+
+### RMF
+[RMF Core](https://github.com/osrf/rmf_core)
+
+[RMF Presentation at ROSCon 2019](https://vimeo.com/378682748))
+
+[SOSS Github code and issues](https://github.com/osrf/soss)
 
 # Application template for students
 If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code, you can apply by:

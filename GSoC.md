@@ -24,25 +24,6 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
  * List of potential mentors: Brian Bingham, Carlos Agüero
  * Detailed description: This project involves implementing a GUI plugin for the [VRX](https://bitbucket.org/osrf/vrx) (Virtual RobotX) project. The GUI plugin will overlay over the Gazebo rendering window and will show interesting details of the current mission. Example of these details could be the current task, number of points, penalties, as well as other visual details useful for debugging.
 
-### Gazebo Developers Tool
-
- * List of prerequisites: Linux, mercurial, software design, docker
- * Description of programming skills: python (medium-high level)
- * Difficulty level: Medium
- * List of potential mentors: Jose Luis Rivero
- * Detailed description: The project consists on the creation of a command line utility that allows Gazebo/Developers and users and easy access to a working environment for developing Gazebo (a complex application with many dependencies, different supported versions in different platforms, interactions with other frameworks, use of GPU, ...). The idea would be to use virtualization (docker) to provide to the user a ready to go environment for developing or testing.
-
-### The big gazebo documentation index
-
- * List of prerequisites: mercurial, knowledge of robotics concepts
- * Description of programming skills: HTML/CSS/Javascript, web frameworks
- * List of potential mentors: José Luis Rivero
- * Detailed Description: the gazebo project has a [good documentation section](http://gazebosim.org/tutorials) which includes dedicated tutorials to cover specific user actions and Guided tutorials for beginner or intermediate users. Gazebo also has a [QA site](http://answers.gazebosim.org) which is used by the community to document specific issues or ask for help. When users look for specific topics in search engines links can lead to gazebo tutorials, gazebo tutorials specific section, gazebo answers, ros answers, github sites, doxygen documentations, external blogs, etc. 
-
-   The idea of the project is to create a big documentation index that can be use as main reference to look for all gazebo specific topics and find quick links to different places where the relevant information is hosted. This does not try to replace our categorize or guided tutorials indexes but give another way to quickly access to documentation, specially generating pages that can be search using browser quicksearch mechanism. The community should have an easy way to edit or propose changes or new links to the site leading to a collaborative maintenance.
-
-   There is a [minimal web stub](http://packages.osrfoundation.org/gz_big_index/) implementing part of the idea.
-
 ### Sensor data visualization 
 
  * List of prerequisites: Linux, mercurial, basic computer graphics knowledge

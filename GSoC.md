@@ -38,7 +38,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
  * Description of programming skills: C++
  * Difficulty level: Medium
  * List of potential mentors: Ian Chen
- * Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to scope of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
+ * Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
 
 ### RVIZ based on Ignition Rendering Library
  * List of prerequisites: Experience with Linux, rendering, version control and interest in robotics

@@ -75,36 +75,6 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * List of potential mentors: Louise Poubel, Marya Belanger
 * Detailed description: The plan moving forward for [Ignition documentation](https://ignitionrobotics.org/docs) is to produce a wide breadth of demos covering the key features of Ignition. Each demo will be accompanied by tutorials that elaborate on those features in depth by allowing users to recreate the demo. The student will create several demos, starting with easy beginner concepts like Turtlebot and moving on with increasingly complex topics that showcase Ignition’s capabilities. The student can take liberties with the content covered and the design of the demos, while keeping in mind that they have to be clear and concise teaching devices. The work will involve writing C++ plugins, SDF files, potentially ROS (1 and 2) code, and maybe even fixing bugs in Ignition.
 
-# ROS 2 Projects
-
-### Support creating Windows packages for ROS 2 / ament in Bloom
-
-* List of prerequisites: CMake, Windows
-* Description of programming skills: Python
-* Difficulty level: Medium
-* List of potential mentors: Scott Logan, Steven! Ragnarök
-* Detailed description: [Bloom](https://github.com/ros-infrastructure/bloom) is the release creation tool for the ROS ecosystem. From a standard package manifest format bloom can generate debian or rpm metadata for building binary packages on different Linux distributions. In order to bring support for modular binary packages Windows and possible future target platforms (Formulae for Homebrew, PKGBUILDs for Arch Linux, etc) we've come up with a refactoring plan for Bloom which the participant will be implementing and iterating on. The project will be carried out in three phases:
-  * Create a proof of concept generating Vcpkg ports or Chocolatey packages for ROS 2, borrowing code from the existing support for Debian.
-  * Refactor Bloom internals to re-use distribution agnostic functionality between all distribution generators.
-  * Integrate the proof of concept work into the refactored mainline.
-  * If time allows, implement generators for additional platforms.
-
-### Integrating Bloom and Superflore
-
-* List of prerequisites: Familiarity with ROS rosdep and rosdistro databases. Some experience with OpenEmbedded, Gentoo, or Debian packaging for validating results.
-* Description of programming skills: Python
-* Difficulty level: Novice
-* List of potential mentors: Scott Logan, Steven! Ragnarök, Tully Foote
-* Detailed description: [Bloom](https://github.com/ros-infrastructure/bloom) is the release creation tool for the ROS ecosystem and [Superflore](https://github.com/ros-infrastructure/superflore) is a tool which creates release data for platforms without official bloom support. Although they share responsibilities there is currently no code shared between the two projects. A participant in this project would migrate the individual template generation code for superflore's supported platforms to Bloom, and then extend bloom so that it's template generation is accessible via an ergonomic Python API which can be used from Superflore. At the end of the project both Bloom and Superflore will support creating releases for the union of platforms previously supported by each tool individually while sharing much of the functionality.
-
-### Configuration management / scripted provisioning of MacOS and Windows hosts for ROS 2 infrastructure
-
-* List of prerequisites: Experience administering Mac or Windows computers
-* Description of programming skills: Chef or Ruby
-* Difficulty level: Novice
-* List of potential mentors: Steven! Ragnarök
-* Detailed description: The ROS 2 team utilizes continuous integration to ensure we maintain compatibility on our supported platforms Ubuntu Linux, macOS, and Windows. Our Linux hosts make heavy use of containers to test different releases in isolation but for other platforms new machines are provisioned by hand. Which makes both re-imaging and updating machines a laborious process. A participant in this project will work on creating [Chef](https://chef.io) recipes to automate the configuration of fresh macOS and Windows machines to comply with our [ROS 2 Developer](https://index.ros.org/doc/ros2/Installation/#building-from-source) source installation instructions and Jenkins agent configuration. This is an excellent project for any candidate who has an interest in system operations, DevOps, or infrastructure development.
-
 # RMF Projects
 
 ### Robotics Middleware Framework running scenarios

@@ -118,15 +118,6 @@ Initial runs of RMF have been done in [hospital infrastructures](https://vimeo.c
 
 [List of code repositories](http://www.ros.org/wiki/Repositories)
 
-### MoveIt!
-[MoveIt! web page](http://moveit.ros.org/)
-
-[MoveIt! tutorial](http://docs.ros.org/kinetic/api/moveit_tutorials/html/)
-
-[MoveIt! support](http://moveit.ros.org/support/)
-
-[Github (code and issues)](https://github.com/ros-planning/moveit)
-
 ### RMF
 [RMF Core](https://github.com/osrf/rmf_core)
 

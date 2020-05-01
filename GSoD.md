@@ -20,6 +20,20 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * List of potential mentors: Louise Poubel
  * Detailed description: [Ignition Gazebo](https://bitbucket.org/ignitionrobotics/ign-gazebo/) is the next generation of the Gazebo robot simulator. The project is moving in a fast pace, and we only have a few [tutorials](https://ignitionrobotics.org/api/gazebo/1.1/tutorials.html) so far. This project involves adding new tutorials and improving the existing [C++ API documentation](https://ignitionrobotics.org/api/gazebo/1.1/classes.html) so that downstream users can make the most of the simulator.
 
+### Ignition Robotics On-boarding Guide
+ * Prerequisites: Linux, Git, Markdown
+ * Nice-to-haves: C++, terminal commands
+ * Difficulty level: Medium
+ * List of potential mentors: Claire Wang
+ * Detailed description: [Ignition Robotics](https://ignitionrobotics.org/home) has a rich suite of tools and libraries that are under active development. Since its migration to Github, we expect more external contributors along aside internal developers to be involved. While we currently have a [contributing guide](https://ignitionrobotics.org/docs/all/contributing), it is very minimal. This project focuses on expanding the guide to include tools and tips that are used in developing and debugging ignition libraries, how to contribute, code style and programming conventions to follow and etc. A good example of the end-goal would look similar to [ROS 2 Contributing Guide](https://index.ros.org/doc/ros2/Contributing/#id4), with specific structure and design open to suggestions.
+
+### Ignition Physics tutorials and API documentation
+ * Prerequisites: Linux, Git, Markdown
+ * Nice-to-haves: Physics, doxygen, C++
+ * Difficulty level: Hard
+ * List of potential mentors: Claire Wang
+ * Detailed Description: [Ignition Physics](https://github.com/ignitionrobotics/ign-physics) is the back-end of Ignition Gazebo simulation. It allows users to use external physics engine to power gazebo simulation. This project focuses on developing a set of tutorials on creating your own physics plugin that uses custom physics engine to power simulation, and improving current [API documentation](https://ignitionrobotics.org/api/physics/2.0/hierarchy.html) as mentioned in this [issue](https://github.com/ignitionrobotics/ign-physics/issues/9). The goal of this project is to help ease the contribution barrier to current physics library, thus expand our support for different physics engines in the long run.
+
 # ROS 2 Projects
 
 ### ROS2 documentation

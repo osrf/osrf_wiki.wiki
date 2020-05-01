@@ -34,35 +34,9 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * List of potential mentors: Claire Wang
  * Detailed Description: [Ignition Physics](https://github.com/ignitionrobotics/ign-physics) is the back-end of Ignition Gazebo simulation. It allows users to use external physics engine to power gazebo simulation. This project focuses on developing a set of tutorials on creating your own physics plugin that uses custom physics engine to power simulation, and improving current [API documentation](https://ignitionrobotics.org/api/physics/2.0/hierarchy.html) as mentioned in this [issue](https://github.com/ignitionrobotics/ign-physics/issues/9). The goal of this project is to help ease the contribution barrier to current physics library, thus expand our support for different physics engines in the long run.
 
-# ROS 2 Projects
-
-### ROS2 documentation
-
-* List of prerequisites: Linux, git, markdown
-* Nice-to-haves: C++, robotics, doxygen
- * Difficulty level: Medium
- * List of potential mentors: Kei Okada, Shane Loretz
- * Detailed description: [ROS2](http://www.ros.org/) is the new version of the open source Robot Operating System. The [ROS2 documentation](https://index.ros.org/doc/ros2/) is at its initial stage. This project involves adding new tutorials and improving the existing documentation so that downstream users can make the most of the project.
-
 # Relevant resources
-### Gazebo
-[Gazebo web page](http://gazebosim.org/)
 
-[Gazebo tutorials](http://gazebosim.org/wiki/Tutorials)
+[Ignition Robotics web page](https://ignitionrobotics.org/)
 
-[Gazebo Q&A](http://answers.gazebosim.org/questions/)
+[Ignition Robotics documentation](https://ignitionrobotics.org/docs)
 
-[Gazebo mailing list](https://groups.google.com/a/osrfoundation.org/forum/#!forum/gazebo)
-
-[Bitbucket (code and issue tracker)](https://bitbucket.org/osrf/gazebo)
-
-### ROS
-[ROS web page](http://www.ros.org/)
-
-[ROS tutorials](http://www.ros.org/wiki/ROS/Tutorials)
-
-[ROS Q&A](http://answers.ros.org/questions/)
-
-[ROS mailing list](https://code.ros.org/mailman/listinfo/ros-users)
-
-[List of code repositories](http://www.ros.org/wiki/Repositories)

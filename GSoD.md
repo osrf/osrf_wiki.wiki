@@ -24,7 +24,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * Prerequisites: Linux, Git, Markdown
  * Nice-to-haves: C++, terminal commands
  * Difficulty level: Medium
- * List of potential mentors: Claire Wang
+ * List of potential mentors: Claire Wang, Marya Belanger
  * Detailed description: [Ignition Robotics](https://ignitionrobotics.org/home) has a rich suite of tools and libraries that are under active development. Since its migration to Github, we expect more external contributors along aside internal developers to be involved. While we currently have a [contributing guide](https://ignitionrobotics.org/docs/all/contributing), it is very minimal. This project focuses on expanding the guide to include tools and tips that are used in developing and debugging ignition libraries, how to contribute, code style and programming conventions to follow and etc. A good example of the end-goal would look similar to [ROS 2 Contributing Guide](https://index.ros.org/doc/ros2/Contributing/#id4), with specific structure and design open to suggestions.
 
 ### Ignition Physics tutorials and API documentation

@@ -1,5 +1,5 @@
 # Overview
-This document describes a list of potential ideas created for the [2019 Google Season of Docs](https://developers.google.com/season-of-docs/). However, the ideas are open to everyone with interest on collaborating, and OSRF is open to new ideas. If you would like to suggest new projects please message gsod AT osrfoundation.org.
+This document describes a list of potential ideas created for the [2020 Google Season of Docs](https://developers.google.com/season-of-docs). However, the ideas are open to everyone with interest on collaborating, and Open Robotics is open to new ideas. If you would like to suggest new projects please message gsod AT osrfoundation.org.
 
 The following list shows a set of ideas that can extend the documentation of some of the open source projects led by OSRF. The ideas are organized into two main projects: [Gazebo](http://gazebosim.org/) and  [ROS](http://ros.org).
 

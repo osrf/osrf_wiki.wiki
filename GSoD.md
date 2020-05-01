@@ -31,7 +31,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
  * Prerequisites: Linux, Git, Markdown
  * Nice-to-haves: Physics, doxygen, C++
  * Difficulty level: Hard
- * List of potential mentors: Claire Wang
+ * List of potential mentors: Claire Wang, Steven Peters
  * Detailed Description: [Ignition Physics](https://github.com/ignitionrobotics/ign-physics) is the back-end of Ignition Gazebo simulation. It allows users to use external physics engine to power gazebo simulation. This project focuses on developing a set of tutorials on creating your own physics plugin that uses custom physics engine to power simulation, and improving current [API documentation](https://ignitionrobotics.org/api/physics/2.0/hierarchy.html) as mentioned in this [issue](https://github.com/ignitionrobotics/ign-physics/issues/9). The goal of this project is to help ease the contribution barrier to current physics library, thus expand our support for different physics engines in the long run.
 
 # Relevant resources

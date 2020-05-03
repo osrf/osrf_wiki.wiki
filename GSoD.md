@@ -13,13 +13,6 @@ The link between all projects is their open source nature and its relationship w
 
 For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
-### Ignition Gazebo tutorials and API documentation
- * Prerequisites: Linux, mercurial, markdown
- * Nice-to-haves: C++, robotics, doxygen
- * Difficulty level: Medium
- * List of potential mentors: Louise Poubel
- * Detailed description: [Ignition Gazebo](https://bitbucket.org/ignitionrobotics/ign-gazebo/) is the next generation of the Gazebo robot simulator. The project is moving in a fast pace, and we only have a few [tutorials](https://ignitionrobotics.org/api/gazebo/1.1/tutorials.html) so far. This project involves adding new tutorials and improving the existing [C++ API documentation](https://ignitionrobotics.org/api/gazebo/1.1/classes.html) so that downstream users can make the most of the simulator.
-
 ### Ignition Robotics on-boarding guide
  * Prerequisites: Linux, Git, Markdown
  * Nice-to-haves: C++, terminal commands

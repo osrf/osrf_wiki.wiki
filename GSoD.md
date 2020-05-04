@@ -11,7 +11,7 @@ The link between all the Ignition components is their open source nature and its
 
 # Ignition Robotics projects list
 
-For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
+For a general introduction on how to start contributing to Ignition, check out the [documentation](https://ignitionrobotics.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
 ### Ignition Robotics on-boarding guide
  * Prerequisites: Linux, Git, Markdown

@@ -24,11 +24,11 @@ For a general introduction on how to start contributing to ROS 2, check out the 
 
 ### Improve launch front-end support
 
-List of prerequisites: Experience with Linux and version control
-Description of programming skills: Python
-Difficulty level: Medium
-List of potential mentors: Jacob Perron
-The [*launch*](https://github.com/ros2/launch) system is heavily used by the community for configuring and executing ROS 2 systems.
+* List of prerequisites: Experience with Linux and version control
+* Description of programming skills: Python
+* Difficulty level: Medium
+* List of potential mentors: Jacob Perron
+* Detailed description: The [*launch*](https://github.com/ros2/launch) system is heavily used by the community for configuring and executing ROS 2 systems.
 It allows users to describe how to execute the many nodes and executables of their system with Python or markup languages like XML or YAML.
 You can find more information about launch by checking out [this tutorial](https://index.ros.org/doc/ros2/Tutorials/Launch-Files/Creating-Launch-Files/), [this architecture document](https://github.com/ros2/launch/blob/master/launch/doc/source/architecture.rst), or [this design document](http://design.ros2.org/articles/roslaunch.html), depending on what level of detail you're looking for.
 The core implementation of launch is written in Python, and it provides a rich set of features that users can leverage (e.g. events, substitutions, testing extensions).

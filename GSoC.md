@@ -18,6 +18,26 @@ The link between all projects is their open source nature and its relationship w
 For a general introduction on how to start contributing to Gazebo and Ignition, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
 
+# ROS 2 projects list
+
+For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org).
+
+### Improve launch front-end support
+
+List of prerequisites: Experience with Linux and version control
+Description of programming skills: Python
+Difficulty level: Medium
+List of potential mentors: Jacob Perron
+The [*launch*](https://github.com/ros2/launch) system is heavily used by the community for configuring and executing ROS 2 systems.
+It allows users to describe how to execute the many nodes and executables of their system with Python or markup languages like XML or YAML.
+You can find more information about launch by checking out [this tutorial](https://index.ros.org/doc/ros2/Tutorials/Launch-Files/Creating-Launch-Files/), [this architecture document](https://github.com/ros2/launch/blob/master/launch/doc/source/architecture.rst), or [this design document](http://design.ros2.org/articles/roslaunch.html), depending on what level of detail you're looking for.
+The core implementation of launch is written in Python, and it provides a rich set of features that users can leverage (e.g. events, substitutions, testing extensions).
+However, each feature must be independently exposed to the front-end interface so that people can use them in the markup language of their choice.
+A base set of features that currently have front-end support can be found [here](http://design.ros2.org/articles/roslaunch_xml.html), but there are many that still need support.
+This project is about adding front-end support for missing launch features.
+These features include: events, composable nodes, lifecycle nodes, and features related to the [*launch_testing*](https://github.com/ros2/launch/tree/master/launch_testing) framework.
+The number of features that are in scope for this project will depend on the skill level of the student.
+
 # Relevant resources
 ### Gazebo / Ignition
 [Ignition web page](https://ignitionrobotics.org)

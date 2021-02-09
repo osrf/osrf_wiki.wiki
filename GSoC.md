@@ -59,11 +59,13 @@ The number of features that are in scope for this project will depend on the ski
 
 [ROS tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
+[ROS 2 tutorials](https://index.ros.org/doc/ros2/Tutorials)
+
 [ROS Q&A](http://answers.ros.org/questions/)
 
-[ROS mailing list](https://code.ros.org/mailman/listinfo/ros-users)
+<!--[ROS mailing list](https://code.ros.org/mailman/listinfo/ros-users)-->
 
-[List of code repositories](http://www.ros.org/wiki/Repositories)
+[List of code repositories](https://index.ros.org/repos)
 
 ### RMF
 [RMF Core](https://github.com/osrf/rmf_core)

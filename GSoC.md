@@ -19,12 +19,20 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 
 ### Improve Ignition Rendering shader workflow
 
-
 * List of prerequisites: Experience with Linux and Version Control
 * Description of programming skills: C++, OpenGL, GL Shader Language
 * List of potential mentors: Michael Carroll
 * Detailed Description: There is currently not a generic or flexible way to experiment with shaders in Ignition Rendering.  The goal of this project would be to extend ignition-rendering and implement an ignition-gui plugin to allow users to modify shaders and get immediate visual feedback.  The idea would be to create GUI elements to allow users to write GLSL code, and when saved, this shader code would be compiled, checked, and then executed in an ignition rendering context.  The idea would be similar to other available tools like https://shaderfrog.com/
 
+### Machine Learning Extensions to Ignition Gazebo
+
+* List of prerequisites: Experience with Linux and Version Control
+* Description of programming skills: C++, OpenGL
+* List of potential mentors: Ashton Larkin, Michael Carroll
+* Detailed Description: Features and enhancements to improve data generation workflows in Gazebo, specifically for generating large datasets for deep learning algorithms.
+  * Add a "labelled scene" sensor: Rather than simulating a camera in a scene, produce an image with all of the pixels labelled based on their corresponding object ID, label, or category
+  * Add a "bounding box" sensor:  Based on labelled objects in the scene, generate ground truth bounding box annotations that can be used for training.
+  * Add APIs for programmatically perturbing scenes to rapidly generate datasets.
 
 # ROS 2 projects list
 

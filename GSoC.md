@@ -34,6 +34,13 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
   * Add a "bounding box" sensor:  Based on labelled objects in the scene, generate ground truth bounding box annotations that can be used for training.
   * Add APIs for programmatically perturbing scenes to rapidly generate datasets.
 
+### Add support for loading more mesh formats in Gazebo
+* List of prerequisites: Linux, mercurial
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Ian Chen
+* Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
+
 # ROS 2 projects list
 
 For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org).

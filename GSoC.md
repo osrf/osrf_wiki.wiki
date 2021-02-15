@@ -41,6 +41,14 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * List of potential mentors: Ian Chen
 * Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
 
+### Improve maritime support in Gazebo
+* List of prerequisites: Linux, mercurial
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Carlos Agüero
+* Detailed description: The goal of this project is to extend the simulation capabilities of Gazebo in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors, reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) VORC for examples of maritime projects using Gazebo classic.
+
+
 # ROS 2 projects list
 
 For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org).

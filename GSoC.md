@@ -26,7 +26,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 
 ### Machine Learning Extensions to Ignition Gazebo
 
-* List of prerequisites: Experience with Linux and Version Control
+* List of prerequisites: Experience with Linux and Version Control. Familiarity with data-related Machine Learning concepts (training vs validation vs test data, features vs labels, bounding boxes, etc.) is useful, but not required.
 * Description of programming skills: C++, OpenGL
 * List of potential mentors: Ashton Larkin, Michael Carroll
 * Detailed Description: Features and enhancements to improve data generation workflows in Gazebo, specifically for generating large datasets for deep learning algorithms.

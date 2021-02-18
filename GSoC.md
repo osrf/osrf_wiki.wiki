@@ -55,6 +55,13 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
  * List of potential mentors: Alejandro Hernández
  * Detailed description: [Ignition](https://ignitionrobotics.org/) is the new generation of the Gazebo simulator. It is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. [RVIZ](http://wiki.ros.org/rviz) is a 3D visualization environment for robots using ROS. An ideal candidate would be willing to continue improving [ign-rviz](https://github.com/ignitionrobotics/ign-rviz/).
 
+### New GUI widgets in Ignition Gazebo
+ * List of prerequisites: Experience with Linux, rendering, version control and interest in robotics
+ * Description of programming skills: C++, Git
+ * Difficulty level: Medium
+ * List of potential mentors: Alejandro Hernández
+ * Detailed description: The works involves porting a list of widgets features from Gazebo classic to Ignition Gazebo. Including new widgets that allow the users to debug their simulations and models. For example: visualize joints, wireframe, CoM, inertia, etc.
+
 # ROS 2 projects list
 
 For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org).

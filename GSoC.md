@@ -62,6 +62,13 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
  * List of potential mentors: Alejandro Hernández
  * Detailed description: The works involves porting a list of widgets features from Gazebo classic to Ignition Gazebo. Including new widgets that allow the users to debug their simulations and models. For example: visualize joints, wireframe, CoM, inertia, etc.
 
+### Support a rendering engine
+ * List of prerequisites: Experience with Linux, rendering, version control and interest in robotics
+ * Description of programming skills: C++, Git
+ * Difficulty level: Hard
+ * List of potential mentors: Alejandro Hernández
+ * Detailed description: The rendering component of Gazebo has been moved to its own library, [Ignition Rendering](https://bitbucket.org/ignitionrobotics/ign-rendering), and is now part of the [Ignition Robotics](https://ignitionrobotics.org) project. Ignition Rendering implements three different render engines: OGRE, OGRE 2 and Optix. The works involves to create a prototype with a different render engines, for example with [godot](https://github.com/godotengine/godot).
+
 # ROS 2 projects list
 
 For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org).

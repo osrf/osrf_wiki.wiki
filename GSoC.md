@@ -89,6 +89,16 @@ This project is about adding front-end support for missing launch features.
 These features include: events, composable nodes, lifecycle nodes, and features related to the [*launch_testing*](https://github.com/ros2/launch/tree/master/launch_testing) framework.
 The number of features that are in scope for this project will depend on the skill level of the student.
 
+# RMF projects list
+
+### Improve security coverage on RMF 
+
+* List of prerequisites: Experience with ROS2 and Linux
+* Description of programming skills: Bash, C++ and Python
+* Difficulty level: Medium
+* List of potential mentors: Marco A. Gutierrez
+* Detailed description: The Robotics Middleware Framework (RMF) is an open source software that provides a means to manage different sets or fleets of robots from different vendors withing a certain infrastructure. Specifically the rmf_core packages provide the centralized functions of the Robotics Middleware Framework (RMF). These include task queuing, conflict-free resource scheduling, utilities to help create robot fleet adapters, and so on. Security plays an important role when orchestrating robots on these scenarios. Currently there is only one of the [RMF Demos](https://github.com/osrf/rmf_demos) with the ROS security enabled ([the office](https://github.com/osrf/rmf_demos/blob/master/docs/secure_office_world.md)). The scope of this task goes through updating and expanding the coverage of this security not only on the demos but also by providing means to automatically deploy secured instances of the RMF environment. For more information regarding the security features of ROS you can check the [ROS 2 DDS-Security Integration](http://design.ros2.org/articles/ros2_dds_security.html) page.
+
 # Relevant resources
 ### Gazebo / Ignition
 [Ignition web page](https://ignitionrobotics.org)

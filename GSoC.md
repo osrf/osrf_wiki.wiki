@@ -62,7 +62,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
  * List of potential mentors: Alejandro Hernández
  * Detailed description: The works involves porting a list of widgets features from Gazebo classic to Ignition Gazebo. Including new widgets that allow the users to debug their simulations and models. For example: visualize joints, wireframe, CoM, inertia, etc.
 
-### Support a rendering engine
+### Support a new rendering engine
  * List of prerequisites: Experience with Linux, rendering, version control and interest in robotics
  * Description of programming skills: C++, Git
  * Difficulty level: Hard

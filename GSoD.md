@@ -20,3 +20,31 @@ For a general introduction on how to start contributing to Ignition, check out t
 [Ignition Robotics web page](https://ignitionrobotics.org/)
 
 [Ignition Robotics documentation](https://ignitionrobotics.org/docs)
+
+# ROS 2
+
+[ROS 2](https://docs.ros.org/en/foxy) is the next generation of the successful ROS project for enabling rapid development and deployment of robots in many fields.  Like ROS before it, ROS 2 serves a wide range of robotics applications and the field moves rapidly.  The project below are some ideas that would improve the ROS 2 documentation both for beginners and for more experienced users.
+
+## Project 1: Migrating https://design.ros2.org content
+
+### Background
+
+From the beginning of ROS 2, it has been driven by a series of design articles explaining why, what, and how certain decisions were made in ROS 2.  These design articles currently live at https://design.ros2.org .
+
+As ROS 2 has matured, however, it has become clear that we had too many documentation sources spread over too many places.  Additionally, some of the content on https://design.ros2.org needs to be updated to reflect the current reality.
+
+### Goal
+
+The goal of this project is to move all of the content currently housed at https://design.ros2.org, and deprecate the site.  The ultimate destination of that content is one of 3 places:
+
+1. Move to https://www.ros.org/reps.  This is the home of [REP](https://www.ros.org/reps/rep-0001.html), which are standards for ROS in general.  While each article is moved, it should be reviewed and updated as appropriate.
+1. Move to https://docs.ros.org/en/foxy.  This is the home of tutorials and high-level documentation for ROS 2.  While each article is moved, it should be reviewed and updated as appropriate.
+1. Remove outdated/irrelevant content completely.
+
+Besides moving the current content, we'll also want to go through the list of [open PRs](https://github.com/ros2/design/pulls) and move them to an appropriate place.
+
+At the end of the project, the following goals should be complete:
+- [ ] All content currently housed at https://github.com/ros2/design have been moved elsewhere.
+- [ ] Redirects are in place from https://design.ros2.org/articles/<article> to the new home.
+- [ ] All open issues and PRs at https://github.com/ros2/design have been moved elsewhere.
+- [ ] The https://github.com/ros2/design repository is archived.

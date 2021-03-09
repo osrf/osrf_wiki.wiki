@@ -76,7 +76,7 @@ At the end of this project, one or more of the following tutorials should be com
 - [ ] Debugging
 - [ ] Testing (audrow)
 
-# Suggested Topics from the Community
+## Project 3: Suggested Topics from the Community
 
 In late 2020 we looked at the most viewed and most unanswered questions on [answers.ros.org](http://answers.ros.org). The first chart shows the question tags that were not answered frequently on ROS Answers.
 

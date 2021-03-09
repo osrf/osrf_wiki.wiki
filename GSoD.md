@@ -1,6 +1,8 @@
 # Overview
 This document describes a list of potential ideas created for the [2021 Google Season of Docs](https://developers.google.com/season-of-docs). However, the ideas are open to everyone with interest on collaborating, and Open Robotics is open to new ideas. If you would like to suggest new projects please message gsod AT osrfoundation.org.
 
+# Ignition Robotics
+
 The following list shows a set of ideas that can extend the documentation of the Ignition Robotics open source project led by OSRF.
 
 Ignition Robotics is a suite of tools, libraries, and cloud services designed to iterate quickly on design concepts and robot control strategies. Ignition's leading robotics simulator, Gazebo, plays a central role by providing a robust and proven environment in which to create and test autonomous platforms.
@@ -9,13 +11,12 @@ Gazebo has a long history spanning over 16 years, from its humble origins as a r
 
 The link between all the Ignition components is their open source nature and its relationship with robotics. Browse through the list and do not hesitate to contact us if you wish to participate in any of the projects. Share with us your thoughts and ideas on any future improvement or project you may have.
 
-# Ignition Robotics projects list
+## Ignition Robotics projects list
 
 For a general introduction on how to start contributing to Ignition, check out the [documentation](https://ignitionrobotics.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
-# Relevant resources
+## Relevant resources
 
 [Ignition Robotics web page](https://ignitionrobotics.org/)
 
 [Ignition Robotics documentation](https://ignitionrobotics.org/docs)
-

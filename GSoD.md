@@ -61,16 +61,17 @@ The goal of this project is to write technical articles explaining some of the i
 
 At the end of this project, one or more of the following tutorials should be complete:
 - [ ] tf2
-- [ ] Launch
+- [ ] Launch (audrow)
 - [ ] rostime
 - [ ] QoS settings
 - [ ] Executors / spinners
 - [ ] Composition
 - [ ] Lifecycle Nodes
-- [ ] Logging
+- [ ] Logging (audrow)
 - [ ] RQt*
 - [ ] RViz
 - [ ] rosdep
-- [ ] Build system (ament)
-- [ ] Docker
+- [ ] Build system (ament) (audrow)
+- [ ] Docker (audrow)
 - [ ] Debugging
+- [ ] Testing (audrow)

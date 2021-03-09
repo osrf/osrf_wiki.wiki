@@ -75,3 +75,13 @@ At the end of this project, one or more of the following tutorials should be com
 - [ ] Docker (audrow)
 - [ ] Debugging
 - [ ] Testing (audrow)
+
+# Suggested Topics from the Community
+
+In late 2020 we looked at the most viewed and most unanswered questions on [answers.ros.org](http://answers.ros.org). The first chart shows the question tags that were not answered frequently on ROS Answers.
+
+![](https://i.imgur.com/SfGknKo.png)
+This plot shows the least frequently answered question tags in 2020. These are areas that could use addtional documentation.
+
+![](https://i.imgur.com/LjCMaAq.png)
+We also examined the most viewed question tags on ROS answers. This plot shows topics that are searched for / viewed on ROS Answers. 

@@ -48,3 +48,29 @@ At the end of the project, the following goals should be complete:
 - [ ] Redirects are in place from https://design.ros2.org/articles/<article> to the new home.
 - [ ] All open issues and PRs at https://github.com/ros2/design have been moved elsewhere.
 - [ ] The https://github.com/ros2/design repository is archived.
+
+## Project 2: Create intermediate tutorials for ROS 2
+
+### Background
+
+ROS 2 currently has a pretty good set of [beginner tutorials](https://docs.ros.org/en/foxy/Tutorials.html#tutorials).  Once a user has gotten through the beginner tutorials, however, ROS 2 is currently lacking a coherent set of guides for some of the intermediate concepts.
+
+### Goal
+
+The goal of this project is to write technical articles explaining some of the intermediate concepts.  To accomplish this goal, the writer will have to do interviews with members of the ROS 2 development team to understand the technical concept, and then put that concept together into a easy-to-explain article.
+
+At the end of this project, one or more of the following tutorials should be complete:
+- [ ] tf2
+- [ ] Launch
+- [ ] rostime
+- [ ] QoS settings
+- [ ] Executors / spinners
+- [ ] Composition
+- [ ] Lifecycle Nodes
+- [ ] Logging
+- [ ] RQt*
+- [ ] RViz
+- [ ] rosdep
+- [ ] Build system (ament)
+- [ ] Docker
+- [ ] Debugging

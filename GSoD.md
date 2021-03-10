@@ -81,7 +81,30 @@ At the end of this project, one or more of the following tutorials should be com
 In late 2020 we looked at the most viewed and most unanswered questions on [answers.ros.org](http://answers.ros.org). The first chart shows the question tags that were not answered frequently on ROS Answers.
 
 ![](https://i.imgur.com/SfGknKo.png)
+
 This plot shows the least frequently answered question tags in 2020. These are areas that could use addtional documentation.
 
 ![](https://i.imgur.com/LjCMaAq.png)
+
 We also examined the most viewed question tags on ROS answers. This plot shows topics that are searched for / viewed on ROS Answers. 
+
+# RMF 
+
+[RMF](https://github.com/open-rmf/) (Robotics Middleware Framework) is a collection of reusable, scalable libraries and tools building on top of ROS 2 that enable the interoperability of heterogeneous fleets of any type of robotic systems. RMF utilizes standardized communication protocols to infrastructure, environments and automation where robots are deployed to optimize the use of critical resources (i.e. robots, lifts, doors, passageways, etc). It adds intelligence to the system through resource allocation and prevents conflicts over shared resources.
+
+## Project 1: Tutorials and documentation
+
+### Background
+
+As one of the youngest projects at open robotics documentation is key in getting new people started and interested in the software. Even though there is a ["ROS 2 multi-robots book"](https://osrf.github.io/ros2multirobotbook) that documents the software and explains almost all you need to get started, tutorials always play a key part on getting newcomers onboard in an easy and fast manner. On top of that, due to the fast changes the framework goes through, constant updates to the book and other types of documentation is always needed. 
+
+### Goal
+
+The goal of this project is to provide entry-level and up-to-date documentation for the RMF project. It will consist of creating a set of tutorials that cover how to use RMF in almost every possible aspect. It also includes updating the ["RMF book"](https://osrf.github.io/ros2multirobotbook) with the latest software changes as well as keeping READMEs in the [repos](https://github.com/open-rmf/) and other sources up to date.
+
+At the end of the project, the following goals should be complete:
+- [ ] Tutorials for all RMF features
+- [ ] Update the ["RMF book"](https://osrf.github.io/ros2multirobotbook) to the latest version of RMF
+- [ ] Review READMEs for updates on latest RMF Changes
+- [ ] Review and/or write guidelines and policies for RMF contributions
+- [ ] Review other types of RMF documentation (man pages, CLI help...)

@@ -6,12 +6,7 @@ This project is based on the [GSoD exploration document](https://github.com/osrf
 
 ### Who is Open Robotics
 
-Open Robotics is an independent non-profit organization in Mountain View, California. Our mission is to support the development, distribution, and adoption of open source software for use in robotics research, education, and product development. Our work is supported by contracts, grants, and donations from government and industry. At the time of writing, we have a full-time staff of 45, mostly software engineers.
-
-Working with our global community, we offer two open platforms: ROS and Gazebo. Program your robots with ROS and simulate them with Gazebo. These tools are widely deployed in production environments around the world. They are also relied upon by hundreds of thousands of robotics researchers, educators, students, and hobbyists.
-
-ROS (Robot Operating System) is a software development kit that helps you build robot applications. From drivers to state-of-the-art algorithms, and with powerful developer tools, ROS has what you need for your next robotics project. And it's all open source.
-
+Open Robotics is a leader in a global community of robotics engineers, scientists, hobbyists, and entrepreneurs. We’re committed to developing and supporting open source robotics software, in particular the ROS (Robot Operating System) tools and libraries (http://ros.org) and the Gazebo simulator (http://gazebosim.org). This software is used and developed by people in labs and companies around the world, many of whom will come together for the annual ROS Developer Conference, ROSCon (http://roscon.ros.org/). We believe that Google Season of Docs will help to encourage more contributions and further promote a sense of community-driven software. As a bonus, the robotics community will also get new and exciting documentation.
 
 ### Details about the intermediate tutorials project for ROS2
 
@@ -48,7 +43,7 @@ This plot shows the least frequently answered question tags in 2020. These are a
 
 We also examined the most viewed question tags on ROS answers. This plot shows topics that are searched for / viewed on ROS Answers.
 
-After the projection completition we plan to advertise the new intermediate level tutorials among our community. A few months later (around late 2021), we plan to generate similar plots to confirm that the topics captured in the new tutorials are less frequently asked and more importantly, the questions associated to these topics are more frequently answered.
+After the projection completition we plan to advertise the new intermediate level tutorials among our community. A few months later (around late 2021), we plan to generate similar plots to confirm that the topics captured in the new tutorials are less frequently asked and, more importantly, the questions associated to these topics are more frequently answered.
 
 ### Budget
 
@@ -57,6 +52,25 @@ After the projection completition we plan to advertise the new intermediate leve
 | Technical writer interviews with developers with the developers,<br/>new tutorials, and post-validation with developers | $6000 | $6000          |                    |
 | Mentor stipends      | 500      |   $7000          | 2 mentor stipends x 500 each | 
 
+### Additional information
+
+We have quite a few experience generating documentation and tutorials. ROS, one of our main open source projects, uses a wiki that any developer can update when releasing their own packages.
+
+http://wiki.ros.org/
+
+In addition, we autogenerate API documentation from the source code and it is published on http://docs.ros.org/ . 
+
+Other examples are the tutorials that we created for our 3D robotic simulator project, Gazebo:
+
+http://gazebosim.org/tutorials
+
+Most recently, a new documentation system was created for a group of libraries named Ignition Robotics that we also lead:
+
+https://ignitionrobotics.org/docs
+
+All these projects are open source and the documentation is produced in different ways. Sometimes it is an open wiki and other times requires a pull request, review, and multiple approvals.
+
+Open Robotics has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020 and 2021. We also participated in the 2020 edition of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
 # Ignition Robotics
 
 The following list shows a set of ideas that can extend the documentation of the Ignition Robotics open source project led by OSRF.

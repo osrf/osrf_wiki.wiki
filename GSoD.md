@@ -1,5 +1,61 @@
 # Overview
-This document describes a list of potential ideas created for the [2021 Google Season of Docs](https://developers.google.com/season-of-docs). However, the ideas are open to everyone with interest on collaborating, and Open Robotics is open to new ideas. If you would like to suggest new projects please message gsod AT osrfoundation.org.
+This document describes the project proposal created for the [2021 Google Season of Docs](https://developers.google.com/season-of-docs). 
+This project is based on the [GSoD exploration document](https://github.com/osrf/osrf_wiki/wiki/GSoD_exploration), where we discussed multiple documentation ideas. If you have any questions please message gsod AT osrfoundation.org.
+
+# Create intermediate tutorials for ROS 2 - Open Robotics
+
+### Who is Open Robotics
+
+Open Robotics is an independent non-profit organization in Mountain View, California. Our mission is to support the development, distribution, and adoption of open source software for use in robotics research, education, and product development. Our work is supported by contracts, grants, and donations from government and industry. At the time of writing, we have a full-time staff of 45, mostly software engineers.
+
+Working with our global community, we offer two open platforms: ROS and Gazebo. Program your robots with ROS and simulate them with Gazebo. These tools are widely deployed in production environments around the world. They are also relied upon by hundreds of thousands of robotics researchers, educators, students, and hobbyists.
+
+ROS (Robot Operating System) is a software development kit that helps you build robot applications. From drivers to state-of-the-art algorithms, and with powerful developer tools, ROS has what you need for your next robotics project. And it's all open source.
+
+
+### Details about the intermediate tutorials project for ROS2
+
+ROS 2 currently has a pretty good set of [beginner tutorials](https://docs.ros.org/en/foxy/Tutorials.html#tutorials).  Once a user has gotten through the beginner tutorials, however, ROS 2 is currently lacking a coherent set of guides for some of the intermediate concepts.
+
+The goal of this project is to write technical articles explaining some of the intermediate concepts.  To accomplish this goal, the writer will have to do interviews with members of the ROS 2 development team to understand the technical concept, and then put that concept together into a easy-to-explain article.
+
+At the end of this project, one or more of the following tutorials should be complete:
+- [ ] tf2
+- [ ] Launch (audrow)
+- [ ] rostime
+- [ ] QoS settings
+- [ ] Executors / spinners
+- [ ] Composition
+- [ ] Lifecycle Nodes
+- [ ] Logging (audrow)
+- [ ] RQt*
+- [ ] RViz
+- [ ] rosdep
+- [ ] Build system (ament) (audrow)
+- [ ] Docker (audrow)
+- [ ] Debugging
+- [ ] Testing (audrow)
+
+### Measuring the project's success
+
+In late 2020 we looked at the most viewed and most unanswered questions on [answers.ros.org](http://answers.ros.org). The first chart shows the question tags that were not answered frequently on ROS Answers.
+
+![](https://i.imgur.com/SfGknKo.png)
+
+This plot shows the least frequently answered question tags in 2020. These are areas that could use additional documentation.
+
+![](https://i.imgur.com/LjCMaAq.png)
+
+We also examined the most viewed question tags on ROS answers. This plot shows topics that are searched for / viewed on ROS Answers.
+
+After the projection completition we plan to advertise the new intermediate level tutorials among our community. A few months later (around late 2021), we plan to generate similar plots to confirm that the topics captured in the new tutorials are less frequently asked and more importantly, the questions associated to these topics are more frequently answered.
+
+### Budget
+
+| Budget item   | Amount        | Running Total  | Notes/justifications
+| ------------- |:-------------:| --------------:| ------------------:|
+| Technical writer interviews with developers with the developers,<br/>new tutorials, and post-validation with developers | $6000 | $6000          |                    |
+| Mentor stipends      | 500      |   $7000          | 2 mentor stipends x 500 each | 
 
 # Ignition Robotics
 

@@ -71,3 +71,35 @@ https://ignitionrobotics.org/docs
 All these projects are open source and the documentation is produced in different ways. Sometimes it is an open wiki and other times requires a pull request, review, and multiple approvals.
 
 Open Robotics has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020 and 2021. We also participated in the 2020 edition of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
+
+### Application template
+
+If you meet the general requirements and are interested in working on the OSRF project during the Google Season of Docs, you can apply by:
+
+ * Sending an email to: gsod@osrfoundation.org , with the subject line: GSoD Application
+ * Your application should include the following information:
+
+### Contact information
+ * Your name
+ * A phone number
+ * An email address where we can reach you for daily communication
+
+### Coursework
+Please list relevant technical courses you have taken.  In particular, we are interested in your background in:
+
+ * Robotics
+ * Software engineering
+
+### Experience
+Please list any experience you’ve had writing technical documentation.  For each example, please include a brief description of the overall project along with the specific contributions you made and when you made them.
+
+In addition to the above information, we are interested in concrete examples of your work, which may include:
+
+ * Documentation samples: please send an example of documentation you have written that you are proud of; be prepared to answer questions about it.
+ * Publications: if you have participated in undergraduate or graduate research, please include a copy of any relevant publications.
+ * Specialized skills: if you have experience/skills in particular areas that you believe would be useful to one of our projects, please let us know.
+ * Personal website: if you have a website that discusses your research or other projects, please include a link.
+ * References: names and contact information for people you have worked with who can recommend you.
+
+### Statement of intent
+In a paragraph or two, describe your interests and background.  Please tell us why you’d like to work on our GSoD project.

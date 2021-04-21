@@ -1,5 +1,5 @@
 # Overview
-This document describes the project proposal created for the [2021 Google Season of Docs](https://developers.google.com/season-of-docs). 
+This document describes the project proposal created for the [2021 Google Season of Docs](https:/https://developers.google.com/season-of-docs//developers.google.com/season-of-docs). 
 This project is based on the [GSoD exploration document](https://github.com/osrf/osrf_wiki/wiki/GSoD_exploration), where we discussed multiple documentation ideas. If you have any questions please message gsod AT osrfoundation.org.
 
 # Create intermediate tutorials for ROS 2 - Open Robotics
@@ -72,14 +72,14 @@ All these projects are open source and the documentation is produced in differen
 
 Open Robotics has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020 and 2021. We also participated in the 2020 edition of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
 
-### Application template
+### Application Template
 
 If you meet the general requirements and are interested in working on the OSRF project during the Google Season of Docs, you can apply by:
 
  * Sending an email to: gsod@osrfoundation.org , with the subject line: GSoD Application
  * Your application should include the following information:
 
-### Contact information
+### Contact Information
  * Your name
  * A phone number
  * An email address where we can reach you for daily communication
@@ -101,7 +101,8 @@ In addition to the above information, we are interested in concrete examples of 
  * Personal website: if you have a website that discusses your research or other projects, please include a link.
  * References: names and contact information for people you have worked with who can recommend you.
 
-### Statement of intent
-In a paragraph or two, describe your interests and background.  Please tell us why you’d like to work on our GSoD project.
+### Statement of Intent
+
+In a paragraph or two, describe your interests and background.  Please tell us why you’d like to work on our GSoD project, what topics you would like to cover, and why you think it is important to cover them. 
 
 # Applications are due no later than April 23rd, 2021, at 11:59pm PST 

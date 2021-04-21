@@ -99,6 +99,7 @@ In addition to the above information, we are interested in concrete examples of 
  * Publications: if you have participated in undergraduate or graduate research, please include a copy of any relevant publications.
  * Specialized skills: if you have experience/skills in particular areas that you believe would be useful to one of our projects, please let us know.
  * Personal website: if you have a website that discusses your research or other projects, please include a link.
+ * Personal projects: do you have a website, github/gitlab repo, blog post, video, or other work you think we would find interesting and relevant? Please include it in your application. 
  * References: names and contact information for people you have worked with who can recommend you.
 
 ### Statement of Intent

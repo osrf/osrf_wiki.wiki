@@ -15,17 +15,17 @@ ROS 2 currently has a pretty good set of [beginner tutorials](https://docs.ros.o
 The goal of this project is to write technical articles explaining some of the intermediate concepts.  To accomplish this goal, the writer will have to do interviews with members of the ROS 2 development team to understand the technical concept, and then put that concept together into a easy-to-explain article.
 
 At the end of this project, one or more of the following tutorials should be complete:
-- [ ] tf2
+- [ ] tf2 (alex)
 - [ ] Launch (audrow)
 - [ ] rostime
-- [ ] QoS settings
+- [ ] QoS settings (alex)
 - [ ] Executors / spinners
 - [ ] Composition
 - [ ] Lifecycle Nodes
 - [ ] Logging (audrow)
 - [ ] RQt*
 - [ ] RViz
-- [ ] rosdep
+- [ ] rosdep (alex)
 - [ ] Build system (ament) (audrow)
 - [ ] Docker (audrow)
 - [ ] Debugging

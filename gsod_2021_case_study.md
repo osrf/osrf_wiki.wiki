@@ -13,7 +13,7 @@ https://github.com/osrf/osrf_wiki/wiki/GSoD
 
 ### Creating the proposal
 
-The Open Robotics team heard about the Season of Docs program last year from Google's Open Source Programs Office. We internally discussed the program and created a first document where interested mentors contributed with ideas. Then, the discussion continue and we converged to the final proposal. 
+The Open Robotics team heard about the Season of Docs program last year from Google's Open Source Programs Office. We internally discussed the program and created a first document where interested mentors contributed with ideas. Then, the discussion continued and we converged to the final proposal. 
 
 ### Budget
 

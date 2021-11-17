@@ -25,6 +25,7 @@ The core team working on this project was:
   * Alejandro Hernández (mentor)
   * Audrow Nash (mentor)
   * Carlos Agüero (org coordinator)
+  * Shyngyskhan Abilkassov (technical writer)
 
 **ToDo**
 

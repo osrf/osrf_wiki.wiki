@@ -38,6 +38,13 @@ Related issues [1](https://github.com/ignitionrobotics/ign-math/issues/300) and 
 
 For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org).
 
+### Prototype multi-transport support in ROS 2
+* List of prerequisites: Linux, ROS 2
+* Description of programming skills: C, C++
+* Difficulty level: Medium-High
+* List of potential mentors: Geoffrey Biggs
+* Detailed description: Currently ROS 2 supports only a single loaded transport (or "RMW implementation") at a time. This means that support for multiple transports, such as DDS and a shared memory transport at the same time, has to be supported by each RMW implementation. This project aims to understand what would be required to allow per-topic/service selection of the underlying data transport by users of ROS 2 (i.e. node authors).
+
 # RMF projects list
 
 # Relevant resources

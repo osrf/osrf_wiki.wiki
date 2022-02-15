@@ -24,7 +24,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * Description of programming skills: C++
 * Difficulty level: Medium
 * List of potential mentors: Carlos Agüero
-* Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors, reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) for examples of maritime projects using Gazebo classic.
+* Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) for examples of maritime projects using Gazebo classic.
 
 ### Improve ign-math 
 * List of prerequisites: Linux, git
@@ -33,6 +33,28 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * List of potential mentors: Alejandro Hernández
 * Detailed description: Users learning about Ignition Math should be able to refer to simple examples to learn how to use the APIs. We should have examples in C++, as well as any scripting languages that we support (currently Ruby and Python). This task may include support Ruby interfaces.
 Related issues [1](https://github.com/ignitionrobotics/ign-math/issues/300) and [2](https://github.com/ignitionrobotics/ign-math/issues/302)
+
+### Mininet-WiFi Ignition
+* List of prerequisites: Linux, git
+* Description of programming skills: C++ and python
+* Difficulty level: Medium-Hard
+* List of potential mentors: Arjo Chakravarty
+* Detailed description: Robots often move in and out of wifi networks in real world deployments. [Mininet-wifi](https://mininet-wifi.github.io/#:~:text=Mininet%2DWiFi%20is%20a%20fork,the%2080211_hwsim%20wireless%20simulation%20driver.) is a tool which simulates
+wireless networks at a kernel level. It would be interesting to see what it takes to integrate ignition with the above mentioned tool or a similar tool. Would be useful for people wanting to test robustness of their robot software in the event of wifi outages.
+
+### Texture Domain Randomization
+* List of prerequisites: Linux, git
+* Description of programming skills: C++ and python
+* Difficulty level: Medium
+* List of potential mentors: Arjo Chakravarty
+* Detailed description: [Domain randomization](https://lilianweng.github.io/lil-log/2019/05/05/domain-randomization.html) is a technique used in Sim2Real scenarios. This project will focus on creating a camera which randomizes object textures. A stretch goal would be to actually use this in a simple real world object recgnition demo.
+
+### Tools for creating new ignition projects
+* List of prerequisites: Linux, git
+* Description of programming skills: C++ and python
+* Difficulty level: Easy
+* List of potential mentors: Arjo Chakravarty
+* Detailed description: Currently setting up a new ignition gazebo project is a pretty non-trivial task with a lot of boilerplate involved. If you are adding models, worlds and plugins you need to setup a bunch of environment variable. Depending on how you use it significant amount of time must often be spent to setup ignition so that users can add their own worlds and models. This project is pretty open ended but the end product should be something which allows users to immediately create a project folder where they can add their models, worlds and plugins. A possible end product could be something like `ros2 pkg create` but with support for ignition.
 
 # ROS 2 projects list
 

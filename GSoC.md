@@ -54,7 +54,7 @@ wireless networks at a kernel level. It would be interesting to see what it take
 * Description of programming skills: C++ and python
 * Difficulty level: Easy
 * List of potential mentors: Arjo Chakravarty
-* Detailed description: Currently setting up a new ignition gazebo project is a pretty non-trivial task with a lot of boilerplate involved. If you are adding models, worlds and plugins you need to setup a bunch of environment variable. Depending on how you use it significant amount of time must often be spent to setup ignition so that users can add their own worlds and models. This project is pretty open ended but the end product should be something which allows users to immediately create a project folder where they can add their models, worlds and plugins. A possible end product could be something like `ros2 pkg create` but with support for ignition.
+* Detailed description: Currently setting up a new ignition gazebo project is a pretty non-trivial task with a lot of boilerplate involved. If you are adding models, worlds and plugins you need to setup a bunch of environment variable. Depending on how you use it significant amount of time must often be spent to setup ignition so that users can add their own worlds and models. This project is pretty open ended but the end product should be something which allows users to immediately create a project folder where they can add their models, worlds and plugins. A possible end product could be something like `ros2 pkg create` but with support for ignition. See Also: https://github.com/ignitionrobotics/ign-cmake/issues/185
 
 # ROS 2 projects list
 

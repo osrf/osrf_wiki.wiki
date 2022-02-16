@@ -1,5 +1,5 @@
 # Overview
-This document describes a list of potential ideas created for the [2021 Google Season of Docs](https://developers.google.com/season-of-docs). However, the ideas are open to everyone with interest on collaborating, and Open Robotics is open to new ideas. If you would like to suggest new projects please message gsod AT osrfoundation.org.
+This document describes a list of potential ideas created for the [2022 Google Season of Docs](https://developers.google.com/season-of-docs). However, the ideas are open to everyone with interest on collaborating, and Open Robotics is open to new ideas. If you would like to suggest new projects please message gsod AT osrfoundation.org.
 
 # Ignition Robotics
 

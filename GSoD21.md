@@ -1,5 +1,5 @@
 # Overview
-This document describes the project proposal created for the [2021 Google Season of Docs](https:/https://developers.google.com/season-of-docs//developers.google.com/season-of-docs). 
+This document describes the project proposal created for the [2021 Google Season of Docs](https://developers.google.com/season-of-docs). 
 This project is based on the [GSoD exploration document](https://github.com/osrf/osrf_wiki/wiki/GSoD_exploration), where we discussed multiple documentation ideas. If you have any questions please message gsod AT osrfoundation.org.
 
 # Create intermediate tutorials for ROS 2 - Open Robotics

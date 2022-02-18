@@ -105,5 +105,3 @@ In addition to the above information, we are interested in concrete examples of 
 ### Statement of Intent
 
 In a paragraph or two, describe your interests and background.  Please tell us why you’d like to work on our GSoD project, what topics you would like to cover, and why you think it is important to cover them. 
-
-# Applications are due no later than April 23rd, 2021, at 11:59pm PST 

@@ -31,4 +31,11 @@ Related issues [1](https://github.com/ignitionrobotics/ign-math/issues/300) and 
 
 # ROS 2
 
+## ROS 2/Ignition cases
+* List of prerequisites: Linux, git, ROS, Ignition
+* Description of programming skills: C++ and python
+* Difficulty level: Medium
+* List of potential mentors: Alejandro Hernández
+* Detailed description: We should create introductory tutorials, New ROS 2 developers can easily launch and tweak a full robot development environment even if they don't have a physical robot. [Related issue](https://github.com/ignitionrobotics/docs/issues/222).
+
 [ROS 2](https://docs.ros.org/en/foxy) is the next generation of the successful ROS project for enabling rapid development and deployment of robots in many fields.  Like ROS before it, ROS 2 serves a wide range of robotics applications and the field moves rapidly.  The project below are some ideas that would improve the ROS 2 documentation both for beginners and for more experienced users.

@@ -26,6 +26,13 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * List of potential mentors: Carlos Agüero
 * Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) for examples of maritime projects using Gazebo classic.
 
+### RVIZ based on Ignition Rendering Library
+ * List of prerequisites: Experience with Linux, rendering, version control and interest in robotics
+ * Description of programming skills: C++, Git
+ * Difficulty level: Medium
+ * List of potential mentors: Alejandro Hernández
+ * Detailed description: [Ignition](https://ignitionrobotics.org/) is the new generation of the Gazebo simulator. It is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. [RVIZ](http://wiki.ros.org/rviz) is a 3D visualization environment for robots using ROS. An ideal candidate would be willing to continue improving [ign-rviz](https://github.com/ignitionrobotics/ign-rviz/).
+
 ### Mininet-WiFi Ignition
 * List of prerequisites: Linux, git
 * Description of programming skills: C++ and python

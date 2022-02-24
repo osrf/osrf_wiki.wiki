@@ -26,6 +26,13 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * List of potential mentors: Carlos Agüero
 * Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) for examples of maritime projects using Gazebo classic.
 
+### Add support for loading more mesh formats in Gazebo
+* List of prerequisites: Linux, mercurial
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Alejandro Hernández
+* Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
+
 ### RVIZ based on Ignition Rendering Library
  * List of prerequisites: Experience with Linux, rendering, version control and interest in robotics
  * Description of programming skills: C++, Git

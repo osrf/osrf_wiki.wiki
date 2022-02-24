@@ -26,14 +26,6 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * List of potential mentors: Carlos Agüero
 * Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) for examples of maritime projects using Gazebo classic.
 
-### Improve ign-math 
-* List of prerequisites: Linux, git
-* Description of programming skills: C++ and python
-* Difficulty level: Medium
-* List of potential mentors: Alejandro Hernández
-* Detailed description: Users learning about Ignition Math should be able to refer to simple examples to learn how to use the APIs. We should have examples in C++, as well as any scripting languages that we support (currently Ruby and Python). This task may include support Ruby interfaces.
-Related issues [1](https://github.com/ignitionrobotics/ign-math/issues/300) and [2](https://github.com/ignitionrobotics/ign-math/issues/302)
-
 ### Mininet-WiFi Ignition
 * List of prerequisites: Linux, git
 * Description of programming skills: C++ and python

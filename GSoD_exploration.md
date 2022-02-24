@@ -15,6 +15,14 @@ The link between all the Ignition components is their open source nature and its
 
 For a general introduction on how to start contributing to Ignition, check out the [documentation](https://ignitionrobotics.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
+### Improve ign-math 
+* List of prerequisites: Linux, git
+* Description of programming skills: C++ and python
+* Difficulty level: Medium
+* List of potential mentors: Alejandro Hernández
+* Detailed description: Users learning about Ignition Math should be able to refer to simple examples to learn how to use the APIs. We should have examples in C++, as well as any scripting languages that we support (currently Ruby and Python). This task may include support Ruby interfaces.
+Related issues [1](https://github.com/ignitionrobotics/ign-math/issues/300) and [2](https://github.com/ignitionrobotics/ign-math/issues/302)
+
 ## Relevant resources
 
 [Ignition Robotics web page](https://ignitionrobotics.org/)

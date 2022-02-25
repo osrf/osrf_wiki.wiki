@@ -1,7 +1,7 @@
 # Overview
 This document describes a list of potential ideas created for the [2022 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are open to everyone with interest on collaborating, and OSRF is open to new ideas. Feel free to use our application template below to request your interest in some of the projects. If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
-The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into three main projects: Simulation ([Gazebo](http://gazebosim.org/) / [Ignition](https://ignitionrobotics.org)), [ROS](http://ros.org) and [Open-RMF](https://www.open-rmf.org/).
+The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into two main projects: Simulation ([Gazebo](http://gazebosim.org/) / [Ignition](https://ignitionrobotics.org)) and [ROS](http://ros.org).
 
 **Gazebo** is a multi-robot simulator for outdoor environments. It is capable of simulating a population of robots, sensors and objects, but does so in a three-dimensional world. It generates both realistic sensor feedback and interactions between physically plausible objects.
 
@@ -9,7 +9,7 @@ The following list shows a set of ideas that can extend the functionality of som
 
 **ROS** (Robot Operating System) provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
 
-The **Open Robotics Middleware Framework (Open-RMF)** is a free, open source, modular software system that enables robotic system interoperability. Open-RMF coordinates multiple fleets of indoor and outdoor robots with typical robotic use cases and integrates them with elevators/lifts, doors and other infrastructure.
+<!--The **Open Robotics Middleware Framework (Open-RMF)** is a free, open source, modular software system that enables robotic system interoperability. Open-RMF coordinates multiple fleets of indoor and outdoor robots with typical robotic use cases and integrates them with elevators/lifts, doors and other infrastructure.-->
 
 <!--**MoveIt!** is state of the art software for mobile manipulation, incorporating the latest advances in motion planning, manipulation, 3D perception, kinematics, control and navigation. It provides an easy-to-use platform for developing advanced robotics applications, evaluating new robot designs and building integrated robotics products for industrial, commercial, R&D and other domains.-->
 
@@ -110,11 +110,11 @@ For a general introduction on how to start contributing to ROS 2, check out the 
 [List of code repositories](https://index.ros.org/repos)
 
 ### RMF
-[RMF Core](https://github.com/osrf/rmf_core)
+<!--[RMF Core](https://github.com/osrf/rmf_core)
 
 [RMF Presentation at ROSCon 2019](https://vimeo.com/378682748))
 
-[SOSS Github code and issues](https://github.com/osrf/soss)
+[SOSS Github code and issues](https://github.com/osrf/soss) -->
 
 # Application template for students
 If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code, you can apply by:

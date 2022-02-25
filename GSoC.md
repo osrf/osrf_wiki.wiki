@@ -25,7 +25,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * Difficulty level: Medium
 * List of potential mentors: Carlos Agüero
 * Expected size: 350h.
-* Expected outcome: Create a set of new system containing new functionality for the simulation. E.g.: waves, DVL, etc.
+* Expected outcome: Create a set of new Ignition systems/plugins containing new functionality for the simulation. E.g.: waves, DVL, etc.
 * Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) for examples of maritime projects using Gazebo classic.
 
 ### Add support for loading more mesh formats in Gazebo

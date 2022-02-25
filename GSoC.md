@@ -25,6 +25,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * Difficulty level: Medium
 * List of potential mentors: Carlos Agüero
 * Expected size: 350h.
+* Expected outcome: Create a set of new system containing new functionality for the simulation. E.g.: waves, DVL, etc.
 * Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [VRX](https://github.com/osrf/vrx) or [VORC](https://github.com/osrf/vorc) for examples of maritime projects using Gazebo classic.
 
 ### Add support for loading more mesh formats in Gazebo
@@ -33,6 +34,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * Difficulty level: Medium
 * List of potential mentors: Alejandro Hernández
 * Expected size: 350h.
+* Expected outcome: Being able to load a model referencing a glTF2 or FBX mesh.
 * Detailed description: Gazebo currently supports loading collada, obj, and stl mesh files. The goal of this project is to extend the mesh loader to support other popular mesh formats like glTF2 and FBX. The scope includes first evaluating alternative open source mesh loading libraries out there (e.g. assimp), and determining the best path forward to adding the new mesh loading capability into Gazebo. The student will write unit and integration tests for the new features added, and create a sample world demonstrating loading of various mesh formats.
 
 ### RVIZ based on Ignition Rendering Library
@@ -41,6 +43,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
  * Difficulty level: Medium
  * List of potential mentors: Alejandro Hernández
  * Expected size: 350h.
+ * Expected outcome: Being able to run RVIZ with more Ignition components in it. 
  * Detailed description: [Ignition](https://ignitionrobotics.org/) is the new generation of the Gazebo simulator. It is a refactor of Gazebo's source code, breaking it into smaller reusable libraries and making them more powerful and flexible in the process. [RVIZ](http://wiki.ros.org/rviz) is a 3D visualization environment for robots using ROS. An ideal candidate would be willing to continue improving [ign-rviz](https://github.com/ignitionrobotics/ign-rviz/).
 
 ### Mininet-WiFi Ignition
@@ -49,6 +52,7 @@ For a general introduction on how to start contributing to Gazebo and Ignition, 
 * Difficulty level: Medium-Hard
 * List of potential mentors: Arjo Chakravarty
 * Expected size: 350h.
+* Expected outcome: Run Ignition with a world configured with some WiFi networks working.
 * Detailed description: Robots often move in and out of wifi networks in real world deployments. [Mininet-wifi](https://mininet-wifi.github.io/#:~:text=Mininet%2DWiFi%20is%20a%20fork,the%2080211_hwsim%20wireless%20simulation%20driver.) is a tool which simulates
 wireless networks at a kernel level. It would be interesting to see what it takes to integrate ignition with the above mentioned tool or a similar tool. Would be useful for people wanting to test robustness of their robot software in the event of wifi outages.
 
@@ -58,7 +62,8 @@ wireless networks at a kernel level. It would be interesting to see what it take
 * Difficulty level: Medium
 * List of potential mentors: Arjo Chakravarty
 * Expected size: 350h.
-* Detailed description: [Domain randomization](https://lilianweng.github.io/lil-log/2019/05/05/domain-randomization.html) is a technique used in Sim2Real scenarios. This project will focus on creating a camera which randomizes object textures. A stretch goal would be to actually use this in a simple real world object recgnition demo.
+* Expected outcome: Load a world with the new camera sensor, visualize its data, and verify that the data matches the expected textures.
+* Detailed description: [Domain randomization](https://lilianweng.github.io/lil-log/2019/05/05/domain-randomization.html) is a technique used in Sim2Real scenarios. This project will focus on creating a camera which randomizes object textures. A stretch goal would be to actually use this in a simple real world object recognition demo.
 
 ### Tools for creating new ignition projects
 * List of prerequisites: Linux, git
@@ -66,6 +71,7 @@ wireless networks at a kernel level. It would be interesting to see what it take
 * Difficulty level: Easy
 * List of potential mentors: Arjo Chakravarty
 * Expected size: 175h.
+* Expected outcome: Simulate the creation of a new Ignition project. All the boilerplate should be there and we should be able to run the simulation.
 * Detailed description: Currently setting up a new ignition gazebo project is a pretty non-trivial task with a lot of boilerplate involved. If you are adding models, worlds and plugins you need to setup a bunch of environment variable. Depending on how you use it significant amount of time must often be spent to setup ignition so that users can add their own worlds and models. This project is pretty open ended but the end product should be something which allows users to immediately create a project folder where they can add their models, worlds and plugins. A possible end product could be something like `ros2 pkg create` but with support for ignition. See Also: https://github.com/ignitionrobotics/ign-cmake/issues/185
 
 # ROS 2 projects list
@@ -78,6 +84,7 @@ For a general introduction on how to start contributing to ROS 2, check out the 
 * Difficulty level: Medium-High
 * List of potential mentors: Geoffrey Biggs
 * Expected size: 350h.
+* Expected outcome: Create a prototype where shared memory and DDS is supported at the same time.
 * Detailed description: Currently ROS 2 supports only a single loaded transport (or "RMW implementation") at a time. This means that support for multiple transports, such as DDS and a shared memory transport at the same time, has to be supported by each RMW implementation. This project aims to understand what would be required to allow per-topic/service selection of the underlying data transport by users of ROS 2 (i.e. node authors).
 
 # Relevant resources

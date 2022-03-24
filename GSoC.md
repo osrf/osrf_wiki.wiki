@@ -1,5 +1,5 @@
 # Overview
-This document describes a list of potential ideas created for the [2022 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are open to everyone with interest on collaborating, and OSRF is open to new ideas. Feel free to use our application template below to request your interest in some of the projects. If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org) or [ROS Discourse](https://discourse.ros.org/).
+This document describes a list of potential ideas created for the [2022 Google Summer of Code](https://summerofcode.withgoogle.com/). However, the ideas are open to everyone with interest on collaborating, and OSRF is open to new ideas. Feel free to use our application template below to request your interest in some of the projects. If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org) or post at [ROS Discourse](https://discourse.ros.org/).
 
 The following list shows a set of ideas that can extend the functionality of some of the open source projects led by OSRF. The ideas are organized into two main projects: Simulation ([Gazebo](http://gazebosim.org/) / [Ignition](https://ignitionrobotics.org)) and [ROS](http://ros.org).
 
@@ -76,7 +76,7 @@ wireless networks at a kernel level. It would be interesting to see what it take
 
 # ROS 2 projects list
 
-For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org).
+For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org) or post at [ROS Discourse](https://discourse.ros.org/).
 
 ### Prototype multi-transport support in ROS 2
 * List of prerequisites: Linux, ROS 2

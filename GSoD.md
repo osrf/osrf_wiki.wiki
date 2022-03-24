@@ -10,26 +10,22 @@ Open Robotics is a leader in a global community of robotics engineers, scientist
 
 ### Project details
 
-ROS 2 currently has a pretty good set of [beginner tutorials](https://docs.ros.org/en/foxy/Tutorials.html#tutorials).  Once a user has gotten through the beginner tutorials, however, ROS 2 is currently lacking a coherent set of guides for some of the intermediate concepts.
+Open-RMF currently captures most of its documentation in the [ROS2 multirobot book](https://osrf.github.io/ros2multirobotbook/). Open-RMF, however, is currently lacking a coherent set of guides for some of the beginner concepts.
 
-The goal of this project is to write technical articles explaining some of the intermediate concepts.  To accomplish this goal, the writer will have to do interviews with members of the ROS 2 development team to understand the technical concept, and then put that concept together into a easy-to-explain article.
+The goal of this project is to write technical articles explaining some of the introductory concepts. To accomplish this goal, the writer will have to do interviews with members of the ROS 2 and Open-RMF development team to understand the technical concept, and then put that concept together into a easy-to-explain article.
 
 At the end of this project, one or more of the following tutorials should be complete:
-- [ ] tf2 (alex)
-- [ ] Launch (audrow)
-- [ ] rostime
-- [ ] QoS settings (alex)
-- [ ] Executors / spinners
-- [ ] Composition
-- [ ] Lifecycle Nodes
-- [ ] Logging (audrow)
-- [ ] RQt*
-- [ ] RViz
-- [ ] rosdep (alex)
-- [ ] Build system (ament) (audrow)
-- [ ] Docker (audrow)
-- [ ] Debugging
-- [ ] Testing (audrow)
+- [ ] Introduction
+- [ ] ROS 2 and Open-RMF
+- [ ] Traffic editor
+- [ ] Simulation
+- [ ] RMF core
+- [ ] Tasks in RMF
+- [ ] SOSS
+- [ ] Integration
+- [ ] RMF web
+- [ ] Security
+- [ ] Roadmap
 
 ### Measuring the project's success
 

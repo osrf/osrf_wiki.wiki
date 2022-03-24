@@ -29,18 +29,6 @@ At the end of this project, one or more of the following tutorials should be com
 
 ### Measuring the project's success
 
-In late 2020 we looked at the most viewed and most unanswered questions on [answers.ros.org](http://answers.ros.org). The first chart shows the question tags that were not answered frequently on ROS Answers.
-
-![](https://i.imgur.com/SfGknKo.png)
-
-This plot shows the least frequently answered question tags in 2020. These are areas that could use additional documentation.
-
-![](https://i.imgur.com/LjCMaAq.png)
-
-We also examined the most viewed question tags on ROS answers. This plot shows topics that are searched for / viewed on ROS Answers.
-
-After the projection completition we plan to advertise the new intermediate level tutorials among our community. A few months later (around late 2021), we plan to generate similar plots to confirm that the topics captured in the new tutorials are less frequently asked and, more importantly, the questions associated to these topics are more frequently answered.
-
 ### Budget
 
 | Budget item   | Amount        | Running Total  | Notes/justifications
@@ -66,7 +54,7 @@ https://ignitionrobotics.org/docs
 
 All these projects are open source and the documentation is produced in different ways. Sometimes it is an open wiki and other times requires a pull request, review, and multiple approvals.
 
-Open Robotics has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020 and 2021. We also participated in the 2020 edition of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
+Open Robotics has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021 and 2022. We also participated in the 2020 and 2021 editions of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
 
 ### Application Template
 

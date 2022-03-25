@@ -8,6 +8,10 @@ This project is based on the [GSoD exploration document](https://github.com/osrf
 
 Open Robotics is a leader in a global community of robotics engineers, scientists, hobbyists, and entrepreneurs. We’re committed to developing and supporting open source robotics software, in particular the ROS (Robot Operating System) tools and libraries (http://ros.org), the Gazebo simulator (http://gazebosim.org), and the Open-RMF system (https://www.open-rmf.org/) that enables robotic system interoperability. This software is used and developed by people in labs and companies around the world, many of whom will come together for the annual ROS Developer Conference, ROSCon (http://roscon.ros.org/). We believe that Google Season of Docs will help to encourage more contributions and further promote a sense of community-driven software. As a bonus, the robotics community will also get new and exciting documentation.
 
+### What is Open-RMF
+
+[Open-RMF](https://www.open-rmf.org/) is a wide range of open specifications and software tools that aim to ease the integration and interoperability of robotic systems, building infrastructure, and user interfaces. You can find more detailed info in the repos under the [Open-RMF github organization](https://github.com/open-rmf/) and you can see and test it in action on the [Open-RMF demos repository](https://github.com/open-rmf/rmf_demos).
+
 ### Project details
 
 Open-RMF currently captures most of its documentation in the [ROS2 multirobot book](https://osrf.github.io/ros2multirobotbook/). Open-RMF, however, is currently lacking a coherent set of guides for some of the beginner concepts.
@@ -16,18 +20,26 @@ The goal of this project is to write technical articles explaining some of the i
 
 At the end of this project, one or more of the following tutorials should be complete:
 - [ ] Introduction
+- [ ] Fleet adapter examples and tutorials
 - [ ] ROS 2 and Open-RMF
 - [ ] Traffic editor
-- [ ] Simulation
+- [ ] Simulation demos
 - [ ] RMF core
-- [ ] Tasks in RMF
-- [ ] SOSS
+- [ ] Flexible tasks in RMF
 - [ ] Integration
 - [ ] RMF web
 - [ ] Security
 - [ ] Roadmap
 
 ### Measuring the project's success
+
+Open-RMF is a new and innovative framework in the field of mulirobot environment. As a young project the current goal is to ease the adoption of the software through examples and ready-to-use integrations. This should initially help boost interest on the framework, generating new users, then creating new participants and contributors in the long run. 
+
+As documentation is generated and released it would be published to robotics communities through different means like the [ROS Discourse](https://discourse.ros.org), the [Gazebo Simulation one](https://community.gazebosim.org) or at the ROSCon (http://roscon.ros.org/). Since Open-RMF is a collection of libraries we would chose the core library [RMF Traffic](https://github.com/open-rmf/rmf_traffic) to measure the increase of the user base. A successful completion of this project would be measured as an initial increase on repository clones of at least 10-20% on this library:
+
+![Open-RMF RMF Traffic git clones](https://i.imgur.com/4kkLHO6.png)
+
+In the long run (>1 year) this should also mean increase on the number of contributors and active participants on the framework development. However due to the complexity and novelties of the system we don't expect to see this result right after the documentation is released.
 
 ### Budget
 

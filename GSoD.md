@@ -8,7 +8,7 @@ This project is based on the [GSoD exploration document](https://github.com/osrf
 
 Open Robotics is a leader in a global community of robotics engineers, scientists, hobbyists, and entrepreneurs. We’re committed to developing and supporting open source robotics software, in particular the ROS (Robot Operating System) tools and libraries (http://ros.org), the Gazebo simulator (http://gazebosim.org), and the Open-RMF system (https://www.open-rmf.org/) that enables robotic system interoperability. This software is used and developed by people in labs and companies around the world, many of whom will come together for the annual ROS Developer Conference, ROSCon (http://roscon.ros.org/). We believe that Google Season of Docs will help to encourage more contributions and further promote a sense of community-driven software. As a bonus, the robotics community will also get new and exciting documentation.
 
-### What is Open-RMF
+### What is Open-RMF?
 
 [Open-RMF](https://www.open-rmf.org/) is a wide range of open specifications and software tools that aim to ease the integration and interoperability of robotic systems, building infrastructure, and user interfaces. You can find more detailed info in the repos under the [Open-RMF github organization](https://github.com/open-rmf/) and you can see and test it in action on the [Open-RMF demos repository](https://github.com/open-rmf/rmf_demos).
 

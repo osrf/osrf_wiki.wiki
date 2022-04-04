@@ -69,7 +69,7 @@ wireless networks at a kernel level. It would be interesting to see what it take
 * List of prerequisites: Linux, git
 * Description of programming skills: C++ and python
 * Difficulty level: Easy
-* List of potential mentors: Arjo Chakravarty, Luise Poubel
+* List of potential mentors: Arjo Chakravarty, Louise Poubel
 * Expected size: 175h.
 * Expected outcome: Simulate the creation of a new Ignition project. All the boilerplate should be there and we should be able to run the simulation.
 * Detailed description: Currently setting up a new ignition gazebo project is a pretty non-trivial task with a lot of boilerplate involved. If you are adding models, worlds and plugins you need to setup a bunch of environment variable. Depending on how you use it significant amount of time must often be spent to setup ignition so that users can add their own worlds and models. This project is pretty open ended but the end product should be something which allows users to immediately create a project folder where they can add their models, worlds and plugins. A possible end product could be something like `ros2 pkg create` but with support for ignition. See Also: https://github.com/ignitionrobotics/ign-cmake/issues/185

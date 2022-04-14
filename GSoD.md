@@ -45,7 +45,7 @@ In the long run (>1 year) this should also mean increase on the number of contri
 
 | Budget item   | Amount        | Running Total  | Notes/justifications
 | ------------- |:-------------:| --------------:| ------------------:|
-| Technical writer interviews with developers with the developers,<br/>new tutorials, and post-validation with developers | $6000 | $6000          |                    |
+| Technical writer interviews with the developers,<br/>new tutorials, and post-validation with developers | $6000 | $6000          |                    |
 | Mentor stipends      | 500      |   $7000          | 2 mentor stipends x 500 each | 
 
 ### Additional information

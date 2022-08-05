@@ -2,6 +2,8 @@
 This document describes the project proposal created for the [2022 Google Season of Docs](https://developers.google.com/season-of-docs/). 
 This project is based on the [GSoD exploration document](https://github.com/osrf/osrf_wiki/wiki/GSoD_exploration), where we discussed multiple documentation ideas. If you have any questions please message gsod AT osrfoundation.org.
 
+Looking for GSoD 2021? See [this page](https://github.com/osrf/osrf_wiki/wiki/GSoD21) instead.
+
 # Create Open-RMF tutorials and examples documentation - Open Robotics
 
 ### Who is Open Robotics?

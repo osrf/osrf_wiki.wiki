@@ -7,7 +7,7 @@ _Organization description:_ Open Robotics is a leader in a global community of r
 ## Problem statement/Proposal Abstract
 
 The goal of this project was to create a set of ROS 2 tutorials for intermediate users.
-https://github.com/osrf/osrf_wiki/wiki/GSoD
+https://github.com/osrf/osrf_wiki/wiki/GSoD21
 
 ## Project description
 

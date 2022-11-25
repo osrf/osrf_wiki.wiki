@@ -52,19 +52,37 @@ Here is a summary of the timeline:
 
 ## Results
 
-ToDo
+Dev Manek's work helped update the Open-RMF main [installation instructions page](https://github.com/open-rmf/rmf) as well as the Ros2 ["Programming Multiple Robots with ROS 2" Book](https://osrf.github.io/ros2multirobotbook/), that explains the details of the Open-RMF project.
+
+For the first part, installation instructions, there are now per release specific instructions (i.e. [21.09](https://github.com/open-rmf/rmf/tree/release/21.09)) that help explain the specific of each one of these releases to the final user. It also makes it easier to add future releases as we only need to fork the previous one and add the specific modifications for the new release.
+
+On the second part, the multirobot book, the fleets tutorials where created so now users of Open-RMF have an easy step by step guide to get their robot fleets onboarded, nodes have been documented and questions from FAQ has been integrated into the book.
 
 ## Metrics 
 
-ToDo
+Under the GSoD program 10 pull requests were made with more than 5000 lines of documentation changed. The number of clones of the main rmf repo has doubled:
+
+Before GSoD:
+
+![Open-RMF RMF Traffic git clones before GsoD](https://i.imgur.com/4kkLHO6.png)
+
+After GSoD:
+
+![Open-RMF RMF Traffic git clones before GsoD](https://i.imgur.com/oA4Lzme.png)
 
 ## Analysis
 
-ToDo
+The Open-RMF project is in an early stage of rapid growth and continuous changes, this leads to frequent releases, changes in the code and addition of new features. The fact that through GSoD we were able to document the new releases and features that are becoming available has made the onboarding of new users much smoother.
+
+Specially the part that documents the creation of fleet adapters was a well received one. This is an important entry point for many of the Open-RMF users and having well documented tutorials with examples is key in getting them interested in the framework. It also alleviates some of the work on the team as having a clearer and easier documentation helps in reducing the amount of Q&A the team has to address when dealing with third parties. 
+
+All in all, we are very pleased with the outcome of our Season of Docs project and consider it a success. 
 
 ## Summary
 
-ToDo
+Overall the project went great. We achieved a substantial amount of progress in improving the Open-RMF documentation and the reach out of the software. It has gain a lot of traction among different interested parties and many are already using it or even collaborating with us in its development. 
+
+Dev Manek was hardworking and fast to answer any requests from the team. His technical knowledge enabled him to write and at the same time test the tutorials. Even after the project is over he has been helping when asked, ### we hope he stays as a contributor to the Open-RMF ecosystem in someway. 
 
 We would advise other projects to do the following:
 

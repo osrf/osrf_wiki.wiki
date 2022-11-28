@@ -44,9 +44,9 @@ Here is a summary of the timeline:
 * May 17, 2022: Initial meeting with Dev to figure out what he’ll be working on and coordinate logistics
 * Jun 14, 2022: First monthly check in
 * Jul 26, 2022: Monthly check in
-* Aug 17, 2022: Monthly check in
-* Sep 17, 2022: Monthly check in
-* Oct 17, 2022: Monthly check in (bumped back due to scheduling conflicts)
+* Aug 23, 2022: Monthly check in
+* Sep 20, 2022: Monthly check in
+* Oct 18, 2022: Monthly check in (bumped back due to scheduling conflicts)
 * Nov 17, 2022: Final check in and debriefing
 * Week of Nov 21, 2022: Write this case study
 

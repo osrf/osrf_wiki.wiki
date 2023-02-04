@@ -17,14 +17,14 @@ The link between all projects is their open source nature and its relationship w
 
 For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
-<!--### Improve maritime support in Ignition
+### Improve maritime support in Gazebo
 * List of prerequisites: Linux, git
 * Description of programming skills: C++
 * Difficulty level: Medium
-* List of potential mentors: Carlos Agüero, Ian Chen, Arjo Chakravarty
+* List of potential mentors: Carlos Agüero, Michael McCarrin
 * Expected size: 350h.
-* Expected outcome: Create a set of new Ignition systems/plugins containing new functionality for the simulation. E.g.: waves, DVL, etc.
-* Detailed description: The goal of this project is to extend the simulation capabilities of Ignition in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [LRAUV](https://github.com/osrf/lrauv), [MBZIRC](https://github.com/osrf/mbzirc), [VORC](https://github.com/osrf/vorc), or [VRX](https://github.com/osrf/vrx) for examples of maritime projects.-->
+* Expected outcome: Create a set of new Gazebo systems/plugins containing new functionality for the simulation. E.g.: waves, DVL, etc.
+* Detailed description: The goal of this project is to extend the simulation capabilities of Gazebo in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [LRAUV](https://github.com/osrf/lrauv), [MBZIRC](https://github.com/osrf/mbzirc), [VORC](https://github.com/osrf/vorc), or [VRX](https://github.com/osrf/vrx) for examples of maritime projects.
 
 # ROS 2 projects list
 

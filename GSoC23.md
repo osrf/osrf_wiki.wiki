@@ -15,7 +15,7 @@ The link between all projects is their open source nature and its relationship w
 
 # Simulation projects list
 
-For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](http://gazebosim.org/tutorials?cat=guided_a&tut=guided_a1)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
+For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
 ### Improve maritime support in Gazebo
 * List of prerequisites: Linux, git

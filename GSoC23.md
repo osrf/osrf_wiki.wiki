@@ -26,6 +26,15 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * Expected outcome: Create a set of new Gazebo systems/plugins containing new functionality for the simulation. E.g.: waves, DVL, etc.
 * Detailed description: The goal of this project is to extend the simulation capabilities of Gazebo in the maritime domain. Some examples of potential ideas are: wave rendering, support for domain-specific sensors (maritime radars, imaging sonars), reference worlds, etc. See [LRAUV](https://github.com/osrf/lrauv), [MBZIRC](https://github.com/osrf/mbzirc), [VORC](https://github.com/osrf/vorc), or [VRX](https://github.com/osrf/vrx) for examples of maritime projects.
 
+### Automatically compute moments of inertia for SDFormat links
+* List of prerequisites: Linux, git
+* Description of programming skills: C++
+* Difficulty level: Medium
+* List of potential mentors: Addisu Taddese
+* Expected size: 350h.
+* Expected outcome: SDFormat gains the ability to compute moments of inertia for links based on collision geometries contained in the link. Users can specify the inertia themselves or indicate that SDFormat should compute it itself.
+* Detailed description: Users of Gazebo, especially newcomers, often specify incorrect moments of inertia in SDFormat models. This results in poor simulation and unexpected robot behaviors. The goal of this project is to give users the ability to create models without specifying moments of inertia and have Gazebo behave reasonably well. This would be very convenient for experienced users and would lower the barrier to entry for new users.
+
 # ROS 2 projects list
 
 For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org) or post at [ROS Discourse](https://discourse.ros.org/).

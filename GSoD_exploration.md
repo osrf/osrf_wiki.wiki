@@ -23,6 +23,15 @@ Related issues [1](https://github.com/gazebpsim/gz-math/issues/300) and [2](http
 
 For a general introduction on how to start contributing to Gazebo, check out the [documentation](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
+### Prepare Gazebo Harmonic documentation
+* List of prerequisites: Linux, git
+* Description of programming skills: C++ and python
+* Difficulty level: Medium
+* List of potential mentors: Carlos Agüero
+* Detailed description: The next Gazebo release will occur in September 2023. The goal is to produce, edit and improve all the associated documentation to this release. 
+
+For a general introduction on how to start contributing to Gazebo, check out the [documentation](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
+
 ## Relevant resources
 
 [Gazebo web page](https://gazebosim.org/)
@@ -33,24 +42,11 @@ For a general introduction on how to start contributing to Gazebo, check out the
 
 ## ROS 2 projects list
 
-### ROS 2/Ignition cases
+### ROS 2/Gazebo cases
 * List of prerequisites: Linux, git, ROS, Ignition
 * Description of programming skills: C++ and python
 * Difficulty level: Medium
 * List of potential mentors: Alejandro Hernández
-* Detailed description: We should create introductory tutorials, New ROS 2 developers can easily launch and tweak a full robot development environment even if they don't have a physical robot. [Related issue](https://github.com/ignitionrobotics/docs/issues/222).
+* Detailed description: We should create introductory tutorials, New ROS 2 developers can easily launch and tweak a full robot development environment even if they don't have a physical robot. [Related issue](https://github.com/gazebosim/docs/issues/222).
 
 [ROS 2](https://docs.ros.org/en/foxy) is the next generation of the successful ROS project for enabling rapid development and deployment of robots in many fields.  Like ROS before it, ROS 2 serves a wide range of robotics applications and the field moves rapidly.  The project below are some ideas that would improve the ROS 2 documentation both for beginners and for more experienced users.
-
-# Open-RMF
-
-## Open-RMF Project list
-
-### Open-RMF tutorials and documentation
-* List of prerequisites: Linux, git, ROS 2, Ignition
-* Description of programing skills: C++ and python
-* Difficulty level: Medium
-* List of potential mentors: Marco A. Gutierrez
-* Detailed description: Creation of introductory tutorials and examples. They should cover the different parts of the Open-RMF framework such as: integration of the different types of hardware being mobile robots, doors, elevators or workcells, examples and tutorials for the free fleet package, fleet testing tutorials, task description and usage or general deployment and testing of Open-RMF. Along with the tutorials and examples documentation should be updated in the [ROS 2 multirobot book](https://osrf.github.io/ros2multirobotbook).
-
-[Open-RMF](https://www.open-rmf.org/) is a wide range of open specifications and software tools that aim to ease the integration and interoperability of robotic systems, building infrastructure, and user interfaces. You can find more detailed info in the repos under the [Open-RMF github organization](https://github.com/open-rmf/) and you can see and test it in action on the [Open-RMF demos repository](https://github.com/open-rmf/rmf_demos).

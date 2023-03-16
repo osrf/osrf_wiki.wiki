@@ -47,10 +47,10 @@ For a general introduction on how to start contributing to Gazebo, check out the
 ## Open-RMF Project list
 
 ### Open-RMF tutorials and documentation
-* List of prerequisites: Linux, git, ROS2, Ignition
+* List of prerequisites: Linux, git, ROS 2, Ignition
 * Description of programing skills: C++ and python
 * Difficulty level: Medium
 * List of potential mentors: Marco A. Gutierrez
-* Detailed description: Creation of introductory tutorials and examples. They should cover the different parts of the Open-RMF framework such as: integration of the different types of hardware being mobile robots, doors, elevators or workcells, examples and tutorials for the free fleet package, fleet testing tutorials, task description and usage or general deployment and testing of Open-RMF. Along with the tutorials and examples documentation should be updated in the [ROS2 multirobot book](https://osrf.github.io/ros2multirobotbook).
+* Detailed description: Creation of introductory tutorials and examples. They should cover the different parts of the Open-RMF framework such as: integration of the different types of hardware being mobile robots, doors, elevators or workcells, examples and tutorials for the free fleet package, fleet testing tutorials, task description and usage or general deployment and testing of Open-RMF. Along with the tutorials and examples documentation should be updated in the [ROS 2 multirobot book](https://osrf.github.io/ros2multirobotbook).
 
 [Open-RMF](https://www.open-rmf.org/) is a wide range of open specifications and software tools that aim to ease the integration and interoperability of robotic systems, building infrastructure, and user interfaces. You can find more detailed info in the repos under the [Open-RMF github organization](https://github.com/open-rmf/) and you can see and test it in action on the [Open-RMF demos repository](https://github.com/open-rmf/rmf_demos).

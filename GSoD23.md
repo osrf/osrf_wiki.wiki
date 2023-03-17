@@ -6,42 +6,17 @@ Looking for GSoD 2022? See [this page](https://github.com/osrf/osrf_wiki/wiki/GS
 
 # Create Open-RMF tutorials and examples documentation - Open Robotics
 
-### Who is Open Robotics?
+### Who is Open Source Robotics Foundation (OSRF)?
 
-Open Robotics is a leader in a global community of robotics engineers, scientists, hobbyists, and entrepreneurs. We’re committed to developing and supporting open source robotics software, in particular the ROS (Robot Operating System) tools and libraries (http://ros.org), the Gazebo simulator (http://gazebosim.org), and the Open-RMF system (https://www.open-rmf.org/) that enables robotic system interoperability. This software is used and developed by people in labs and companies around the world, many of whom will come together for the annual ROS Developer Conference, ROSCon (http://roscon.ros.org/). We believe that Google Season of Docs will help to encourage more contributions and further promote a sense of community-driven software. As a bonus, the robotics community will also get new and exciting documentation.
+OSRF is a leader in a global community of robotics engineers, scientists, hobbyists, and entrepreneurs. We’re committed to developing and supporting open source robotics software, in particular the ROS (Robot Operating System) tools and libraries (http://ros.org), the Gazebo simulator (http://gazebosim.org), and the Open-RMF system (https://www.open-rmf.org/) that enables robotic system interoperability. This software is used and developed by people in labs and companies around the world, many of whom will come together for the annual ROS Developer Conference, ROSCon (http://roscon.ros.org/). We believe that Google Season of Docs will help to encourage more contributions and further promote a sense of community-driven software. As a bonus, the robotics community will also get new and exciting documentation.
 
-### What is Open-RMF?
-
-[Open-RMF](https://www.open-rmf.org/) is a wide range of open specifications and software tools that aim to ease the integration and interoperability of robotic systems, building infrastructure, and user interfaces. You can find more detailed info in the repos under the [Open-RMF github organization](https://github.com/open-rmf/) and you can see and test it in action on the [Open-RMF demos repository](https://github.com/open-rmf/rmf_demos).
+### What is Robot Operating System (ROS)?
+The Robot Operating System (ROS) is a set of software libraries and tools that help you build robot applications. From drivers to state-of-the-art algorithms, and with powerful developer tools, ROS is used by tens of thousands of roboticists to develop robotics applications. ROS is used in all manner of robots: educational robots like TurtleBot4, agriculture, manufacturing, logistics, vehicle autonomy, and space exploration.
 
 ### Project details
+Robot Operating System (ROS) is currently in the process of transitioning from its first major version, ROS 1, to its second major version ROS 2. This transition process started in earnest in 2017 and should be completed by 2025. As part of the early development of ROS 2 we created a series of [community design documents](http://design.ros2.org/). These design documents were used to drive community discussion and educate the broader ROS community about the ROS 2 effort. As ROS 2 has matured the bulk of our documentation efforts have moved to developing the [ROS 2 documentation](https://docs.ros.org/en/rolling/). As such, the ROS 2 design documents have languished and become partially out dated. The design documents have also become a point of confusion for the broader ROS community, and current ROS 2 implementations may differ substantially from the original design documents. However, many of these design documents still contain information that remains relevant to the ROS community. The ROS team has made the decision to update these documents and move them into the existing ROS documentation. We are seeking a GSoD student to assist us with transitioning content from these design documents into the more widely used ROS 2 documentation. 
 
-Open-RMF currently captures most of its documentation in the [ROS2 multirobot book](https://osrf.github.io/ros2multirobotbook/). Open-RMF, however, is currently lacking a coherent set of guides for some of the beginner concepts.
-
-The goal of this project is to write technical articles explaining some of the introductory concepts. To accomplish this goal, the writer will have to do interviews with members of the ROS 2 and Open-RMF development team to understand the technical concept, and then put that concept together into a easy-to-explain article.
-
-At the end of this project, one or more of the following tutorials should be complete:
-- [ ] Introduction
-- [ ] Fleet adapter examples and tutorials
-- [ ] ROS 2 and Open-RMF
-- [ ] Traffic editor
-- [ ] Simulation demos
-- [ ] RMF core
-- [ ] Flexible tasks in RMF
-- [ ] Integration
-- [ ] RMF web
-- [ ] Security
-- [ ] Roadmap
-
-### Measuring the project's success
-
-Open-RMF is a new and innovative framework in the field of mulirobot environment. As a young project the current goal is to ease the adoption of the software through examples and ready-to-use integrations. This should initially help boost interest on the framework, generating new users, then creating new participants and contributors in the long run. 
-
-As documentation is generated and released it would be published to robotics communities through different means like the [ROS Discourse](https://discourse.ros.org), the [Gazebo Simulation one](https://community.gazebosim.org) or at the ROSCon (http://roscon.ros.org/). Since Open-RMF is a collection of libraries we would chose the core library [RMF Traffic](https://github.com/open-rmf/rmf_traffic) to measure the increase of the user base. A successful completion of this project would be measured as an initial increase on repository clones of at least 10-20% on this library:
-
-![Open-RMF RMF Traffic git clones](https://i.imgur.com/4kkLHO6.png)
-
-In the long run (>1 year) this should also mean increase on the number of contributors and active participants on the framework development. However due to the complexity and novelties of the system we don't expect to see this result right after the documentation is released.
+GSoD students interested in working on this project will work closely with their mentors to develop a plan to transition the ROS 2 design documents to the ROS 2 documentation. A normal week of work will involve meeting with the mentor twice a week to select specific design documents to transition. The mentor will work with the student to outline the necessary changes to the design documents and where the updated document belongs in the broader ROS 2 documentation information architecture. A good student candidate should be familiar with the Github pull request workflow, Markdown and Restructured Text syntax, and elementary HTML syntax. Students should have a strong command of the English language and a clear and concise writing style.
 
 ### Budget
 
@@ -62,13 +37,10 @@ Other examples are the tutorials that we created for our 3D robotic simulator pr
 
 http://gazebosim.org/tutorials
 
-Most recently, a new documentation system was created for a group of libraries named Ignition Robotics that we also lead:
-
-https://ignitionrobotics.org/docs
 
 All these projects are open source and the documentation is produced in different ways. Sometimes it is an open wiki and other times requires a pull request, review, and multiple approvals.
 
-Open Robotics has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021 and 2022. We also participated in the 2020 and 2021 editions of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
+OSRF, formerly Open Robotics, has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021 and 2022. We also participated in the 2020 and 2021 editions of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
 
 ### Application Template
 

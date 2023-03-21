@@ -4,7 +4,7 @@ This project is based on the [GSoD exploration document](https://github.com/osrf
 
 Looking for GSoD 2022? See [this page](https://github.com/osrf/osrf_wiki/wiki/GSoD22) instead.
 
-# Create Open-RMF tutorials and examples documentation - Open Robotics
+# Transition ROS 2 Design Documents to ROS 2 Documentation - Open Source Robotics Foundation
 
 ### Who is Open Source Robotics Foundation (OSRF)?
 

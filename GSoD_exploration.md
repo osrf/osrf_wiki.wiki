@@ -46,7 +46,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
 * List of prerequisites: Linux, git, ROS
 * Description of programming skills: C++ and python
 * Difficulty level: Medium
-* List of potential mentors: ROS team
+* List of potential mentors: Chris Lalancette and Katherine Scott
 * Detailed description: 
 Robot Operating System (ROS) is currently in the process of transitioning from its first major version, ROS 1, to its second major version ROS 2. This transition process started in earnest in 2017 and should be completed by 2025. As part of the early development of ROS 2 we created a series of [community design documents](http://design.ros2.org/). These design documents were used to drive community discussion and educate the broader ROS community about the ROS 2 effort. As ROS 2 has matured the bulk of our documentation efforts have moved to developing the [ROS 2 documentation](https://docs.ros.org/en/rolling/). As such, the ROS 2 design documents have languished and become partially out dated. The design documents have also become a point of confusion for the broader ROS community, and current ROS 2 implementations may differ substantially from the original design documents. However, many of these design documents still contain information that remains relevant to the ROS community. The ROS team has made the decision to update these documents and move them into the existing ROS documentation. We are seeking a GSoD student to assist us with transitioning content from these design documents into the more widely used ROS 2 documentation. 
 

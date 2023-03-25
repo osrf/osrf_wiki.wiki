@@ -18,7 +18,7 @@ Robot Operating System (ROS) is currently in the process of transitioning from i
 
 GSoD students interested in working on this project will work closely with their mentors to develop a plan to transition the ROS 2 design documents to the ROS 2 documentation. A normal week of work will involve meeting with the mentor twice a week to select specific design documents to transition. The mentor will work with the student to outline the necessary changes to the design documents and where the updated document belongs in the broader ROS 2 documentation information architecture. A good student candidate should be familiar with the Github pull request workflow, Markdown and Restructured Text syntax, and elementary HTML syntax. Students should have a strong command of the English language and a clear and concise writing style.
 
-### Evaluation
+### Evaluation and measuring the project's success
 
 Mentors and GSoD students will meet on a daily basis to discuss their progress, evaluate recent work, and discuss future articles to transition to the ROS 2 documentation. Students will be given regular feedback on their progress by their mentors, who will review and evaluate each document before it is merged into the ROS 2 documentation. Success for this project means making sustained, daily contributions to the ROS 2 Documentation, usually a few articles a day. These new works should borrow heavily form the original ROS 2 design documents but be up to date with the current state of the ROS 2 project in addition to being clear, concise, and easy to read. The newly created documents should also be organized in such a way that they match the current ROS 2 documentation information architecture. 
 

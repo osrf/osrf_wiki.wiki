@@ -17,6 +17,16 @@ The link between all projects is their open source nature and its relationship w
 
 For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
+## Benchmarking physics engines
+
+- List of prerequisites: Linux, git, have worked with a robotics simulator (e.g. Gazebo-classic, new Gazebo, O3DE, MuJoCo, Drake, etc.) and familiar with the basic concepts of simulation
+- Description of programming skills: C++
+- Difficulty level: Medium
+- List of potential mentors: Mabel Zhang, Steve Peters
+- Expected size: 350h.
+- Expected outcome: Create or adapt a small set of simple simulation worlds with specific characteristics useful for benchmarking physics engines, represented in [SDFormat](http://sdformat.org/), along with well-documented benchmark cases (e.g. gtest) to test those characteristics. Depending on candidate experience level and possible collaboration, the worlds and tests should be functional in one or two simulators, including at least new [Gazebo](https://gazebosim.org/) (required), but can also include another open source simulator such as O3DE, MuJoCo, or Drake.
+- Detailed description: Many open source physics engines and robotics simulators are available, each with advantages and drawbacks. There is no simulator-agnostic benchmark to evaluate or compare the performance of different physics engines (or simulators), which is often desired when developers are choosing the right physics engine (or simulator) for their applications. This project will be part of an effort to create such an open source benchmarking repository, explicitly designed to be portable and extendable to multiple simulators and physics engines, so that new worlds and tests can be created by expert developers of different simulators. It will need to be well-documented.
+
 # ROS 2 projects list
 
 For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org) or post at [ROS Discourse](https://discourse.ros.org/).

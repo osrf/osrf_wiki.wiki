@@ -15,7 +15,7 @@ The link between all projects is their open source nature and its relationship w
 
 # Simulation projects list
 
-For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
+For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Robotics Stack Exchange](https://robotics.stackexchange.com/) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
 ### Improve maritime support in Gazebo
 * List of prerequisites: Linux, git
@@ -37,7 +37,7 @@ For a general introduction on how to start contributing to Gazebo, check out the
 
 # ROS 2 projects list
 
-For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org) or post at [ROS Discourse](https://discourse.ros.org/).
+For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [Robotics Stack Exchange](https://robotics.stackexchange.com/) or post at [ROS Discourse](https://discourse.ros.org/).
 
 ### Prototype multi-transport support in ROS 2
 * List of prerequisites: Linux, ROS 2

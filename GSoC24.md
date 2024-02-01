@@ -15,7 +15,10 @@ The link between all projects is their open source nature and its relationship w
 
 # Simulation projects list
 
-For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
+For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs) and [Contributing guide](https://gazebosim.org/docs/harmonic/contributing)!
+If you have any technical questions feel free to ask them on [Robotics Stack Exchange](https://robotics.stackexchange.com) or message `@HelloWorld` on [Gazebo Community](https://community.gazebosim.org).
+For good first technical issues to tackle and become familiar with the development workflow, search on GitHub under the "gazebosim" organization for ["good first issue"](https://github.com/search?q=org%3Agazebosim++label%3A%22good+first+issue%22++&type=issues&state=open) tags.
+The ["help wanted"](https://github.com/search?q=org%3Agazebosim++label%3A%22help+wanted%22&type=issues&state=open) tag may contain more advanced tickets.
 
 ## Benchmarking physics engines
 - List of prerequisites: Linux, git, have worked with a robotics simulator (e.g. Gazebo-classic, new Gazebo, O3DE, MuJoCo, Drake, etc.) and familiar with the basic concepts of simulation
@@ -37,7 +40,9 @@ For a general introduction on how to start contributing to Gazebo, check out the
 
 # ROS 2 projects list
 
-For a general introduction on how to start contributing to ROS 2, check out the [documentation](https://index.ros.org/doc/ros2/)! If you have any technical questions feel free to ask them at [ROS Answers](https://answers.ros.org) or post at [ROS Discourse](https://discourse.ros.org/).
+For a general introduction on how to start contributing to ROS 2, check out the [Contributing](https://docs.ros.org/en/rolling/The-ROS2-Project/Contributing.html) page!
+If you have any technical questions feel free to ask them on [Robotics Stack Exchange](https://robotics.stackexchange.com).
+For high-level conceptual discussions, post on [ROS Discourse](https://discourse.ros.org/).
 
 # Relevant resources
 ### Gazebo

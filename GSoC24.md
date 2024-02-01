@@ -18,7 +18,6 @@ The link between all projects is their open source nature and its relationship w
 For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs)! If you have any technical questions feel free to ask them at [Gazebo Answers](http://answers.gazebosim.org) or message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org).
 
 ## Benchmarking physics engines
-
 - List of prerequisites: Linux, git, have worked with a robotics simulator (e.g. Gazebo-classic, new Gazebo, O3DE, MuJoCo, Drake, etc.) and familiar with the basic concepts of simulation
 - Description of programming skills: C++
 - Difficulty level: Medium
@@ -26,6 +25,15 @@ For a general introduction on how to start contributing to Gazebo, check out the
 - Expected size: 350h.
 - Expected outcome: Create or adapt a small set of simple simulation worlds with specific characteristics useful for benchmarking physics engines, represented in [SDFormat](http://sdformat.org/), along with well-documented benchmark cases (e.g. gtest) to test those characteristics. Depending on candidate experience level and possible collaboration, the worlds and tests should be functional in one or two simulators, including at least new [Gazebo](https://gazebosim.org/) (required), but can also include another open source simulator such as O3DE, MuJoCo, or Drake.
 - Detailed description: Many open source physics engines and robotics simulators are available, each with advantages and drawbacks. There is no simulator-agnostic benchmark to evaluate or compare the performance of different physics engines (or simulators), which is often desired when developers are choosing the right physics engine (or simulator) for their applications. This project will be part of an effort to create such an open source benchmarking repository, explicitly designed to be portable and extendable to multiple simulators and physics engines, so that new worlds and tests can be created by expert developers of different simulators. It will need to be well-documented.
+
+## Physics-based Sonar Simulation for Underwater Robotics
+- List of prerequisites: Linux, git, have worked with a ROS-Gazebo Framework and familiar with the basic concepts of simulation
+- Description of programming skills: C++, CUDA
+- Difficulty level: Medium
+- List of potential mentors: Woen-Sug Choi, Mabel Zhang, Brian Bingham
+- Expected size: 350h.
+- Expected outcome: Migration and Improvement of a physics-based sonar simulation plugin, complete with example cases, for underwater robotics. This plugin will be based on the ROS 2 framework and the latest long-term support (LTS) version of [new Gazebo](https://gazebosim.org/), e.g. Gazebo Harmonic. Optionally, it will be upstreamed to new Gazebo. The project builds upon the foundation set by [Project DAVE](https://github.com/Field-Robotics-Lab/dave), which stands as a significant advancement in underwater robotics simulation using the ROS-Gazebo framework, particularly noted for its sonar plugin. The aim is to enhance the existing capabilities, with a focus on the sonar simulation aspect that has attracted considerable interest from new users.
+- Detailed description: Migrating and enhancing the physics-based multi-beam sonar simulation found in Project DAVE will not only involve adapting the simulation to work within the new Gazebo and ROS 2 environments (required; including parts of DAVE for integrity of the example case) but also improving its performance and capabilities (depending on candidates experience level). Key improvements may include the implementation of half-precision calculations in CUDA for increased refresh rates (possible journal paperwork) and the expansion of the simulation to include additional sonar types, such as side-scan and mechanical scanning sonar. This project is inspired by [recent advancements](https://doi.org/10.3389/frobt.2021.706646) in underwater sonar simulation, which utilized an acoustic scattering model and GPU-accelerated CUDA computations to achieve physically accurate sonar imagery at practical refresh rates for robotics simulation.
 
 # ROS 2 projects list
 

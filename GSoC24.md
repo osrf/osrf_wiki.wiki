@@ -17,7 +17,7 @@ The link between all projects is their open source nature and its relationship w
 
 For a general introduction on how to start contributing to Gazebo, check out the [guided tutorials](https://gazebosim.org/docs) and [Contributing guide](https://gazebosim.org/docs/harmonic/contributing)!
 If you have any technical questions feel free to ask them on [Robotics Stack Exchange](https://robotics.stackexchange.com) or message `@HelloWorld` on [Gazebo Community](https://community.gazebosim.org).
-For good first technical issues to tackle and become familiar with the development workflow, search on GitHub under the "gazebosim" organization for ["good first issue"](https://github.com/search?q=org%3Agazebosim++label%3A%22good+first+issue%22++&type=issues&state=open) tags.
+For good first technical issues to tackle and become familiar with the development workflow, search on GitHub under the ["gazebosim"](https://github.com/gazebosim) organization for ["good first issue"](https://github.com/search?q=org%3Agazebosim++label%3A%22good+first+issue%22++&type=issues&state=open) tags.
 The ["help wanted"](https://github.com/search?q=org%3Agazebosim++label%3A%22help+wanted%22&type=issues&state=open) tag may contain more advanced tickets.
 
 ## Benchmarking physics engines

@@ -55,6 +55,15 @@ For high-level conceptual discussions, post on [ROS Discourse](https://discourse
 - Expected outcome: Introduction of support for basic kinematics in RMF Site editor workcell mode, including creation, editing and visualization of joints with limits, inertias. Integation of workcell mode with site mode for full operation of workcells in RMF sites.
 - Detailed description: RMF Site Editor is a new tool that is being developed to allow designing complex sites and speed up deployment and testing by offering an integrated tool. The workcell editor mode has been created to allow users to create and configure workcells (i.e. robotic arms) and currently offers URDF import / export, as well as basic editing capabilities. The purpose of the project will be to imrove it by creating joint visualization, editing, as well as kinematic accuracy. A stretch goal would be to integrate the workcells in sites and create a demo that includes a building and one or more workcells.
 
+## RMF Site Dashboard mode
+- List of prerequisites: Linux, git, ROS 2, knowledge of Rust, Bevy and Open-RMF framework are a plus.
+- Description of programming skills: Rust
+- Difficulty level: Medium
+- List of potential mentors: Luca Della Vedova
+- Expected size: 350h.
+- Expected outcome: Creating an application, based on the RMF site editor, that turns the Site into a 3D dashboard by subscribing to the state of the facility (i.e. robot positions, their plans, doors and lift states) and updating the 3D visualization accordingly.
+- Detailed description: RMF Site Editor is a new tool that is being developed to allow designing complex sites and speed up deployment and testing by offering an integrated tool. It currently only implements a project editing mode where site projects can be created and exported into the pre-existing Open-RMF pipeline. This project will focus on giving real time visualization capabilities to the tool to turn it into a 3D real time dashboard that system integrators can use to visualize the state of their system and troubleshoot potential issues.
+
 # Relevant resources
 ### Gazebo
 

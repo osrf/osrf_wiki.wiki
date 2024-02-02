@@ -44,6 +44,17 @@ For a general introduction on how to start contributing to ROS 2, check out the 
 If you have any technical questions feel free to ask them on [Robotics Stack Exchange](https://robotics.stackexchange.com).
 For high-level conceptual discussions, post on [ROS Discourse](https://discourse.ros.org/).
 
+# Open-RMF projects list
+
+## RMF Site Workcells support
+- List of prerequisites: Linux, git, URDF, knowledge of Rust and Bevy framework are a plus.
+- Description of programming skills: Rust
+- Difficulty level: Medium
+- List of potential mentors: Luca Della Vedova
+- Expected size: 350h.
+- Expected outcome: Introduction of support for basic kinematics in RMF Site editor workcell mode, including creation, editing and visualization of joints with limits, inertias. Integation of workcell mode with site mode for full operation of workcells in RMF sites.
+- Detailed description: RMF Site Editor is a new tool that is being developed to allow designing complex sites and speed up deployment and testing by offering an integrated tool. The workcell editor mode has been created to allow users to create and configure workcells (i.e. robotic arms) and currently offers URDF import / export, as well as basic editing capabilities. The purpose of the project will be to imrove it by creating joint visualization, editing, as well as kinematic accuracy. A stretch goal would be to integrate the workcells in sites and create a demo that includes a building and one or more workcells.
+
 # Relevant resources
 ### Gazebo
 
@@ -68,13 +79,13 @@ For high-level conceptual discussions, post on [ROS Discourse](https://discourse
 
 [List of code repositories](https://index.ros.org/repos)
 
-<!--### RMF
-[RMF Core](https://github.com/osrf/rmf_core)
+### Open-RMF
+[RMF root repository](https://github.com/open-rmf/rmf)
 
-[RMF Presentation at ROSCon 2019](https://vimeo.com/378682748))
+[RMF Site Editor](https://github.com/open-rmf/rmf_site)
 
-[SOSS Github code and issues](https://github.com/osrf/soss) -->
-
+[Open-RMF Workshop at ROSCon 2022](https://discourse.ros.org/t/open-rmf-roscon-2022-workshop-slides-and-materials-available/28313
+))
 # Application template for students
 
 If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code, you can apply by:

@@ -64,6 +64,14 @@ For high-level conceptual discussions, post on [ROS Discourse](https://discourse
 - Expected outcome: Creating an application, based on the RMF site editor, that turns the Site into a 3D dashboard by subscribing to the state of the facility (i.e. robot positions, their plans, doors and lift states) and updating the 3D visualization accordingly.
 - Detailed description: RMF Site Editor is a new tool that is being developed to allow designing complex sites and speed up deployment and testing by offering an integrated tool. It currently only implements a project editing mode where site projects can be created and exported into the pre-existing Open-RMF pipeline. This project will focus on giving real time visualization capabilities to the tool to turn it into a 3D real time dashboard that system integrators can use to visualize the state of their system and troubleshoot potential issues.
 
+## RMF Obstacle Detection Pipeline
+- List of prerequisites: Linux, git, ROS 2, and basic familiarity with Open-RMF framework. Bonus: Knowledge on training and deploying AI/ML models for object detection and pose estimation.
+- Description of programming skills: C++
+- Difficulty level: Medium
+- List of potential mentors: Yadunund Vijay
+- Expected size: 350h.
+- Expected outcome: Initial work was implemented via [rmf_obstacle_detectors](https://github.com/open-rmf/rmf_obstacle_detectors) to track and forward poses of undesired obstacles in the path of mobile robots to an obstacle supervisor node that can re-route robots accordingly. However these features have not landed in `main` and there are a couple [PRs](https://github.com/open-rmf/rmf_ros2/pull/210) open that need to be iterated on. Apart from this, there is a big chunk of work remaining in implementing a "obstacle server" that will be the single source of truth of all obstacles in the map. Presently obstacles are described using bounding boxes representing occupied volumes. We would also like to support `octomap` representations of obstacles which can be directly relied upon by our new [freespace motion planner](https://github.com/open-rmf/mapf)
+
 # Relevant resources
 ### Gazebo
 

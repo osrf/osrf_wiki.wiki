@@ -103,12 +103,12 @@ For high-level conceptual discussions, post on [ROS Discourse](https://discourse
 
 [Open-RMF Workshop at ROSCon 2022](https://discourse.ros.org/t/open-rmf-roscon-2022-workshop-slides-and-materials-available/28313
 ))
+
 # Application template for students
 
-If you meet the general requirements and are interested in working on one of the OSRF projects during the Google Summer of Code, you can apply by:
-
- * Sending an email to: gsoc@osrfoundation.org , with the subject line: GSoC Application, and
- * Submit your application through the [Google GSoC web site]([https://summerofcode.withgoogle.com). Your application should include the following information:
+ * If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org) or post at [ROS Discourse](https://discourse.ros.org/).
+ * If you have specific questions to discuss about a project, send an email to gsoc@osrfoundation.org .
+ * If you meet the general requirements and are interested in working on one of the OSRF projects during Google Summer of Code, you can apply by submitting your application through the [Google GSoC web site]([https://summerofcode.withgoogle.com). Your application should include the following information:
 
 ### Contact information
  * Your name

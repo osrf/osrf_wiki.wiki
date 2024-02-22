@@ -108,7 +108,7 @@ For high-level conceptual discussions, post on [ROS Discourse](https://discourse
 
  * If you would like to suggest new projects please message `@HelloWorld` at [Gazebo Community](https://community.gazebosim.org) or post at [ROS Discourse](https://discourse.ros.org/).
  * If you have specific questions to discuss about a project, send an email to gsoc@osrfoundation.org .
- * If you meet the general requirements and are interested in working on one of the OSRF projects during Google Summer of Code, you can apply by submitting your application through the [Google GSoC web site]([https://summerofcode.withgoogle.com). Your application should include the following information:
+ * If you meet the general requirements and are interested in working on one of the OSRF projects during Google Summer of Code, you can apply by submitting your application through the [Google GSoC web site](https://summerofcode.withgoogle.com). Your application should include the following information:
 
 ### Contact information
  * Your name

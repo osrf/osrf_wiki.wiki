@@ -72,6 +72,22 @@ For high-level conceptual discussions, post on [ROS Discourse](https://discourse
 - Expected size: 350h.
 - Expected outcome: Initial work was implemented via [rmf_obstacle_detectors](https://github.com/open-rmf/rmf_obstacle_detectors) to track and forward poses of undesired obstacles in the path of mobile robots to an obstacle supervisor node that can re-route robots accordingly. However these features have not landed in `main` and there are a couple [PRs](https://github.com/open-rmf/rmf_ros2/pull/210) open that need to be iterated on. Apart from this, there is a big chunk of work remaining in implementing a "obstacle server" that will be the single source of truth of all obstacles in the map. Presently obstacles are described using bounding boxes representing occupied volumes. We would also like to support `octomap` representations of obstacles which can be directly relied upon by our new [freespace motion planner](https://github.com/open-rmf/mapf)
 
+# Infrastructure project list 
+
+## Gazebo Effortless Installations
+
+* List of prerequisites: good knowledge of docker/containers, github, github actions. Extra points but not mandatory: having some experience with Gazebo, GUI tools running on containers/github actions and/or devcontainers. 
+* Description of programming skills: Python. Be able to program or learn Typescript.
+* Difficulty level: Medium
+* List of potential mentors: Jose Luis Rivero
+* Expected size: 350h.
+* Expected outcome: implemented a variety of new mechanisms to use a pre-installed Gazebo which help users and developers to enjoy a simple experience of running the simulator without the need of having to deal with the dependency chain or the requirements of the different versions of Gazebo with respect to the ROS version, the platform version or other aspects related to the deployment of the Gazebo desired combination.
+* Detailed description: the project will cover different ideas for implementing new Gazebo deployments. Some, but not all, of the initial ideas are:
+    * Create a GitHub action that installs a provided version of Gazebo in a given platform. Inspired by [ros-tooling/setup-ros](https://github.com/ros-tooling/setup-ros).
+    * Create a GitHub action that creates pre-built Docker images that can be hosted in the GitHub container registry. Inspired by [ros-tooling/setup-ros-docker](https://github.com/ros-tooling/setup-ros-docker).
+    * Develop a devcontainer environment that can be used to launch the Gazebo simulator. Probably reusing work from [Nav2 devcontainers](https://discourse.ros.org/t/repeatable-reproducible-and-now-accessible-ros-development-via-dev-containers/31398/8)
+    * Resurrect the official Docker images of Gazebo. See [docker_images/issues/354](https://github.com/osrf/docker_images/issues/354) for more information.
+
 # Relevant resources
 ### Gazebo
 

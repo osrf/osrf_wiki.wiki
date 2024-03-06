@@ -61,8 +61,8 @@ For high-level conceptual discussions, post on [ROS Discourse](https://discourse
 - Difficulty level: Medium
 - List of potential mentors: Luca Della Vedova
 - Expected size: 350h.
-- Expected outcome: Introduction of support for basic kinematics in RMF Site editor workcell mode, including creation, editing and visualization of joints with limits, inertias. Integation of workcell mode with site mode for full operation of workcells in RMF sites.
-- Detailed description: RMF Site Editor is a new tool that is being developed to allow designing complex sites and speed up deployment and testing by offering an integrated tool. The workcell editor mode has been created to allow users to create and configure workcells (i.e. robotic arms) and currently offers URDF import / export, as well as basic editing capabilities. The purpose of the project will be to imrove it by creating joint visualization, editing, as well as kinematic accuracy. A stretch goal would be to integrate the workcells in sites and create a demo that includes a building and one or more workcells.
+- Expected outcome: Introduction of support for basic kinematics in RMF Site editor workcell mode, including creation, editing and visualization and UI for joints with limits and inertias.
+- Detailed description: RMF Site Editor is a new tool that is being developed to allow designing complex sites and speed up deployment and testing by offering an integrated tool. The workcell editor mode has been created to allow users to create and configure workcells (i.e. robotic arms) and currently offers URDF import / export, as well as basic editing capabilities. The purpose of the project will be to improve it by creating joint visualization, editing, as well as kinematic accuracy. A stretch goal would be to integrate the workcells in sites and create a demo that includes a building and one or more workcells.
 
 ## RMF Site Dashboard mode
 - List of prerequisites: Linux, git, ROS 2, knowledge of Rust, Bevy and Open-RMF framework are a plus.

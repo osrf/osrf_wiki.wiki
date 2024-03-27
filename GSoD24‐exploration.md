@@ -12,8 +12,6 @@ This document describes a list of potential ideas created for the [2024 Google S
 1. *Translations* -- Translation of (docs.ros.org)[https://docs.ros.org] - there have been several people asking how to create translated versions of the documentation.  We need to figure out how translation would work with our documentation build tool (Sphinx), and come up with a process for contributors and reviewers of the translated pages (since the core team likely won't be able to read/review them).
 1. *CLI Examples* -- Examples are a critical part of learning how to use new tools, and most high-quality API documentation includes example code along with documentation of of parameters, invariants, and return values. As it stands, most of ROS's CLI tools do not list examples of the CLI used in the wild. A fantastic project would be to (1) add examples to the built-in help file for the ROS 2 CLI and then add similar documentation to docs.ros.org. 
 
-# Open-RMF project ideas list
-
 # Infrastructure project ideas list
 
 # Shared Projects

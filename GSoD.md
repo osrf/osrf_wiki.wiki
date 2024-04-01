@@ -8,7 +8,7 @@ Looking for GSoD 2023? See [this page](https://github.com/osrf/osrf_wiki/wiki/GS
 
 ### Who is Open Source Robotics Foundation (OSRF)?
 
-OSRF is a leader in a global community of robotics engineers, scientists, hobbyists, and entrepreneurs. We’re committed to developing and supporting open source robotics software, in particular the [ROS (Robot Operating System)](http://ros.org) tools and libraries, the [Gazebo](http://gazebosim.org) simulator, and the [Open-RMF](https://www.open-rmf.org/) system  that enables robotic system interoperability. This software is used and developed by people in labs and companies around the world, many of whom will come together for the annual ROS Developer Conference, ROSCon (http://roscon.ros.org/). We believe that Google Season of Docs will help to encourage more contributions and further promote a sense of community-driven software. As a bonus, the robotics community will also get new and exciting documentation.
+OSRF is a leader in a global community of robotics engineers, scientists, hobbyists, and entrepreneurs. We’re committed to developing and supporting open source robotics software, in particular the [ROS (Robot Operating System)](http://ros.org) tools and libraries, the [Gazebo](http://gazebosim.org) simulator, and the [Open-RMF](https://www.open-rmf.org/) system  that enables robotic system interoperability. This software is used and developed by people in labs and companies around the world, many of whom will come together for the annual ROS Developer Conference, [ROSCon](http://roscon.ros.org/). We believe that Google Season of Docs will help to encourage more contributions and further promote a sense of community-driven software. As a bonus, the robotics community will also get new and exciting documentation.
 
 ### What is Robot Operating System (ROS)?
 The Robot Operating System (ROS) is a set of software libraries and tools that help you build robot applications. From drivers to state-of-the-art algorithms, and with powerful developer tools, ROS is used by tens of thousands of roboticists to develop robotics applications. ROS is used in all manner of robots: educational robots like TurtleBot4, agriculture, manufacturing, logistics, vehicle autonomy, and space exploration.
@@ -22,7 +22,7 @@ The Robot Operating System (ROS) is a set of software libraries and tools that h
 ROS is a large project, with a number of affiliated projects that are critical to the success of our end users. 
 Robot Operating System (ROS) is also currently in the process of transitioning from its first major version, ROS 1, to its second major version ROS 2.
 With a major version change ongoing, and lots of affiliated projects, it is difficult for new users to find the appropriate resource when they need it. 
-This project seeks to wrap up some loose ends, migrate some existing content to more modern platforms, and improve the overall user experience where ROS users are attempting to perform tasks that span multiple tools released across multiple versions. 
+This project seeks to wrap up some loose ends, migrate some existing content to more modern platforms, and improve the overall user experience, especially where ROS users are attempting to perform tasks that span multiple tools released across multiple versions. 
 To do this we need a student to assist us in migrating documentation between platforms, cross referencing the updated resources in our documentation, and updating these documents where appropriate. 
 
 For this Google Summer of Docs 2024 we want to accomplish three main goals:
@@ -32,7 +32,7 @@ For this Google Summer of Docs 2024 we want to accomplish three main goals:
 3. *Migrate our Bloom documentation to ReadTheDocs from the ROS 1 Wiki, and provide pointers where appropriate in docs.ros.org.*
 
 
-GSoD students interested in working on this project will work closely with their mentors to develop a plan to complete the three tasks outline below. A normal week of work will involve meeting with the mentor twice a week to review the steps required for the task at hand documents. The mentor will work with the student to outline the necessary changes to the documents and what updates might be necessary in the migration process. A good student candidate should be familiar with the Github pull request workflow, Markdown and Restructured Text syntax, and elementary HTML syntax. Students should have a strong command of the English language and a clear and concise writing style. Experience with tools like PanDoc is a big plus! 
+GSoD students interested in working on this project will work closely with their mentors to develop a plan to complete the three tasks outline above. A normal week of work will involve meeting with the mentor twice a week to review the steps required for the task at hand documents. The mentor will work with the student to outline the necessary changes to the documents and what updates might be necessary in the migration process. A good student candidate should be familiar with the Github pull request workflow, Markdown and Restructured Text syntax, and elementary HTML syntax. Students should have a strong command of the English language and a clear and concise writing style. As we'll be migrating some content experience with tools like PanDoc is a big plus! 
 
 #### Migrate ROS 2 Design Docs
 

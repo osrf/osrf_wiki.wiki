@@ -4,7 +4,7 @@ This project is based on the [GSoD exploration document](https://github.com/osrf
 
 Looking for GSoD 2023? See [this page](https://github.com/osrf/osrf_wiki/wiki/GSoD23) instead.
 
-# Unify, Update, and Improve ROS & Friends Documentation 
+# Migrate, Update, and Improve ROS & Friends Documentation 
 
 ### Who is Open Source Robotics Foundation (OSRF)?
 

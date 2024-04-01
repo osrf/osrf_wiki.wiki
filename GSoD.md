@@ -62,20 +62,10 @@ Mentors and GSoD students will meet on a daily basis to discuss their progress, 
 
 ### Additional information
 
-We have quite a few experience generating documentation and tutorials. ROS, one of our main open source projects, uses a wiki that any developer can update when releasing their own packages.
-
-http://wiki.ros.org/
-
-In addition, we autogenerate API documentation from the source code and it is published on http://docs.ros.org/ . 
-
-Other examples are the tutorials that we created for our 3D robotic simulator project, Gazebo:
-
-http://gazebosim.org/tutorials
+We have significant experience generating documentation and tutorials. ROS 1, the older version of our flagship project, uses a [wiki](http://wiki.ros.org/) as its primary documentation resource. For the latest version of ROS, ROS 2, we autogenerate API documentation from source code using RestructuredText and Sphinx, and it is published on [docs.ros.org](http://docs.ros.org/). The source code for docs.ros.org is [publicly available on GitHub](https://github.com/ros2/ros2_documentation). Additional ROS resources, including our user forum, our Discord server, social media accounts, and our video archive can be [found here](https://github.com/ros2). Gazebo, our simulation platform that is often used by robot developers can be found at [GazeboSim.org](http://gazebosim.org/tutorials) and the source code can be [found here](https://github.com/gazebosim/docs). The pull request process and tool chains used for this documentation varies between the projects.
 
 
-All these projects are open source and the documentation is produced in different ways. Sometimes it is an open wiki and other times requires a pull request, review, and multiple approvals.
-
-OSRF, formerly Open Robotics, has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021 and 2022. We also participated in the 2020, 2021 and 2022 editions of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
+Open Robotics, also known as OSRF, has successfully participated in multiple editions of the Google Summer of Code program during the years 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021 and 2022. We also participated in the 2020, 2021 and 2022 editions of the Google Season of Docs. We can leverage our previous experience to keep the technical writers involved in our community during and after GSoD, keep the mentors engaged with them, and also make sure that all the technical writers stay on schedule to complete the goals of the project.
 
 ### Application Template
 

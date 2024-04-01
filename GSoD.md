@@ -1,10 +1,10 @@
 # Overview
-This document describes the project proposal created for the [2023 Google Season of Docs](https://developers.google.com/season-of-docs/). 
+This document describes the project proposal created for the [2024 Google Season of Docs](https://developers.google.com/season-of-docs/). 
 This project is based on the [GSoD exploration document](https://github.com/osrf/osrf_wiki/wiki/GSoD_exploration), where we discussed multiple documentation ideas. If you have any questions please message gsod AT osrfoundation.org.
 
-Looking for GSoD 2022? See [this page](https://github.com/osrf/osrf_wiki/wiki/GSoD22) instead.
+Looking for GSoD 2023? See [this page](https://github.com/osrf/osrf_wiki/wiki/GSoD23) instead.
 
-# Transition ROS 2 Design Documents to ROS 2 Documentation - Open Source Robotics Foundation
+# Unify, Update, and Improve ROS & Friends Documentation 
 
 ### Who is Open Source Robotics Foundation (OSRF)?
 
@@ -13,14 +13,44 @@ OSRF is a leader in a global community of robotics engineers, scientists, hobbyi
 ### What is Robot Operating System (ROS)?
 The Robot Operating System (ROS) is a set of software libraries and tools that help you build robot applications. From drivers to state-of-the-art algorithms, and with powerful developer tools, ROS is used by tens of thousands of roboticists to develop robotics applications. ROS is used in all manner of robots: educational robots like TurtleBot4, agriculture, manufacturing, logistics, vehicle autonomy, and space exploration.
 
-### Project Details
-Robot Operating System (ROS) is currently in the process of transitioning from its first major version, ROS 1, to its second major version ROS 2. This transition process started in earnest in 2017 and should be completed by 2025. As part of the early development of ROS 2 we created a series of [community design documents](http://design.ros2.org/). These design documents were used to drive community discussion and educate the broader ROS community about the ROS 2 effort. As ROS 2 has matured the bulk of our documentation efforts have moved to developing the [ROS 2 documentation](https://docs.ros.org/en/rolling/). As such, the ROS 2 design documents have languished and become partially out dated. The design documents have also become a point of confusion for the broader ROS community, and current ROS 2 implementations may differ from the original design documents. However, many of these design documents still contain information that remains relevant to the ROS community. The ROS team has made the decision to update these documents and move them into existing ROS documentation. We are seeking a GSoD student to assist us with transitioning content from these design documents into the more widely used ROS 2 documentation. 
+### What are Gazebo and Bloom?
 
-GSoD students interested in working on this project will work closely with their mentors to develop a plan to transition the ROS 2 design documents to the ROS 2 documentation. A normal week of work will involve meeting with the mentor twice a week to select specific design documents to transition. The mentor will work with the student to outline the necessary changes to the design documents and where the updated document belongs in the broader ROS 2 documentation information architecture. A good student candidate should be familiar with the Github pull request workflow, Markdown and Restructured Text syntax, and elementary HTML syntax. Students should have a strong command of the English language and a clear and concise writing style.
+[Gazebo](https://gazebosim.org/home) is a simulation platform created by the OSRF and it is often used by ROS developers to simulate their robots. The latest ROS release, ROS 2 Jazzy Jalisco, will include Gazebo binary packages that work out of the box with ROS. [Bloom](https://github.com/ros-infrastructure/bloom) is tool used by ROS developers to build and release their ROS code to the broader ROS community as a binary package. Bloom doesn't necessarily need to be used with ROS, but that's how most people use the tool.
+
+### Project Details
+
+ROS is a large project, with a number of affiliated projects that are critical to the success of our end users. 
+Robot Operating System (ROS) is also currently in the process of transitioning from its first major version, ROS 1, to its second major version ROS 2.
+With a major version change ongoing, and lots of affiliated projects, it is difficult for new users to find the appropriate resource when they need it. 
+This project seeks to wrap up some loose ends, migrate some existing content to more modern platforms, and improve the overall user experience where ROS users are attempting to perform tasks that span multiple tools released across multiple versions. 
+To do this we need a student to assist us in migrating documentation between platforms, cross referencing the updated resources in our documentation, and updating these documents where appropriate. 
+
+For this Google Summer of Docs 2024 we want to accomplish three main goals:
+
+1. *Migrate a subset of our existing ROS 2 design documents into the core ROS documentation*
+2. *Furnish ROS users with the appropriate Gazebo references in the Gazebo documentation.*
+3. *Migrate our Bloom documentation to ReadTheDocs from the ROS 1 Wiki and provide pointers where appropriate in docs.ros.org.*
+
+
+GSoD students interested in working on this project will work closely with their mentors to develop a plan to complete the three tasks outline below. A normal week of work will involve meeting with the mentor twice a week to review the steps required for the task at hand documents. The mentor will work with the student to outline the necessary changes to the documents and what updates might be necessary in the migration process. A good student candidate should be familiar with the Github pull request workflow, Markdown and Restructured Text syntax, and elementary HTML syntax. Students should have a strong command of the English language and a clear and concise writing style. Experience with tools like PanDoc is a big plus! 
+
+#### Migrate ROS 2 Design Docs
+
+The ROS 2 transition process started in earnest in 2017, and should be completed by 2025. As part of the early development of ROS 2 we created a series of [community design documents](http://design.ros2.org/). These design documents were used to drive community discussion and educate the broader ROS community about the ROS 2 effort. As ROS 2 has matured the bulk of our documentation efforts have moved to developing the [ROS 2 documentation](https://docs.ros.org/en/rolling/). As such, the ROS 2 design documents have languished and become partially out dated. The design documents have also become a point of confusion for the broader ROS community, and current ROS 2 implementations may differ from the original design documents. However, many of these design documents still contain information that remains relevant to the ROS community. The ROS team has made the decision to update these documents and move them into existing ROS documentation. We are seeking a GSoD student to assist us with transitioning content from these design documents into the more widely used ROS 2 documentation. This process should largely involve moving a subset of the existing design documentation to docs.ros.org, and where appropriate updating these documents to reflect the currently used designs. 
+
+#### Gazebo References on docs.ros.org 
+
+As of ROS Jazzy, Gazebo will ship with ROS as a pre-built binary. Despite this, many users still have difficulty switching between simulated and real robots and creating their own simulated robots. Unfortunately the core documentation for ROS does not overlap substantially with Gazebo and there are very few combined guides on docs.ros.org ([this tutorial](https://docs.ros.org/en/iron/Tutorials/Advanced/Simulators/Gazebo/Gazebo.html) is the only existing tutorial on docs.ros.org). We believe adding a few more pointers from the docs.ros.org to the Gazebo documentation will help users find the information that they need. For this part of the project the student will work with the mentor to identify important [Gazebo documentation resources](https://gazebosim.org/docs/harmonic/tutorials) and add an index page on docs.ros.org to the relevant Gazebo resources.
+
+
+#### Bloom Migration and Cross Referencing 
+
+Bloom is a critical tool in the ROS ecosystem. Unfortunately, the primary Bloom documentation is currently located on the [ROS Wiki](https://wiki.ros.org/bloom). For this part of the project the student will migrate the existing Bloom documentation on the ROS Wiki to [Read The Docs](https://github.com/ros-infrastructure/bloom/tree/master/docs) using a tool called PanDoc. Where necessary the student will work with the mentor to update this documentation where appropriate. Once migrated the student will work with the mentor to update the relevant sections of docs.ros.org to point to the updated Bloom documentation. For this part of the project the mentor may opt to co-write a small number of new user guides with the student to address potential shortcomings with the existing Bloom documentation. 
+
 
 ### Evaluation and measuring the project's success
 
-Mentors and GSoD students will meet on a daily basis to discuss their progress, evaluate recent work, and discuss future articles to transition to the ROS 2 documentation. Students will be given regular feedback on their progress by their mentors, who will review and evaluate each document before it is merged into the ROS 2 documentation. Success for this project means making sustained, daily contributions to the ROS 2 Documentation, usually a few articles a day. These new works should borrow heavily form the original ROS 2 design documents but be up to date with the current state of the ROS 2 project in addition to being clear, concise, and easy to read. The newly created documents should also be organized in such a way that they match the current ROS 2 documentation information architecture. 
+Mentors and GSoD students will meet on a daily basis to discuss their progress, evaluate recent work, and discuss future articles to transition to the ROS 2 documentation. Students will be given regular feedback on their progress by their mentors, who will review and evaluate each document before it is merged into the ROS 2 documentation. Success for this project means making sustained, daily contributions to the ROS 2 Documentation, and Bloom documentation, usually a few articles a day. These new works will borrow heavily form the original ROS 2 design documents, or be migrated directly from existing documentation, but may need to be updated to reflect current development processes, or to address other shortcomings. The resulting documents should be clear, concise, and easy to read. The newly created documents and organized in such a way that they match the current ROS 2 documentation information architecture. 
 
 ### Budget
 

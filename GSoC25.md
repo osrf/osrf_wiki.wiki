@@ -28,8 +28,49 @@ If you have any technical questions feel free to ask them on [Robotics Stack Exc
 For good first technical issues to tackle and become familiar with the development workflow, search on GitHub under the ["gazebosim"](https://github.com/gazebosim) organization for ["good first issue"](https://github.com/search?q=org%3Agazebosim++label%3A%22good+first+issue%22++&type=issues&state=open) tags.
 The ["help wanted"](https://github.com/search?q=org%3Agazebosim++label%3A%22help+wanted%22&type=issues&state=open) tag may contain more advanced tickets.
 
-(No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)
+## Raytracing enabled Faster-Than-Realtime GPU based lidar plugin for Gazebo
 
+- Prerequisites: Cursory understanding of what a GPU is and what "ray tracing" means in the context of graphics. Access to a ray tracing enabled GPU on a non-Apple platform (one can be provided remotely if necessary).
+- Necessary programming skills: Familiarity with C++, CMake and an understanding of ABI.
+- Difficulty level: Medium to hard.
+- Potential mentors: Arjo Chakravarty.
+- Expected size: 175 hours to 350 hours.
+- Expected outcome: A source buildable package containing a LiDAR plugin for gazebo that exploits raytracing.
+- Detailed description: This GSoC project exploits ray tracing GPUs in Gazebo. Recently, GPU manufacturers have been adding raytracing capabilities to their GPUs. This includes Apple, Intel, AMD and NVIDIA. Ray tracing has been [shown to be an effective pathway](https://github.com/RobotecAI/RobotecGPULidar) for simulating faster-than-realtime depth sensors. Other simulators that do this only exploit NVIDIA's proprietary OptiX API. Recent work in the Rust wgpu community has made it easy to use the Vulkan APIs for raytracing. Early experiments show the ability to ray trace a 256x256 depth camera at 1000fps on a consumer laptop with a 4 year old GeForce 3090 GPU. A prototype has alreasdy been produced, so this project would be focused on extending the prototype into a complete solution. The prototype builds on the rust `wgpu` package and a thin C wrapper that enables integration into Gazebo. Potential extension work is to support various types of depth sensors including maritime sonars/radars, along with potential publication to a relevant robotics venue.
+
+## Gazebo Plugin For Gaussian Splatting
+
+- Prerequisites: Cursory understanding of what a GPU is. No need for specialized hardware. Some knowledge of what NeRFs and Gaussian Splats are.
+- Necessary programming skills: Familiarity with C++, GLSL, and CMake.
+- Difficulty level: Medium to hard.
+- Potential mentors: Arjo Chakravarty.
+- Expected size: 175 hours to 350 hours.
+- Expected outcome: A ROS 2 package with the relevant Gazebo plugin to display splats.
+- Detailed description: Gaussian splatting is an up and coming technique for realtime photo-realistic rendering. It could solve the problem of photo-realism without the need for a specialized 3D artist. This can be a game-changer for the way we simulate robots. The goal of this project is to write a simple shader plugin for Gazebo that renders these splats. Work in this project may lead to a publication. If the candidate wishes, we could also add ROS tools to generate such splats from ROS 2 bags.
+
+## Physics-based sonar simulation and new examples with commonly used hardware for underwater robotics
+
+- Prerequisites: Linux, Git, experience with ROS and Gazebo, familiarity with basic simulation concepts.
+- Necessary programming skills: C++, Python and CUDA.
+- Difficulty level: Medium
+- Potential mentors: Woen-Sug Choi and Mabel Zhang.
+- Expected size: 350 hours.
+- Expected outcome: Complete the migration and enhancement of a physics-based sonar simulation plugin, enriched with new example cases for underwater robotics. The project will leverage the ROS 2 framework and the latest long-term support (LTS) version of ROS and Gazebo (ROS Jazzy and Gazebo Harmonic). The ultimate goal is to provide a robust tool that can be optionally upstreamed to the new Gazebo, significantly benefiting the maritime robotics community.
+- Detailed description: The focus of this project is migrating and enhancing the physics-based multi-beam sonar simulation from Project DAVE (a community library for maritime robotics using ROS and Gazebo), adapting it to function within the ROS 2 and new Gazebo environments. This includes selecting essential components of Project DAVE to maintain the integrity of example use cases. Key aspects of improvement are:
+  - Performance Enhancements: Introducing half-precision calculations in CUDA to boost refresh rates, potentially contributing to journal publications.
+  - Capability Expansion: Extending simulations to incorporate additional sonar types, such as side-scan and mechanical scanning sonar.
+  - Benchmark Integration: Incorporating benchmark cases for maritime robotics hardware, including notable examples like the BlueROV, to ensure the model's adaptability and accuracy in simulating hydrodynamic properties.
+This project is inspired by the latest advances in underwater sonar simulation technology, which employs acoustic scattering models and GPU-accelerated CUDA computations to deliver physically accurate sonar imagery at functional refresh rates, crucial for realistic robotics simulations. We believe that these enhancements will not only improve sonar simulation but also provide invaluable resources to the maritime robotics community in developing solutions that are both innovative and practical.
+
+## Releasing sdformat in PyPI
+
+- Prerequisites: Experience with Git, Python packaging, CMake and GitHub Actions.
+- Necessary programming skills: CMake, Python and C++.
+- Difficulty level: Medium
+- Potential mentors: Jose Luis Rivero.
+- Expected size: 350 hours.
+- Expected outcome: A mechanism that allows the Gazebo project to release sdformat in PYPI.
+- Detailed description: Implement a method to generate a Python Wheel from the SDFormat source code using standard Python packaging tools. Automate the process of releasing a Wheel by integrating the Wheel creation into the release pipeline of the Gazebo project. Integrate the PyPI publishing mechanism into the release pipeline. Try to generalize the solution so it can be applied to other Gazebo libraries.
 
 # Open-RMF projects list
 

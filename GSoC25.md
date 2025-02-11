@@ -53,7 +53,7 @@ The ["help wanted"](https://github.com/search?q=org%3Agazebosim++label%3A%22help
 - Prerequisites: Linux, Git, experience with ROS and Gazebo, familiarity with basic simulation concepts.
 - Necessary programming skills: C++, Python and CUDA.
 - Difficulty level: Medium
-- Potential mentors: Woen-Sug Choi and Mabel Zhang.
+- Potential mentors: Woen-Sug Choi, Mabel Zhang and Rakesh Vivekanandan.
 - Expected size: 350 hours.
 - Expected outcome: Complete the migration and enhancement of a physics-based sonar simulation plugin, enriched with new example cases for underwater robotics. The project will leverage the ROS 2 framework and the latest long-term support (LTS) version of ROS and Gazebo (ROS Jazzy and Gazebo Harmonic). The ultimate goal is to provide a robust tool that can be optionally upstreamed to the new Gazebo, significantly benefiting the maritime robotics community.
 - Detailed description: The focus of this project is migrating and enhancing the physics-based multi-beam sonar simulation from Project DAVE (a community library for maritime robotics using ROS and Gazebo), adapting it to function within the ROS 2 and new Gazebo environments. This includes selecting essential components of Project DAVE to maintain the integrity of example use cases. Key aspects of improvement are:

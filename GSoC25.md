@@ -76,6 +76,10 @@ This project is inspired by the latest advances in underwater sonar simulation t
 
 (No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)
 
+# ROS Controls projects list
+
+(No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)
+
 # Infrastructure project list 
 
 (No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)

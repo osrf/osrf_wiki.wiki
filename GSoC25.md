@@ -98,7 +98,16 @@ Opaque types are types, for which no automatic serialization and intermediate me
 would be opaque, as some members are private. Therefore there should be the option, to register handlers for these opaque types. The handlers shall enable the user to specify custom messages and converter functions for the given opaque type. Library support would be a secondary stretch goal. The system shall generate installable files, that register (if included / loaded) known types as opaques. The auto-generated ‘library opaques’ should just refer to the already generated messages and converters of the originating library. This would effectively suppress type generation for types from other libraries.
 
 
+## Improvements to ROS 2 Tracing
 
+- Prerequisites: Basic knowledge of the rclcpp.  
+- Necessary programming skills: Familiarity with C++, ROS, Python and CMake. 
+- Difficulty level: Medium - Hard
+- Potential mentors: [Christophe Bedard](https://github.com/christophebedard) 
+- Expected size: 175 hours 
+- Expected outcome: Improved ROS Tracing at Robot Launch  
+- Detailed description: 
+[ROS 2 Tracing](https://github.com/ros2/ros2_tracing) provides [tracing instrumentation](https://github.com/ros2/ros2_tracing#tracetools) for the core ROS 2 packages. It also provides [tools to configure tracing](https://github.com/ros2/ros2_tracing#tracing) through [a launch action](https://github.com/ros2/ros2_tracing#launch-file-trace-action) and a [ros2 CLI command](https://github.com/ros2/ros2_tracing#trace-command). However, there's one big problem with these tracing tools, [they can only be run while your ROS system is presently running](https://github.com/ros2/ros2_tracing/issues/44). Robot launch time can be particularly busy, and ROS developers would like a way to trace their ROS systems as on start. For this project the student will address a known issue with ROS 2 Tracing: its inability to capture trace data during the launch phase of a ROS system. An additional stretch goal for the summer would be for the student to determine if it would be possible to provide [live trace data to a running ROS system.](https://github.com/ros2/ros2_tracing/issues/149) 
 
 
 # Gazebo projects list

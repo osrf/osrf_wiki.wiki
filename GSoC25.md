@@ -87,7 +87,21 @@ Difficulty level: Easy to Medium
   * Identify usage pain points and draft ideas for what changes to the UI could improve it.
   * Evaluate the capabilities of egui and identify whether it offers the capabilities needed to improve the UI or if another framework should be considered.
   * Implement improvements to the UI and iterate. Gather feedback on usability from the team and continue to refine the improvements.
-
+## Workflow Diagram Editor
+- Prerequisites: Familiarity with graphical behavior models like [Behavior Trees](https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)) or [Petri Nets](https://en.wikipedia.org/wiki/Petri_net). Proficiency with modern programming languages like C++, Python, JavaScript, or Rust.
+Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experience with programming 2D canvas widgets.
+- Difficulty level: Medium to Hard
+- Potential mentors: [Grey](https://greyxmike.info/)
+- Expected size: 400 hours to 480 hours
+- Expected outcome: A Bevy-based library for graphically editing diagrams on a 2D canvas. The library’s capabilities should be suitable for a follow-up project to create an application to draw and edit workflow diagrams for [bevy_impulse](https://github.com/open-rmf/bevy_impulse).
+- Detailed description: bevy_impulse is a library in the Open-RMF project that allows users to define complex multi-agent workflows. Workflows are similar to Behavior Trees but are not limited to a tree structure. They can be considered a special case of Petri Nets. A 2D diagram editor that allows users to sketch workflow diagrams would allow us to unlock the full value of bevy_impulse by enabling visual programming of multi-agent behaviors. A fully realized workflow editing application might not be feasible for the scope of one GSoC term, so we primarily aim to start building a foundation for that application. The library will be developed in Rust using the [Bevy](https://bevyengine.org/) game engine so it can be cross-platform and target web assembly for use in web browsers, and integrate well with bevy_impulse’s libraries. 
+- Expected breakdown:
+  - Get familiar with Bevy and its surrounding ecosystem of third party plugins.
+  - Get familiar with the workflow concepts that are used in bevy_impulse, e.g. its various operations and how they connect together.
+  - Investigate various diagram editing tools (e.g. Unreal’s Blueprint editor and Unity’s Visual Scripting editor) and draw inspiration for how the UI might work.
+  - Devise a strategy for how the widgets would be rendered in a Bevy application.
+  - Implement the rendering of the diagram widgets and connection curves
+  - Provide an API for downstream projects to decorate the diagram widgets according to their use cases.
 
 # ROS Controls projects list
 

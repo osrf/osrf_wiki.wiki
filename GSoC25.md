@@ -74,7 +74,22 @@ This project is inspired by the latest advances in underwater sonar simulation t
 
 # Open-RMF projects list
 
-(No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)
+## Improve UI/UX of Site Editor
+- Prerequisites: Proficiency with modern programming languages like C++, Python, JavaScript, or Rust. Experience creating UI, either using [immediate mode](https://en.wikipedia.org/wiki/Immediate_mode_(computer_graphics)) (e.g. [imgui](https://github.com/ocornut/imgui), [egui](https://github.com/emilk/egui)) or [retained mode](https://en.wikipedia.org/wiki/Retained_mode) (e.g. [angular](https://angular.dev/), [react](https://react.dev/), [Qt](https://www.qt.io/)) UI frameworks.
+Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experience with designing UIs, experience using 3D CAD tools
+Difficulty level: Easy to Medium
+- Mentors: [Xiyu Oh](https://github.com/xiyuoh), [Grey](https://greyxmike.info/)
+- Expected size: Medium to Large (320 hours to 480 hours)
+- Expected outcome: An improved user experience for the [site editor](https://github.com/open-rmf/rmf_site)
+
+Detailed description: The Open-RMF [site editor](https://github.com/open-rmf/rmf_site) is a 3D tool for creating and editing digital twins of facilities where robots operate. While the tool has a considerable amount of functionality, it currently suffers from a cluttered UI that might not be intuitive for users. At a minimum this project would aim to declutter and refine the UI by reorganizing the widgets and taking advantage of the builtin capabilities of [egui](https://github.com/emilk/egui), the UI framework that is currently being used by the site editor. A more ambitious candidate can consider migrating the site editor to a different UI library, perhaps one that is reactive and uses retained mode rendering. The site editor is fully implemented in Rust and the [Bevy](https://bevyengine.org/) video game engine, so all work for this project will be done in Rust.
+
+Expected breakdown:
+* Evaluate the current state of the site editor UI/UX by experimenting with its current usability.
+* Identify usage pain points and draft ideas for what changes to the UI could improve it.
+* Evaluate the capabilities of egui and identify whether it offers the capabilities needed to improve the UI or if another framework should be considered.
+* Implement improvements to the UI and iterate. Gather feedback on usability from the team and continue to refine the improvements.
+
 
 # ROS Controls projects list
 

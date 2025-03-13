@@ -224,11 +224,19 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
 
 # ROS Controls projects list
 
-(No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)
+## vcstool Modernization and Improvements
 
-# Infrastructure project list 
-
-(No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)
+- Prerequisites: git and other version control systems, GitHub Actions
+- Necessary programming skills: Python
+- Difficulty level: Medium
+- Potential mentors: [Christophe Bédard](https://github.com/christophebedard), [Jose Luis Rivero](https://github.com/j-rivero), [Clara Berendsen](https://github.com/claraberendsen)
+- Expected size: 175 hours to 350 hours
+- Expected outcome: Modernize use of Python, create new useful features
+- Detailed description:
+- [vcstool](https://github.com/ros-infrastructure/vcstool) is a meta version control system tool that interacts with multiple version control systems to make working with multiple repositories easier. It is heavily used in ROS and Gazebo environments, for example when [building ROS 2 from source](https://docs.ros.org/en/rolling/Installation/Alternatives/Ubuntu-Development-Setup.html#get-ros-2-code) or in the [Gazebo source installations](https://gazebosim.org/docs/latest/install_ubuntu_src/#vcstool-and-colcon-from-apt). It is an official package in Debian and Ubuntu among other distributions and also available via PyPI.
+vcstool has not really been maintained over the last few years. The first goal of this project is to update it to bring modern Python support to the code and replace the ancient implementations. The GitHub Actions workflow also needs to be updated, since it uses older versions of actions.
+There are many bug reports, feature requests, and open PRs (see the [original repository](https://github.com/dirk-thomas/vcstool)). The second goal of this project is to help fix bugs, identify interesting feature requests and implement them, and in general help shape the future direction of vcstool.
+Expanding vcstool’s API surface so it can be used in place of https://github.com/vcstools/vcstools would be an excellent stretch goal for the project.
 
 
 # Relevant resources

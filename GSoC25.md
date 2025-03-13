@@ -271,15 +271,17 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
  * If you have specific questions to discuss about a project, send an email to gsoc@osrfoundation.org.
  * If you meet the general requirements and are interested in working on one of the OSRF projects during Google Summer of Code, you can apply by submitting your application through the [Google GSoC web site](https://summerofcode.withgoogle.com) once participant applications open on March 25th, 2025. Your application should include the following information:
 
-## Contact information
+## Contact Information
 
  * Your name
  * A phone number
  * An email address where we can reach you for daily communication
+ * Your Github profile or personal website
 
-## Coursework
 
-Please list relevant technical courses you have taken.  In particular, we are interested in your background in:
+## Education and Coursework
+
+Please provide information about your university, degree type, and your expected graduation year. Please list relevant technical courses you have taken.  In particular, we are interested in your background in:
 
  * Robotics
  * Software engineering
@@ -288,17 +290,17 @@ Please list relevant technical courses you have taken.  In particular, we are in
 
 ## Experience
 
-Please list any experience you’ve had in software development, including relevant class projects, internships, undergraduate or graduate research, and/or contributions to open source projects.
+Please list any experience you’ve had in software development, including relevant class projects, internships, undergraduate or graduate research, and/or **contributions to open source projects**.
 For each example, please include a brief description of the overall project along with the specific contributions you made and when you made them.
 
 In addition to the above information, we are interested in concrete examples of your work, which may include:
 
- * Sample code: please send an example of code you have written that you are proud of; be prepared to answer questions about it.
- * Publications: if you have participated in undergraduate or graduate research, please include a copy of any relevant publications.
+ * Sample code: please send an example of code you have written that you are proud of; be prepared to answer questions about it. A link to a Github repository works the best!
+ * Publications: if you have participated in undergraduate or graduate research, please include a link to a copy of any relevant publications.
  * Specialized skills: if you have experience/skills in particular areas that you believe would be useful to one of our projects, please let us know.
  * Personal website: if you have a website that discusses your research or other projects, please include a link.
  * References: names and contact information for people you have worked with who can recommend you.
 
-## Statement of intent
+## Statement of Intent
 
 In a paragraph or two, describe your interests and background.  Please tell us which of the project ideas you are interested in and why you’d like to work on it.  If you have a proposal for a project not included on our list, please describe the idea clearly and provide a motivation for the work and a timeline for how you plan to accomplish it.

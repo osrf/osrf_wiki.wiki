@@ -100,15 +100,16 @@ would be opaque, as some members are private. Therefore there should be the opti
 
 ## Improvements to ROS 2 Tracing
 
-- Prerequisites: Basic knowledge of the rclcpp.  
-- Necessary programming skills: Familiarity with C++, ROS, Python and CMake. 
-- Difficulty level: Medium - Hard
-- Potential mentors: [Christophe Bedard](https://github.com/christophebedard) 
-- Expected size: 175 hours 
-- Expected outcome: Improved ROS Tracing at Robot Launch  
-- Detailed description: 
-[ROS 2 Tracing](https://github.com/ros2/ros2_tracing) provides [tracing instrumentation](https://github.com/ros2/ros2_tracing#tracetools) for the core ROS 2 packages. It also provides [tools to configure tracing](https://github.com/ros2/ros2_tracing#tracing) through [a launch action](https://github.com/ros2/ros2_tracing#launch-file-trace-action) and a [ros2 CLI command](https://github.com/ros2/ros2_tracing#trace-command). However, there's one big problem with these tracing tools, [they can only be run while your ROS system is presently running](https://github.com/ros2/ros2_tracing/issues/44). Robot launch time can be particularly busy, and ROS developers would like a way to trace their ROS systems as on start. For this project the student will address a known issue with ROS 2 Tracing: its inability to capture trace data during the launch phase of a ROS system. An additional stretch goal for the summer would be for the student to determine if it would be possible to provide [live trace data to a running ROS system.](https://github.com/ros2/ros2_tracing/issues/149) 
-
+- Prerequisites: ROS 2 experience, some tracing/LTTng tracer experience, Linux, Git
+- Necessary programming skills: C++, Python
+- Difficulty level: Medium to Hard
+- Potential mentors: [Christophe Bédard](https://github.com/christophebedard) 
+- Expected size: 175 hours to 350 hours
+- Expected outcome: A solution to allow enabling the ROS 2 tracepoints after an application has already been launched.
+- Detailed description:
+[Software tracing](https://lttng.org/docs/v2.13/#doc-what-is-tracing) is a method of collecting low-level runtime data to understand a system's execution. [ros2_tracing](https://github.com/ros2/ros2_tracing) is a collection of tracing instrumentation for ROS 2 and tools to configure tracing for ROS 2 applications. See the [ros2_tracing repository](https://github.com/ros2/ros2_tracing) and [this ros2_tracing introduction in the ROS 2 docs](https://docs.ros.org/en/rolling/Tutorials/Advanced/ROS2-Tracing-Trace-and-Analyze.html).
+Currently, when tracing a ROS 2 application, the [tracer has to be configured and tracing has to be started before launching an application](https://github.com/ros2/ros2_tracing#tracing). This is because important trace data is generated during the initialization phase of an application; without this information, trace data generated later (e.g., message publication data) cannot be decoded. This means we cannot decide to start collecting trace data for an application that is already running, which makes debugging a system that’s already running harder. The first goal of this project is to find a solution to allow configuring tracing at any point after the application has been launched. See [ros2/ros2_tracing#44](https://github.com/ros2/ros2_tracing/issues/44).
+This would also make live tracing easier: live tracing means processing the trace data live, as the application is executing, unlike the typical workflow, which is to process the trace data offline, after the execution. A stretch goal for this project would be to improve the tracing configuration tools (`ros2 trace` command, `Trace` launch action) to allow configuring a live tracing session. See [ros2/ros2_tracing#149](https://github.com/ros2/ros2_tracing/issues/149).
 
 # Gazebo projects list
 

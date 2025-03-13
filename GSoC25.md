@@ -118,6 +118,20 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
   - Use the debugging tools to track down the causes of undesirable behaviors.
   - Ambitious candidates may work on creating pipelines to automatically generate large scenarios and/or to add randomization to test cases.
 
+## New Open-RMF Demo: Free Fleet Map Switching
+
+- Prerequisites: Linux, Git,  ROS 2, Gazebo, familiarity with [Nav2](https://docs.nav2.org/) and Open-RMF are a plus
+- Necessary programming skills: Python, C++.
+- Difficulty level: Hard
+- Potential mentors: [Aaron Chong](https://github.com/aaronchongth)
+- Expected size: 480 hours
+- Expected outcome: A new [Open-RMF](https://github.com/open-rmf/rmf) demo simulation which showcases Open-RMF integration with a fleet of turtlebots running [Nav2](https://docs.nav2.org/) and [Free Fleet](https://github.com/open-rmf/free_fleet) within a two story building. These two simulated robots will be capable of navigating and performing tasks across the multiple building levels and switching [Nav2](https://docs.nav2.org/) maps when arriving at a particular floor via elevator. This new demo will serve as a starting point for folks new to Open-RMF and Free Fleet.
+- Detailed description: 
+  - *Simulation demo and mapping*: Re-use the existing [rmf_demos](https://github.com/open-rmf/rmf_demos) hotel world, to create a new demo world and replace the exiting robots with two simulated TurtleBots. These turtlebots will then map the simulation world and share the map between themselves to support single-floor navigation using Nav2.
+  - *Integration of Open-RMF and Free Fleet*: Set up a Free Fleet adapter, and integrate it with the two TurtleBots, to support basic single-floor Open-RMF tasks.
+  - *Implement a map-switching perform-action plug-in*: This will plugin will allow the simulated robots to traverse levels using the virtual elevators, switch Nav2 maps, and still be able to localize, navigate, and receive Open-RMF commands to perform tasks across levels. Other than the plugin, the supporting features within the Free Fleet Adapter will also require implementation. The [fleet_adapter_mir](https://github.com/open-rmf/fleet_adapter_mir) can be used as a reference implementation. 
+  - *Documentation* of both the new plugin and the new simulation as a "how to" guide for users .
+
 # ROS Controls projects list
 
 (No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)

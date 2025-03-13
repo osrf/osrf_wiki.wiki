@@ -19,7 +19,20 @@ For a general introduction on how to start contributing to ROS 2, check out the 
 If you have any technical questions feel free to ask them on [Robotics Stack Exchange](https://robotics.stackexchange.com).
 For high-level conceptual discussions, post on [ROS Discourse](https://discourse.ros.org/).
 
-(No projects yet. Want to mentor a project? Get in touch by emailing gsoc@openrobotics.org!)
+## Improvements to ROS 2 Doctor 👩🏻‍⚕️
+- Prerequisites: Ubuntu and ROS 2 development environment, no need for specialized hardware.
+- Necessary programming skills: Familiarity with C/C++/Python, CMake, ABI/API.
+- Difficulty level: Medium.
+- Potential mentors: [Tomoya Fujita](https://github.com/fujitatomoya)
+- Expected size: 100 hours to 150 hours.
+- Expected outcome: A ROS 2 command line interface `ros2cli` with `doctor` sub-command and `ros2_documentation`.
+- Detailed description:
+Currently, the ROS 2 doctor subcommand, `ros2 doctor`, is lacking a lot of useful information, such as ROS environment variables, RMW-specific environment variables, and configuration and service information (number of endpoints, QoS compatibility status, etc).
+This information is really important and useful for debugging issues with ROS 2, and would greatly improve our ability to support issues reported by our user community.
+In other words, adding this new information to our existing ROS 2 Doctor command would accelerate community communication and make bug reports much more precise!
+Aligned with `ros2cli` development, this project also targets the implementation of improved documentation on how to create an issue report with a new issue template.
+- Reference pull requests: [Add default github issue templates](https://github.com/ros2/.github/pull/3), [add: get clients, servers info](https://github.com/ros2/rmw/pull/371)
+
 
 # Gazebo projects list
 

@@ -258,10 +258,10 @@ However, A current limitation of the framework is that hardware components, e.g.
 This integration would make the ros2_control, provide complete diagnostics within its ecosystem. 
 This project focuses on setting up an API that hardware manufacturers & driver maintainers can use to report things with minimal code changes to their existing setups.
 * Goals:
-  * Modify the Hardware Interfaces to fetch the hardware diagnostics
-  * Possibile unifcation of three hardware interfaces into a single one. 
-  * Add tests to test the integration
-  * Add Documentation
+  * Modify the Hardware Interfaces to fetch the hardware diagnostics.
+  * Possible unification of three hardware interfaces into a single one. 
+  * Add tests to test the integration.
+  * Add Documentation.
 
 # ROS Infrastructure Projects
 

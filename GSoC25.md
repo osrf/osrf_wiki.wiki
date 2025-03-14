@@ -224,6 +224,8 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
 
 # ROS Controls projects list
 
+# ROS Infrastructure Projects
+
 ## vcstool Modernization and Improvements
 
 - Prerequisites: git and other version control systems, GitHub Actions

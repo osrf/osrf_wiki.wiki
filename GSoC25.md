@@ -219,8 +219,8 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
 - Detailed description: 
   - *Simulation demo and mapping*: Re-use the existing [rmf_demos](https://github.com/open-rmf/rmf_demos) hotel world, to create a new demo world and replace the existing robots with two simulated TurtleBots. These turtlebots will then map the simulation world and share the map between themselves to support single-floor navigation using Nav2.
   - *Integration of Open-RMF and Free Fleet*: Set up a Free Fleet adapter, and integrate it with the two TurtleBots, to support basic single-floor Open-RMF tasks.
-  - *Implement a map-switching perform-action plug-in*: This will plugin will allow the simulated robots to traverse levels using the virtual elevators, switch Nav2 maps, and still be able to localize, navigate, and receive Open-RMF commands to perform tasks across levels. Other than the plugin, the supporting features within the Free Fleet Adapter will also require implementation. The [fleet_adapter_mir](https://github.com/open-rmf/fleet_adapter_mir) can be used as a reference implementation. 
-  - *Documentation* of both the new plugin and the new simulation as a "how to" guide for users .
+  - *Implement localization and map-switching command*: This will allow the simulated robots to traverse levels using the virtual elevators, switch Nav2 maps, and still be able to localize, navigate, and receive Open-RMF commands to perform tasks across levels. Other supporting features within the Free Fleet Adapter will also require implementation. The [fleet_adapter_mir](https://github.com/open-rmf/fleet_adapter_mir) can be used as a reference implementation. 
+  - *Documentation* of usage, configuration and the new simulation as a "how to" guide for users .
 
 # ROS Controls projects list
 

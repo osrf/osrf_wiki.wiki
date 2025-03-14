@@ -228,7 +228,7 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
 * Prerequisites: git and Github
 * Necessary programming skills: C++, Python
 * Difficulty level: Medium
-* Potential mentors: [Bence Magyar](https://github.com/bmagyar), Sai Kishor
+* Potential mentors: [Bence Magyar](https://github.com/bmagyar), [Sai Kishor](https://github.com/saikishor/)
 * Expected size: 175 hours to 350 hours
 * Expected outcome: A new tool that supports transitioning [ros2_control](https://control.ros.org/rolling/index.html) components between known states using a declarative notation.
 * Detailed description: The ros2_control framework focuses on direct management of hardware and their controllers to enable real-time capabilities with ROS. 
@@ -242,6 +242,26 @@ This functionality should replace some high-level components currently used, e.g
    * Define a file format for users to declare controller / state presets.
    * Implementing the mission-control module/script that sets the controller_manager, i.e., the ros2_control framework, in a specific configuration/state.
    * Contributors are encouraged to review existing research papers and open source projects for similar functionality.
+
+## Hardware Diagnostics Support for ros2_control
+
+* Prerequisites: git and Github
+* Necessary programming skills: strong C++, ROS 2
+* Difficulty level: Medium/Hard
+* Potential mentors: [Bence Magyar](https://github.com/bmagyar), [Sai Kishor](https://github.com/saikishor/)
+* Expected size: 175 hours to 350 hours
+* Expected outcome: Reporting capabilities are available for hardware components with minimal code changes 
+* Detailed description: The ros2_control framework uses a plugin-based system to support multiple hardware drivers at the same time. 
+It takes care of resource constraints between different controllers and hardware components, asynchronous operation of controllers, etc. 
+As of now, controller_manager publishes the diagnostics of itself, and for controllers and hardware components about their lifecycle state and operational statistics such as their periodicity and their execution time. 
+However, A current limitation of the framework is that hardware components, e.g. the ros2_control hardware driver plugin for a given robot, doesn't have a good API for reporting the diagnostics of its own hardware, for instance, the state of the CAN Bus, some internal motor control board stats like temperature, error codes etc. 
+This integration would make the ros2_control, provide complete diagnostics within its ecosystem. 
+This project focuses on setting up an API that hardware manufacturers & driver maintainers can use to report things with minimal code changes to their existing setups.
+* Goals:
+  * Modify the Hardware Interfaces to fetch the hardware diagnostics
+  * Possibile unifcation of three hardware interfaces into a single one. 
+  * Add tests to test the integration
+  * Add Documentation
 
 # ROS Infrastructure Projects
 

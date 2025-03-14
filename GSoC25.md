@@ -60,7 +60,7 @@ To achieve this goal, the following tasks need to be completed:
 - *Convenience methods* -- Add convenience functions to convert the serialized structure to a ROS message. ROS messages have a built-in introspection feature. This feature shall be used, to auto serialize the YAML blob into a ROS message. The introspection feature allows to iterate the ROS message. Therefore one can run over a given ROS message and check, if the YAML blob contains entries for all the members in the ROS message. One can also check, if no additional entries are present in the YAML blob. As the ROS message contains the data type of each member, and a generic function to write it, the deserialization of individual message members can also be implemented in a generic way. 
 - *Stretch goal* -- Implement tooling to generate YAML ‘layouts’ from a given ROS message. The goal is to implement a simple command line tool, for generating empty YAML structures for a given ROS message. These empty yaml structures are supposed to be used as templates / copied into configuration files. 
 
-# C/C++ Struct to ROS Message Converter 
+## C/C++ Struct to ROS Message Converter 
 
 - Prerequisites: Basic knowledge of the rclcpp. No need for specialized hardware.  
 - Necessary programming skills: Familiarity with C++, jinja, YAML, Python and CMake. 

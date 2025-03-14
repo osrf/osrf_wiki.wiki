@@ -224,6 +224,25 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
 
 # ROS Controls projects list
 
+## Mission-Control for ros2_control
+* Prerequisites: git and Github
+* Necessary programming skills: C++, Python
+* Difficulty level: Medium
+* Potential mentors: [Bence Magyar](https://github.com/bmagyar), Sai Kishor
+* Expected size: 175 hours to 350 hours
+* Expected outcome: A new tool that supports transitioning [ros2_control](https://control.ros.org/rolling/index.html) components between known states using a declarative notation.
+* Detailed description: The ros2_control framework focuses on direct management of hardware and their controllers to enable real-time capabilities with ROS. 
+Although those interfaces are easy to use, they provide only "manual" control over the system's state. 
+Therefore, very often in more complex systems our users have to implement an external, state-machine like component that serves as an orchestrator for ros2_control. The main purpose of such a component is to serve as a high-level conductor of ros2_control making sure that at the appropriate moment the right controllers and hardware are in expected states. 
+The project could also synergize with ongoing state visualization efforts as well as an extension to wrangle ROS 2 Managed Nodes.
+This functionality should replace some high-level components currently used, e.g., MoveIt2-"SimpleControllerManager".
+ * Goals:
+   * Defining a scenario in form of a multi-robot and multi-tool configuration and its behavior that serves as a benchmark.
+   * Review that the controller_manager provides all the necessary data for this application.
+   * Define a file format for users to declare controller / state presets.
+   * Implementing the mission-control module/script that sets the controller_manager, i.e., the ros2_control framework, in a specific configuration/state.
+   * Contributors are encouraged to review existing research papers and open source projects for similar functionality.
+
 # ROS Infrastructure Projects
 
 ## vcstool Modernization and Improvements
@@ -239,6 +258,7 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
 vcstool has not really been maintained over the last few years. The first goal of this project is to update it to bring modern Python support to the code and replace the ancient implementations. The GitHub Actions workflow also needs to be updated, since it uses older versions of actions.
 There are many bug reports, feature requests, and open PRs (see the [original repository](https://github.com/dirk-thomas/vcstool)). The second goal of this project is to help fix bugs, identify interesting feature requests and implement them, and in general help shape the future direction of vcstool.
 Expanding vcstool’s API surface so it can be used in place of https://github.com/vcstools/vcstools would be an excellent stretch goal for the project.
+
 
 
 # Relevant resources

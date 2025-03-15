@@ -263,7 +263,7 @@ This project focuses on setting up an API that hardware manufacturers & driver m
   * Add tests to test the integration.
   * Add Documentation.
 
-# ROS Infrastructure Projects
+# Infrastructure Projects
 
 ## vcstool Modernization and Improvements
 
@@ -278,6 +278,21 @@ This project focuses on setting up an API that hardware manufacturers & driver m
 vcstool has not really been maintained over the last few years. The first goal of this project is to update it to bring modern Python support to the code and replace the ancient implementations. The GitHub Actions workflow also needs to be updated, since it uses older versions of actions.
 There are many bug reports, feature requests, and open PRs (see the [original repository](https://github.com/dirk-thomas/vcstool)). The second goal of this project is to help fix bugs, identify interesting feature requests and implement them, and in general help shape the future direction of vcstool.
 Expanding vcstool’s API surface so it can be used in place of https://github.com/vcstools/vcstools would be an excellent stretch goal for the project.
+
+## Add support for mixin composition in colcon-mixin.
+
+- Prerequisites: git and GitHub, have used the `colcon` build tool in the past
+- Necessary programming skills: Python
+- Difficulty level: Medium
+- Potential mentors: [Scott Logan](https://github.com/cottsay), [Sean McGrath](https://github.com/sdmcgrath), [Steven! Ragnarök](https://github.com/nuclearsandwich)
+- Expected size: 175 hours to 350 hours
+- Expected outcome: Add new features to [colcon-mixin](https://github.com/colcon/colcon-mixin) which will allow mixins to reference other mixins.
+- Detailed description:
+[colcon](https://colcon.readthedocs.io/) is an extensible build tool optimized for building collections of federated projects.
+[Mixins](https://colcon.readthedocs.io/en/released/reference/mixin-arguments.html) allow for easily repeating complex actions by incorporating command line arguments defined in external files.
+It is not currently possible for the command-line arguments provided by a mixin to reference other mixins but this feature has been requested in https://github.com/colcon/colcon-mixin/issues/39
+This project will involve constructing a mixin graph and exploring how to determine the order of application as well as how mixin arguments extend or override arguments from referenced mixins.
+
 
 
 

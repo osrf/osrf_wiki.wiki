@@ -152,16 +152,6 @@ The ["help wanted"](https://github.com/search?q=org%3Agazebosim++label%3A%22help
   - Benchmark Integration: Incorporating benchmark cases for maritime robotics hardware, including notable examples like the BlueROV, to ensure the model's adaptability and accuracy in simulating hydrodynamic properties.
 This project is inspired by the latest advances in underwater sonar simulation technology, which employs acoustic scattering models and GPU-accelerated CUDA computations to deliver physically accurate sonar imagery at functional refresh rates, crucial for realistic robotics simulations. We believe that these enhancements will not only improve sonar simulation but also provide invaluable resources to the maritime robotics community in developing solutions that are both innovative and practical.
 
-## Releasing sdformat in PyPI
-
-- Prerequisites: Experience with Git, Python packaging, CMake and GitHub Actions.
-- Necessary programming skills: CMake, Python and C++.
-- Difficulty level: Medium
-- Potential mentors: Jose Luis Rivero.
-- Expected size: 350 hours.
-- Expected outcome: A mechanism that allows the Gazebo project to release sdformat in PYPI.
-- Detailed description: Implement a method to generate a Python Wheel from the SDFormat source code using standard Python packaging tools. Automate the process of releasing a Wheel by integrating the Wheel creation into the release pipeline of the Gazebo project. Integrate the PyPI publishing mechanism into the release pipeline. Try to generalize the solution so it can be applied to other Gazebo libraries.
-
 # Open-RMF projects list
 
 ## Improve UI/UX of Site Editor
@@ -264,6 +254,16 @@ This project focuses on setting up an API that hardware manufacturers & driver m
   * Add Documentation.
 
 # Infrastructure Projects
+
+## Releasing sdformat in PyPI
+
+- Prerequisites: Experience with Git, Python packaging, CMake and GitHub Actions.
+- Necessary programming skills: CMake, Python and C++.
+- Difficulty level: Medium
+- Potential mentors: Jose Luis Rivero.
+- Expected size: 350 hours.
+- Expected outcome: A mechanism that allows the Gazebo project to release sdformat in PYPI.
+- Detailed description: Implement a method to generate a Python Wheel from the SDFormat source code using standard Python packaging tools. Automate the process of releasing a Wheel by integrating the Wheel creation into the release pipeline of the Gazebo project. Integrate the PyPI publishing mechanism into the release pipeline. Try to generalize the solution so it can be applied to other Gazebo libraries.
 
 ## vcstool Modernization and Improvements
 

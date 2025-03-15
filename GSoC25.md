@@ -288,7 +288,7 @@ Expanding vcstool’s API surface so it can be used in place of https://github.c
 - Expected size: 175 hours to 350 hours
 - Expected outcome: Add new features to [colcon-mixin](https://github.com/colcon/colcon-mixin) which will allow mixins to reference other mixins.
 - Detailed description:
-[colcon](https://colcon.readthedocs.io/) is an extensible build tool optimized for building collections of federated projects.
+[colcon](https://colcon.readthedocs.io/) is an extensible build tool optimized for building collections of federated projects which is commonly used with Open Robotics projects.
 [Mixins](https://colcon.readthedocs.io/en/released/reference/mixin-arguments.html) allow for easily repeating complex actions by incorporating command line arguments defined in external files.
 It is not currently possible for the command-line arguments provided by a mixin to reference other mixins but this feature has been requested in https://github.com/colcon/colcon-mixin/issues/39
 This project will involve constructing a mixin graph and exploring how to determine the order of application as well as how mixin arguments extend or override arguments from referenced mixins.

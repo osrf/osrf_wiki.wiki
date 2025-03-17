@@ -371,3 +371,7 @@ In addition to the above information, we are interested in concrete examples of 
 ## Statement of Intent
 
 In a paragraph or two, describe your interests and background.  Please tell us which of the project ideas you are interested in and why you’d like to work on it.  If you have a proposal for a project not included on our list, please describe the idea clearly and provide a motivation for the work and a timeline for how you plan to accomplish it.
+
+## ⚠️ A Note on Generative AI ⚠️
+
+**We strongly discourage students from using generative AI tools to generate their application.** Students working with OSRF project mentors over the summer must possess strong communication skills. Our mentors use GSoC applications to evaluate each student's written communication skills. Our mentors may choose to reject students they suspect have used generative AI tools as part of their application. Moreover, as per the [OSRA's interim policy on generative AI tools](https://discourse.ros.org/t/interim-policy-on-the-use-of-generative-ai-in-osrf-projects/39731) contributors are not permitted to use generative AI tools for code contributions.  

@@ -361,6 +361,7 @@ For each example, please include a brief description of the overall project alon
 
 In addition to the above information, we are interested in concrete examples of your work, which may include:
 
+ * 📢 Open source contributions: **Our mentors are looking for students who have mastered the fundamentals of open source contribution.** If you have contributed to any of our open source projects, or any other open source projects, please include a link to those contributions prominently in your application.  
  * Sample code: please send an example of code you have written that you are proud of; be prepared to answer questions about it. A link to a Github repository works the best!
  * Publications: if you have participated in undergraduate or graduate research, please include a link to a copy of any relevant publications.
  * Specialized skills: if you have experience/skills in particular areas that you believe would be useful to one of our projects, please let us know.

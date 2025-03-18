@@ -302,9 +302,7 @@ This project will involve constructing a mixin graph and exploring how to determ
 
 [ROS web page](http://www.ros.org/)
 
-[ROS tutorials](http://www.ros.org/wiki/ROS/Tutorials)
-
-[ROS 2 tutorials](https://index.ros.org/doc/ros2/Tutorials)
+[ROS 2 tutorials](https://docs.ros.org/en/jazzy/Tutorials.html)
 
 [ROS Q&A](http://answers.ros.org/questions/)
 

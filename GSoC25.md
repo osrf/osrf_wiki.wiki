@@ -204,7 +204,7 @@ Great to have: Familiarity with Rust and [Bevy](https://bevyengine.org/), experi
 - Necessary programming skills: Python, C++.
 - Difficulty level: Medium
 - Potential mentors: [Aaron Chong](https://github.com/aaronchongth)
-- Expected size: 480 hours
+- Expected size: 350 hours
 - Expected outcome: A new [Open-RMF](https://github.com/open-rmf/rmf) demo simulation which showcases Open-RMF integration with a fleet of turtlebots running [Nav2](https://docs.nav2.org/) and [Free Fleet](https://github.com/open-rmf/free_fleet) within a two story building. These two simulated robots will be capable of navigating and performing tasks across the multiple building levels and switching [Nav2](https://docs.nav2.org/) maps when arriving at a particular floor via elevator. This new demo will serve as a starting point for folks new to Open-RMF and Free Fleet.
 - Detailed description: 
   - *Simulation demo and mapping*: Re-use the existing [rmf_demos](https://github.com/open-rmf/rmf_demos) hotel world, to create a new demo world and replace the existing robots with two simulated TurtleBots. These turtlebots will then map the simulation world and share the map between themselves to support single-floor navigation using Nav2.

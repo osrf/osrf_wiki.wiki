@@ -270,7 +270,7 @@ This project focuses on setting up an API that hardware manufacturers & driver m
 - Prerequisites: git and other version control systems, GitHub Actions
 - Necessary programming skills: Python
 - Difficulty level: Medium
-- Potential mentors: [Christophe Bédard](https://github.com/christophebedard), [Jose Luis Rivero](https://github.com/j-rivero), [Clara Berendsen](https://github.com/claraberendsen)
+- Potential mentors:  [Clara Berendsen](https://github.com/claraberendsen), [Jose Luis Rivero](https://github.com/j-rivero), [Christophe Bédard](https://github.com/christophebedard)
 - Expected size: 175 hours to 350 hours
 - Expected outcome: Modernize use of Python, create new useful features
 - Detailed description:

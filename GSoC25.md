@@ -335,17 +335,29 @@ This project will involve constructing a mixin graph and exploring how to determ
  * If you have specific questions to discuss about a project, send an email to gsoc@osrfoundation.org. You may also ask your question in the `gsoc-q-and-a` channel [on our Discord server](https://discord.com/servers/open-robotics-1077825543698927656).
  * If you meet the general requirements and are interested in working on one of the OSRF projects during Google Summer of Code,** you can apply by submitting your application through the [Google GSoC web site](https://summerofcode.withgoogle.com) once participant** applications open on March 25th, 2025. 
 
-Your application should include the following information:
+# Completing Your GSoC Application
 
-## Contact Information
+## Proposal Title
+
+Your proposal title should match one of the projects listed above.
+
+## Proposal Summary
+
+For your proposal summary introduce yourself and briefly discuss your plan for addressing the project you have selected. 
+
+## What to Include in Your Proposal PDF File 
+
+Your proposal PDF file should include the bulk of your application. Please include the information outlined in the subsequent four sections below. 
+
+### Contact Information
 
  * Your name
  * A phone number
  * An email address where we can reach you for daily communication
- * Your Github profile or personal website
+ * **Your Github profile or personal website**
 
 
-## Education and Coursework
+### Education and Coursework
 
 Please provide information about your university, degree type, and your expected graduation year. Please list relevant technical courses you have taken.  In particular, we are interested in your background in:
 
@@ -354,7 +366,7 @@ Please provide information about your university, degree type, and your expected
  * Computer graphics
  * Physics simulation
 
-## Experience
+### Experience
 
 Please list any experience you’ve had in software development, including relevant class projects, internships, undergraduate or graduate research, and/or **contributions to open source projects**.
 For each example, please include a brief description of the overall project along with the specific contributions you made and when you made them.
@@ -368,7 +380,7 @@ In addition to the above information, we are interested in concrete examples of 
  * Personal website: if you have a website that discusses your research or other projects, please include a link.
  * References: names and contact information for people you have worked with who can recommend you.
 
-## Statement of Intent
+### Statement of Intent
 
 In a paragraph or two, describe your interests and background.  Please tell us which of the project ideas you are interested in and why you’d like to work on it.  If you have a proposal for a project not included on our list, please describe the idea clearly and provide a motivation for the work and a timeline for how you plan to accomplish it.
 

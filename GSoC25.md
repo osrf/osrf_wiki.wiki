@@ -333,7 +333,7 @@ This project will involve constructing a mixin graph and exploring how to determ
 
  * If you would like to suggest new projects you are free to e-mail your ideas to us at: gsoc@osrfoundation.org. _We recommend you stick to one of the projects listed above unless you have already recruited a mentor._
  * If you have specific questions to discuss about a project, send an email to gsoc@osrfoundation.org. You may also ask your question in the `gsoc-q-and-a` channel [on our Discord server](https://discord.com/servers/open-robotics-1077825543698927656).
- * If you meet the general requirements and are interested in working on one of the OSRF projects during Google Summer of Code,** you can apply by submitting your application through the [Google GSoC web site](https://summerofcode.withgoogle.com) once participant** applications open on March 25th, 2025. 
+ * If you meet the general requirements and are interested in working on one of the OSRF projects during Google Summer of Code, **you can apply by submitting your application through the [Google GSoC web site](https://summerofcode.withgoogle.com) once participant** applications open on March 25th, 2025. 
 
 # Completing Your GSoC Application
 
